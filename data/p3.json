@@ -1265,6 +1265,91 @@
      "هذه التكلفة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "سجل المخاطر يجب أن يحدد لكل خطر:",
+    "opts": [
+     "مالكًا وضابطًا ومؤشرًا",
+     "اسمًا فقط",
+     "قسمًا",
+     "تاريخًا"
+    ],
+    "a": 0,
+    "why": "مالك وضابط ومؤشر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحوط على مخاطر العملة يُصنف كـ:",
+    "opts": [
+     "نقل مخاطرة",
+     "تجنب",
+     "قبول",
+     "إلغاء"
+    ],
+    "a": 0,
+    "why": "نقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على المدفوعات تشمل:",
+    "opts": [
+     "اعتماد مزدوج وحدود صلاحيات",
+     "الدفع السريع",
+     "التفويض الكامل",
+     "الإلغاء"
+    ],
+    "a": 0,
+    "why": "اعتماد وحدود.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطر تشغيلي منخفض الأثر مرتفع الاحتمال:",
+    "opts": [
+     "يُدار بإجراءات روتينية",
+     "بخطة استمرارية",
+     "بنقل كامل",
+     "بلا إجراء"
+    ],
+    "a": 0,
+    "why": "روتينية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ خسارة متوقعة و١٠٠٬٠٠٠ ضابط يخفضها ٤٠٪، الوفر الصافي:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ − ١٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه الخسارة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2173,6 +2258,91 @@
      "Correct",
      "Before cost",
      "That is the cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A risk register must define for each risk:",
+    "opts": [
+     "An owner, a control and an indicator",
+     "A name only",
+     "A department",
+     "A date"
+    ],
+    "a": 0,
+    "why": "Owner, control, indicator.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Hedging currency risk is:",
+    "opts": [
+     "Risk transfer",
+     "Avoidance",
+     "Acceptance",
+     "Elimination"
+    ],
+    "a": 0,
+    "why": "Transfer.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Payment controls include:",
+    "opts": [
+     "Dual approval and authority limits",
+     "Fast payment",
+     "Full delegation",
+     "Cancellation"
+    ],
+    "a": 0,
+    "why": "Approval and limits.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A low-impact high-probability risk is managed with:",
+    "opts": [
+     "Routine procedures",
+     "A continuity plan",
+     "Full transfer",
+     "No action"
+    ],
+    "a": 0,
+    "why": "Routine procedures.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 500,000 and a 100,000 control cutting it 40% give a net saving of:",
+    "opts": [
+     "100,000",
+     "200,000",
+     "400,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "200,000 - 100,000.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the loss",
      "Wrong"
     ]
    }

@@ -1288,6 +1288,91 @@
      "هذه الأصول",
      "جمع خاطئ"
     ]
+   },
+   {
+    "q": "تجميع شركة شقيقة (Associate) يكون بـ:",
+    "opts": [
+     "طريقة حقوق الملكية",
+     "التجميع الكامل",
+     "لا شيء",
+     "الاستبعاد"
+    ],
+    "a": 0,
+    "why": "حقوق الملكية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الشهرة في الميزانية تعني:",
+    "opts": [
+     "استحواذ بسعر أعلى من القيمة العادلة",
+     "خسارة",
+     "دين",
+     "إيراد"
+    ],
+    "a": 0,
+    "why": "سعر أعلى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نسبة السيولة الجيدة تعني:",
+    "opts": [
+     "قدرة على سداد الالتزامات القصيرة",
+     "ربحًا أعلى",
+     "دينًا أقل",
+     "مخزونًا أكبر"
+    ],
+    "a": 0,
+    "why": "سداد قصير الأجل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الدين تُحسب بعد الضريبة لأن:",
+    "opts": [
+     "الفوائد تُخصم ضريبيًا",
+     "الضريبة تُلغى",
+     "الدين مجاني",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "الفوائد تُخصم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ديون ٤٠٠٬٠٠٠ وحقوق ٦٠٠٬٠٠٠، الرفع:",
+    "opts": [
+     "٦٧٪",
+     "٤٠٪",
+     "٦٠٪",
+     "١٥٠٪"
+    ],
+    "a": 0,
+    "why": "٤٠٠ ÷ ٦٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه حصة الدين",
+     "هذه حصة الحقوق",
+     "مقلوب"
+    ]
    }
   ],
   "essay": [
@@ -2204,6 +2289,91 @@
      "That is liabilities",
      "That is assets",
      "Wrong sum"
+    ]
+   },
+   {
+    "q": "An associate is accounted for by:",
+    "opts": [
+     "The equity method",
+     "Full consolidation",
+     "Nothing",
+     "Elimination"
+    ],
+    "a": 0,
+    "why": "Equity method.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher goodwill means:",
+    "opts": [
+     "An acquisition above fair value",
+     "A loss",
+     "Debt",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Above fair value.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Good liquidity means:",
+    "opts": [
+     "Ability to pay short-term liabilities",
+     "Higher profit",
+     "Less debt",
+     "More inventory"
+    ],
+    "a": 0,
+    "why": "Short-term payment ability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Debt cost is taken after tax because:",
+    "opts": [
+     "Interest is tax deductible",
+     "Tax is cancelled",
+     "Debt is free",
+     "No difference"
+    ],
+    "a": 0,
+    "why": "Interest is deductible.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Debt of 400,000 and equity of 600,000 give gearing of:",
+    "opts": [
+     "67%",
+     "40%",
+     "60%",
+     "150%"
+    ],
+    "a": 0,
+    "why": "400 / 600.",
+    "whyopt": [
+     "Correct",
+     "That is the debt share",
+     "That is the equity share",
+     "Inverted"
     ]
    }
   ],

@@ -1389,6 +1389,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "مبدأ الحيطة يعني:",
+    "opts": [
+     "عدم المبالغة في الأصول والأرباح",
+     "المبالغة",
+     "التأجيل",
+     "الإخفاء"
+    ],
+    "a": 0,
+    "why": "عدم المبالغة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح الكافي يخدم:",
+    "opts": [
+     "فهم القارئ للقوائم",
+     "خفض الضريبة",
+     "زيادة الإيراد",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "فهم القارئ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أصل عمره ٥ سنوات استُخدم ٢، صافي القيمة الدفترية:",
+    "opts": [
+     "٣ أخماس التكلفة",
+     "نصفها",
+     "الكل",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "٣ أخماس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تدفق استثماري سالب كبير يعني:",
+    "opts": [
+     "استثمار في أصول",
+     "خسارة تشغيلية",
+     "سداد دين",
+     "توزيعات"
+    ],
+    "a": 0,
+    "why": "استثمار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "هذا تمويلي",
+     "هذا تمويلي"
+    ]
+   },
+   {
+    "q": "مبيعات ٩٠٠٬٠٠٠ وتكلفة مبيعات ٦٣٠٬٠٠٠، هامش الربح الإجمالي:",
+    "opts": [
+     "٣٠٪",
+     "٧٠٪",
+     "٤٠٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "٢٧٠ ÷ ٩٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه التكلفة",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2290,6 +2375,91 @@
     "whyopt": [
      "Correct",
      "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Prudence means:",
+    "opts": [
+     "Not overstating assets and profit",
+     "Overstating",
+     "Delaying",
+     "Concealing"
+    ],
+    "a": 0,
+    "why": "No overstatement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Adequate disclosure serves:",
+    "opts": [
+     "The reader understanding the statements",
+     "Lower tax",
+     "Higher revenue",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Reader understanding.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An asset with a five-year life used for two years has a carrying value of:",
+    "opts": [
+     "Three fifths of cost",
+     "Half",
+     "All",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Three fifths.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A large negative investing flow means:",
+    "opts": [
+     "Investment in assets",
+     "An operating loss",
+     "Debt repayment",
+     "Dividends"
+    ],
+    "a": 0,
+    "why": "Investment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "That is financing",
+     "That is financing"
+    ]
+   },
+   {
+    "q": "Sales of 900,000 with cost of sales of 630,000 give a gross margin of:",
+    "opts": [
+     "30%",
+     "70%",
+     "40%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "270 / 900.",
+    "whyopt": [
+     "Correct",
+     "That is the cost share",
      "Wrong",
      "Wrong"
     ]

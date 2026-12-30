@@ -1266,6 +1266,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "القيمة النهائية تُخصم بـ:",
+    "opts": [
+     "معدل الخصم على عدد السنوات",
+     "لا تُخصم",
+     "بمعدل النمو",
+     "بسعر السهم"
+    ],
+    "a": 0,
+    "why": "تُخصم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصدر تمويل يزيد الرفع:",
+    "opts": [
+     "الدين",
+     "إصدار أسهم",
+     "الأرباح المحتجزة",
+     "بيع أصل"
+    ],
+    "a": 0,
+    "why": "الدين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم شركة بخسارة دائمة:",
+    "opts": [
+     "القيمة قد تقترب من صافي الأصول",
+     "تُهمل",
+     "تساوي صفرًا",
+     "تُضاعف"
+    ],
+    "a": 0,
+    "why": "صافي الأصول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر سعر الفائدة على دين متغير تُدار بـ:",
+    "opts": [
+     "اتفاقية سعر فائدة",
+     "زيادة الدين",
+     "خفض السعر",
+     "زيادة المخزون"
+    ],
+    "a": 0,
+    "why": "اتفاقية سعر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٢ مليون قيمة و٧٥٠٬٠٠٠ ربح، المضاعف:",
+    "opts": [
+     "١٦",
+     "١٢",
+     "١٠",
+     "٢٠"
+    ],
+    "a": 0,
+    "why": "١٢ ÷ ٠٫٧٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2179,6 +2264,91 @@
     ],
     "a": 0,
     "why": "240,000 / 0.08.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Terminal value is discounted:",
+    "opts": [
+     "At the discount rate over the years",
+     "Not at all",
+     "At the growth rate",
+     "At the share price"
+    ],
+    "a": 0,
+    "why": "It is discounted.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A funding source that raises gearing is:",
+    "opts": [
+     "Debt",
+     "A share issue",
+     "Retained earnings",
+     "An asset sale"
+    ],
+    "a": 0,
+    "why": "Debt.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Valuing a loss-making company may rely on:",
+    "opts": [
+     "Net assets",
+     "Ignoring it",
+     "Zero",
+     "Doubling"
+    ],
+    "a": 0,
+    "why": "Net assets.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Interest risk on floating debt is managed with:",
+    "opts": [
+     "An interest rate agreement",
+     "More debt",
+     "A price cut",
+     "More inventory"
+    ],
+    "a": 0,
+    "why": "A rate agreement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A value of 12 million on a profit of 750,000 implies a multiple of:",
+    "opts": [
+     "16",
+     "12",
+     "10",
+     "20"
+    ],
+    "a": 0,
+    "why": "12 / 0.75.",
     "whyopt": [
      "Correct",
      "Wrong",
