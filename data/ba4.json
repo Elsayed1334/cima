@@ -1,0 +1,989 @@
+{
+ "slug": "ba4",
+ "crumb_ar": "إتقان CIMA · شهادة الأعمال · BA4",
+ "crumb_en": "Itqan CIMA · Certificate · BA4",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA4 هي مادة الأخلاق والحوكمة والقانون: أخلاقيات الأعمال والصراع الأخلاقي (٣٠٪)، حوكمة الشركات والضوابط والمسؤولية الاجتماعية (٤٥٪)، مبادئ النظام القانوني وعقود العمل (١٥٪)، وإدارة الشركات (١٠٪). والوزن الأكبر للحوكمة لأنها الإطار الذي يحمي الأرقام التي تدرسها في BA1 وBA3."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: القانون يحدد الحد الأدنى، والأخلاق تحدد ما فوقه، والحوكمة هي الآلية التي تجعل الاثنين يعملان داخل المنشأة. والامتحان يسأل عن التصرف الصحيح في موقف، وعن الجهة المختصة، وعن الفرق بين المسؤولية القانونية والأخلاقية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA4 is the ethics, governance and law subject: business ethics and ethical conflict (30%), corporate governance, controls and corporate social responsibility (45%), principles of the legal system and employment law (15%), and company administration (10%). Governance carries the largest weight because it is the framework protecting the numbers studied in BA1 and BA3."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: law sets the minimum, ethics sets what lies above it, and governance is the mechanism that makes both work inside the organisation. The exam asks for the correct action in a situation, the right authority, and the difference between legal and ethical responsibility."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) أخلاقيات الأعمال والصراع الأخلاقي (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "القرار الأخلاقي يُختبر بثلاثة أسئلة: قانوني؟ عادل لكل الأطراف؟ أقبله لو نُشر؟ والصراع الأخلاقي يظهر عندما تتعارض مصلحة شخصية أو ضغط إداري مع واجب مهني، أو عندما يتعارض واجب تجاه المنشأة مع واجب تجاه الجمهور. والحل يبدأ بتحديد الوقائع والقضايا، ثم مراجعة سياسة المنشأة والقانون، ثم استشارة الجهة المختصة، ثم قرار موثق."
+    },
+    {
+     "type": "h",
+     "t": "ب) الحوكمة والضوابط والمسؤولية الاجتماعية (٤٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "حوكمة الشركات هي توزيع السلطة والمسؤولية بين المساهمين والمجلس والإدارة: مجلس مستقل، لجنة مراجعة، فصل بين رئيس المجلس والمدير التنفيذي، ومراجعة داخلية مستقلة، وإفصاح. والضوابط الداخلية تحمي الأصول وتؤكد دقة السجلات بفصل المهام والصلاحيات والمطابقات. والمسؤولية الاجتماعية تعني التزام المنشأة تجاه العاملين والمجتمع والبيئة، وتُقاس بما تفعله لا بما تعلنه."
+    },
+    {
+     "type": "h",
+     "t": "ج) النظام القانوني وعقود العمل (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "العقد ينشأ بالإيجاب والقبول والمقابل والأهلية والقصد، ويبطل أو يُفسخ بحسب الحالة، ويُفسَّر بحسب نصوصه وسياقه. وعقد العمل يحدد الأجر والساعات والإجازة والإشعار والإنهاء، والقانون يضع حدًّا أدنى لا يجوز النزول عنه ولو اتفق الطرفان."
+    },
+    {
+     "type": "h",
+     "t": "د) إدارة الشركات (١٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "تأسيس الشركة يتطلب مستندات تأسيس ونظام أساسي ورأس مال، والإدارة تُمارس عبر قرارات المساهمين والمجلس، وتُحفظ سجلات قانونية (سجل المساهمين والاجتماعات)، ويُقدَّم إفصاح سنوي للجهة الرسمية. والإخلال بهذه الإجراءات يُعرّض الشركة ومديريها لمسؤولية قانونية."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Business ethics and ethical conflict (30%)"
+    },
+    {
+     "type": "p",
+     "t": "An ethical decision is tested by three questions: legal, fair to every party, acceptable if published? Ethical conflict appears when a personal interest or managerial pressure clashes with a professional duty, or when duty to the organisation clashes with duty to the public. Resolution starts with establishing the facts and issues, then reviewing policy and law, then consulting the appropriate authority, then a documented decision."
+    },
+    {
+     "type": "h",
+     "t": "B) Governance, controls and CSR (45%)"
+    },
+    {
+     "type": "p",
+     "t": "Corporate governance is the distribution of power and responsibility among shareholders, the board and management: an independent board, an audit committee, separation of chair and chief executive, independent internal audit and disclosure. Internal controls protect assets and assure records through segregation of duties, authority limits and reconciliation. Corporate social responsibility is the organisation obligation to employees, community and environment, measured by what it does rather than what it announces."
+    },
+    {
+     "type": "h",
+     "t": "C) The legal system and employment law (15%)"
+    },
+    {
+     "type": "p",
+     "t": "A contract forms through offer, acceptance, consideration, capacity and intention, may be void or terminated depending on the case, and is interpreted by its terms and context. An employment contract sets pay, hours, leave, notice and termination, and the law sets a floor that the parties cannot contract below."
+    },
+    {
+     "type": "h",
+     "t": "D) Company administration (10%)"
+    },
+    {
+     "type": "p",
+     "t": "Forming a company requires incorporation documents, articles and capital; management operates through shareholder and board resolutions; statutory records are kept for shareholders and meetings; and an annual filing goes to the official registry. Failure in these procedures exposes the company and its directors to legal liability."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، هذه المادة تحمي المحاسب: من يعرف الإجراء يعرف كيف يعترض ويوثق ويصعّد. وأكثر المواقف شيوعًا ليس الاحتيال الصريح بل ضغط على الأرقام أو طلب تجاوز صلاحية أو قبول هدية من مورد."
+    },
+    {
+     "type": "p",
+     "t": "والجانب القانوني عملي أيضًا: عقد عمل غير مكتوب، أو إنهاء بلا إشعار، أو عدم حفظ سجل اجتماعات — كلها مخاطر تظهر عند أول نزاع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice this subject protects the accountant: whoever knows the procedure knows how to object, document and escalate. The commonest situation is not outright fraud but pressure on the numbers, a request to bypass authority, or accepting a supplier gift."
+    },
+    {
+     "type": "p",
+     "t": "The legal side is practical too: an unwritten employment contract, a termination without notice, or missing minutes of meetings are all risks that surface at the first dispute."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "موقف: مورد يرسل هدية بقيمة ٣٬٠٠٠ لموظف مشتريات قبل تجديد عقد سنوي قيمته ٥٠٠٬٠٠٠، وسياسة المنشأة تحدد حدًّا للهدايا ٢٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "تحليل الموقف",
+     "lines": [
+      [
+       "القيمة مقابل حد السياسة",
+       "٣٬٠٠٠ مقابل ٢٠٠ → تجاوز واضح"
+      ],
+      [
+       "الأثر المحتمل",
+       "تأثير على قرار تجديد بقيمة ٥٠٠٬٠٠٠ (٠٫٦٪ من قيمة العقد)"
+      ],
+      [
+       "التصنيف",
+       "تضارب مصالح محتمل ويخالف سياسة المنشأة"
+      ],
+      [
+       "الإجراء الصحيح",
+       "رفض الهدية وإبلاغ المسؤول عنها كتابةً وتسجيلها في سجل الهدايا"
+      ],
+      [
+       "لو كانت الهدية رمزية داخل الحد",
+       "يجوز قبولها بعد إفصاح وتسجيل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: العبرة ليست في قيمة الهدية وحدها بل في توقيتها وصلتها بقرار. والسياسة حددت ٢٠٠ لحماية القرار لا للتقليل من قيمة الهدية، وتجاوزها يجعل القرار قابلًا للطعن حتى لو كان سليحًا في جوهره. والتصرف الصحيح هو الرفض والإبلاغ والتوثيق، لا الرفض الصامت ولا القبول ثم الشكوى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Situation: a supplier sends a 3,000 gift to a purchasing officer just before a 500,000 annual contract renewal, while the policy sets a 200 gift limit."
+    },
+    {
+     "type": "calc",
+     "title": "Analysing the situation",
+     "lines": [
+      [
+       "Value against the policy limit",
+       "3,000 against 200, a clear breach"
+      ],
+      [
+       "Likely effect",
+       "Influence on a renewal worth 500,000 (0.6% of contract value)"
+      ],
+      [
+       "Classification",
+       "A potential conflict of interest and a policy breach"
+      ],
+      [
+       "Correct action",
+       "Decline, inform the responsible manager in writing and log it in the gift register"
+      ],
+      [
+       "If the gift were symbolic and within the limit",
+       "It may be accepted after disclosure and recording"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: what matters is not the gift value alone but its timing and link to a decision. The 200 limit exists to protect the decision, not to belittle the gift, and breaching it makes the decision contestable even when it was sound in substance. The right response is decline, report and document, not silent refusal and not acceptance followed by complaint."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القانون حد أدنى، والأخلاق ما فوقه، والحوكمة آلية التطبيق.",
+      "الحوكمة: مجلس مستقل، لجنة مراجعة، فصل الرئيس عن المدير التنفيذي، مراجعة داخلية مستقلة، إفصاح.",
+      "فصل المهام والصلاحيات والمطابقة ثلاث أدوات رقابية أساسية.",
+      "الهدايا: حد سياسة + إفصاح + سجل، والقرار المتأثر بالهدية قابل للطعن.",
+      "عقد العمل لا ينزل عن الحد القانوني ولو اتفق الطرفان.",
+      "خطأ شائع: اعتبار الهدية الرمزية مقبولة دائمًا بلا إفصاح.",
+      "خطأ شائع: الاعتماد على الإعلانات في تقييم المسؤولية الاجتماعية بدل الأفعال.",
+      "خطأ شائع: اعتبار الاستقالة أول رد على معضلة أخلاقية بدل آخر خطوة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Law is the floor, ethics what lies above it, and governance the mechanism of application.",
+      "Governance: an independent board, an audit committee, separation of chair and chief executive, independent internal audit, disclosure.",
+      "Segregation of duties, authority limits and reconciliation are the three basic controls.",
+      "Gifts: a policy limit, disclosure and a register, and a decision influenced by a gift is contestable.",
+      "An employment contract cannot go below the legal floor even if both parties agree.",
+      "Common error: treating a symbolic gift as always acceptable without disclosure.",
+      "Common error: judging CSR by announcements instead of actions.",
+      "Common error: treating resignation as the first response to a dilemma rather than the last."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA4 تعطي الإطار: قرار أخلاقي مُختبر، وحوكمة توزع السلطة والمسؤولية، وضوابط تحمي الأصول، وقانون يحدد الحد الأدنى، وإدارة شركة تحفظ السجلات. والقاعدة الجامعة: المحاسب مسؤول عن سلوكه، والإجراء الموثق هو ما يحميه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA4 supplies the framework: a tested ethical decision, governance distributing power and responsibility, controls protecting assets, law setting the floor, and company administration keeping records. The governing rule: the accountant is responsible for his own conduct, and documented procedure is what protects him."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "الأداة",
+      "المحتوى",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "اختبار القرار",
+       "قانوني؟ عادل؟ يقبل النشر؟",
+       "فحص سريع"
+      ],
+      [
+       "مبادئ الحوكمة",
+       "مجلس مستقل ولجنة مراجعة وفصل الأدوار",
+       "الإطار"
+      ],
+      [
+       "الضوابط الداخلية",
+       "فصل المهام والصلاحيات والمطابقة",
+       "حماية الأصول"
+      ],
+      [
+       "عناصر العقد",
+       "إيجاب وقبول ومقابل وأهلية وقصد",
+       "صحة العقد"
+      ],
+      [
+       "حد الهدايا",
+       "سياسة + إفصاح + سجل",
+       "تضارب المصالح"
+      ]
+     ],
+     "title": "أدوات BA4"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Tool",
+      "Content",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Decision test",
+       "Legal? Fair? Publishable?",
+       "Quick check"
+      ],
+      [
+       "Governance principles",
+       "Independent board, audit committee, separated roles",
+       "Framework"
+      ],
+      [
+       "Internal controls",
+       "Segregation, authority limits, reconciliation",
+       "Asset protection"
+      ],
+      [
+       "Contract elements",
+       "Offer, acceptance, consideration, capacity, intention",
+       "Validity"
+      ],
+      [
+       "Gift limit",
+       "Policy, disclosure, register",
+       "Conflicts of interest"
+      ]
+     ],
+     "title": "BA4 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "BA4 — أساسيات الأخلاقيات والحوكمة وقانون الأعمال",
+  "sub": "المادة الرابعة في شهادة الأعمال: أخلاقيات الأعمال ٣٠٪، الحوكمة والضوابط والمسؤولية الاجتماعية ٤٥٪، النظام القانوني وعقود العمل ١٥٪، وإدارة الشركات ١٠٪ — بحالة عملية محللة.",
+  "tree": [
+   {
+    "t": "أخلاقيات الأعمال",
+    "kids": [
+     "القرار الأخلاقي",
+     "الصراع الأخلاقي",
+     "تضارب المصالح"
+    ]
+   },
+   {
+    "t": "الحوكمة والضوابط",
+    "kids": [
+     "المجلس واللجان",
+     "فصل المهام",
+     "المسؤولية الاجتماعية"
+    ]
+   },
+   {
+    "t": "القانون وعقود العمل",
+    "kids": [
+     "تكوين العقد",
+     "الحد الأدنى القانوني",
+     "الإنهاء"
+    ]
+   },
+   {
+    "t": "إدارة الشركة",
+    "kids": [
+     "التأسيس",
+     "السجلات",
+     "الإفصاح"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أي ضلع يحمي الأرقام مباشرة في الحوكمة؟",
+    "opts": [
+     "الإعلان التسويقي",
+     "لجنة المراجعة والمراجعة الداخلية المستقلة",
+     "زيادة المبيعات",
+     "تخفيض التكاليف"
+    ],
+    "a": 1,
+    "why": "لجنة المراجعة والمراجعة المستقلة هما آلية الإشراف على الأرقام.",
+    "whyopt": [
+     "لا علاقة.",
+     "صحيح.",
+     "ليس حوكمة.",
+     "ليس حوكمة."
+    ]
+   },
+   {
+    "q": "موظف مشتريات قبل هدية تتجاوز حد السياسة. التصرف:",
+    "opts": [
+     "القبول",
+     "الرفض والإبلاغ والتوثيق",
+     "القبول ثم الشكوى",
+     "تجاهل الأمر"
+    ],
+    "a": 1,
+    "why": "الرفض والإبلاغ والتسجيل يحمي القرار والموظف.",
+    "whyopt": [
+     "يخالف السياسة.",
+     "صحيح.",
+     "لا يحمي القرار.",
+     "تستر."
+    ]
+   },
+   {
+    "q": "عقد عمل يحدد أجرًا أقل من الحد القانوني:",
+    "opts": [
+     "صحيح إن وافق العامل",
+     "باطل في هذا البند",
+     "صحيح دائمًا",
+     "يُعدّل لاحقًا"
+    ],
+    "a": 1,
+    "why": "القانون حد أدنى لا يجوز النزول عنه.",
+    "whyopt": [
+     "الموافقة لا تصحح.",
+     "صحيح.",
+     "غير صحيح.",
+     "لا يُترك للتعديل."
+    ]
+   },
+   {
+    "q": "عناصر تكوين العقد:",
+    "opts": [
+     "إيجاب وقبول ومقابل وأهلية وقصد",
+     "توقيع فقط",
+     "دفع مقدم",
+     "شهادة طرف ثالث"
+    ],
+    "a": 0,
+    "why": "هذه العناصر الخمسة لصحة العقد.",
+    "whyopt": [
+     "صحيح.",
+     "غير كافٍ.",
+     "ليس عنصرًا.",
+     "ليست شرطًا."
+    ]
+   },
+   {
+    "q": "أي مما يلي ضابط داخلي؟",
+    "opts": [
+     "فصل المهام",
+     "زيادة الرواتب",
+     "تغيير المورد",
+     "إعلان تسويقي"
+    ],
+    "a": 0,
+    "why": "فصل المهام يمنع التعارض والاختلاس.",
+    "whyopt": [
+     "صحيح.",
+     "ليس ضابطًا.",
+     "ليس ضابطًا.",
+     "ليس ضابطًا."
+    ]
+   },
+   {
+    "q": "المسؤولية الاجتماعية تُقاس بـ:",
+    "opts": [
+     "الإعلانات",
+     "الأفعال والأثر",
+     "حجم الشركة",
+     "عدد الموظفين"
+    ],
+    "a": 1,
+    "why": "الأفعال لا الوعود.",
+    "whyopt": [
+     "غير كافٍ.",
+     "صحيح.",
+     "لا يحددها.",
+     "لا يحددها."
+    ]
+   },
+   {
+    "q": "تضارب المصالح يظهر عندما:",
+    "opts": [
+     "تزيد ساعات العمل",
+     "تؤثر مصلحة شخصية في قرار مهني",
+     "يطلب العميل خصمًا",
+     "يُطلب تقرير"
+    ],
+    "a": 1,
+    "why": "التأثير على الحكم هو جوهر التضارب.",
+    "whyopt": [
+     "لا علاقة.",
+     "صحيح.",
+     "قرار تجاري.",
+     "عمل عادي."
+    ]
+   },
+   {
+    "q": "الخطوة الأخيرة في معضلة أخلاقية بعد استنفاد القنوات:",
+    "opts": [
+     "التنفيذ",
+     "التصعيد الخارجي ثم الاستقالة",
+     "الصمت",
+     "التأجيل"
+    ],
+    "a": 1,
+    "why": "آخر الخيارات لا أولها.",
+    "whyopt": [
+     "مشاركة.",
+     "صحيح.",
+     "تستر.",
+     "ليس حلًا."
+    ]
+   },
+   {
+    "q": "مجلس الإدارة الفعّال يتضمن:",
+    "opts": [
+     "أعضاء مستقلين",
+     "جميعهم من الإدارة التنفيذية",
+     "عضوًا واحدًا",
+     "لا لجان"
+    ],
+    "a": 0,
+    "why": "الاستقلال شرط الرقابة الفعلية.",
+    "whyopt": [
+     "صحيح.",
+     "يفقد الاستقلال.",
+     "غير كافٍ.",
+     "اللجان ضرورية."
+    ]
+   },
+   {
+    "q": "أي بند يخالف الحوكمة؟",
+    "opts": [
+     "لجنة مراجعة مستقلة",
+     "الرئيس والمدير التنفيذي شخص واحد",
+     "إفصاح سنوي",
+     "مراجعة داخلية"
+    ],
+    "a": 1,
+    "why": "الجمع بين الرئاسة والتنفيذ يضعف الرقابة.",
+    "whyopt": [
+     "سليم.",
+     "صحيح.",
+     "سليم.",
+     "سليم."
+    ]
+   },
+   {
+    "q": "القانون يختلف عن الأخلاق في أن:",
+    "opts": [
+     "القانون حد أدنى ملزم",
+     "الأخلاق غير مهمة",
+     "القانون اختياري",
+     "الأخلاق ملزمة قانونًا"
+    ],
+    "a": 0,
+    "why": "القانون ملزم كحد أدنى، والأخلاق أوسع.",
+    "whyopt": [
+     "صحيح.",
+     "غير صحيح.",
+     "القانون ملزم.",
+     "الأخلاق ليست ملزمة قانونًا."
+    ]
+   },
+   {
+    "q": "حفظ سجل الاجتماعات وقرارات المساهمين:",
+    "opts": [
+     "اختياري",
+     "التزام إداري وقانوني",
+     "خاص بالإدارة",
+     "غير ضروري للشركات الصغيرة"
+    ],
+    "a": 1,
+    "why": "السجلات جزء من إدارة الشركة القانونية.",
+    "whyopt": [
+     "إلزامي.",
+     "صحيح.",
+     "ليس خاصًا.",
+     "ضروري للجميع."
+    ]
+   },
+   {
+    "q": "هدية رمزية داخل الحد السياسي:",
+    "opts": [
+     "ممنوعة دائمًا",
+     "يجوز قبولها بعد إفصاح وتسجيل",
+     "لا تُسجل",
+     "تُقبل سرًا"
+    ],
+    "a": 1,
+    "why": "الإفصاح والتسجيل هما الضمان.",
+    "whyopt": [
+     "ليست ممنوعة دائمًا.",
+     "صحيح.",
+     "تُسجل.",
+     "يخالف الشفافية."
+    ]
+   },
+   {
+    "q": "المدير الذي يتجاوز صلاحياته:",
+    "opts": [
+     "لا مسؤولية",
+     "مسؤول عن التجاوز",
+     "مسؤولية الشركة فقط",
+     "مسؤولية الموظف"
+    ],
+    "a": 1,
+    "why": "التجاوز مسؤولية شخصية إضافة لمسؤولية المنشأة.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "ليست وحدها.",
+     "ليست للموظف."
+    ]
+   },
+   {
+    "q": "أي مما يلي يعد احتيالًا في التقارير؟",
+    "opts": [
+     "إخفاء التزام مؤكد",
+     "الإفصاح عن خطأ",
+     "تسجيل مصروف في فترته",
+     "تأجيل إيراد غير محقق"
+    ],
+    "a": 0,
+    "why": "إخفاء الالتزامات يضلل المستخدمين.",
+    "whyopt": [
+     "صحيح.",
+     "سلوك سليم.",
+     "سلوك سليم.",
+     "سلوك سليم."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح مبادئ الحوكمة وكيف تحمي أرقام القوائم.",
+    "a": [
+     "الحوكمة توزع السلطة والمسؤولية: مجلس مستقل، لجنة مراجعة، فصل رئيس المجلس عن المدير التنفيذي، مراجعة داخلية مستقلة، إفصاح.",
+     "وتحمي الأرقام بثلاث طرق: الإشراف على إعداد التقارير، والرقابة على تجاوز الإدارة، والشفافية للمستخدمين الخارجيين.",
+     "وغيابها يسمح بتضليل من يملك السلطة التنفيذية، وهو أخطر من خطأ محاسبي عادي."
+    ]
+   },
+   {
+    "q": "قارن بين المسؤولية القانونية والأخلاقية للمحاسب بمثال.",
+    "a": [
+     "القانونية هي ما يفرضه القانون واللوائح والمعايير: تسجيل صحيح وإفصاح وإقرارات. والأخلاقية أوسع: الصدق والعدالة وتجنب تضارب المصالح.",
+     "مثال: تأجيل مصروف مستحق قد يكون غير قانوني إن خالف المعايير وأدى لتضليل، وغير أخلاقي حتى لو لم يخالف نصًا لأنه يخفي الحقيقة.",
+     "والمحاسب مسؤول عن سلوكه، والتصعيد الموثق هو ما يحميه مهنيًا وقانونيًا."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "BA4 — Fundamentals of Ethics, Corporate Governance and Business Law",
+  "sub": "The fourth Certificate subject: business ethics 30%, governance, controls and CSR 45%, the legal system and employment law 15%, and company administration 10%, with a worked case.",
+  "tree": [
+   {
+    "t": "Business ethics",
+    "kids": [
+     "Ethical decisions",
+     "Ethical conflict",
+     "Conflicts of interest"
+    ]
+   },
+   {
+    "t": "Governance and controls",
+    "kids": [
+     "Board and committees",
+     "Segregation of duties",
+     "CSR"
+    ]
+   },
+   {
+    "t": "Law and employment",
+    "kids": [
+     "Contract formation",
+     "Legal minimum",
+     "Termination"
+    ]
+   },
+   {
+    "t": "Company administration",
+    "kids": [
+     "Incorporation",
+     "Records",
+     "Filing"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Which governance element protects the numbers directly?",
+    "opts": [
+     "Marketing announcement",
+     "The audit committee and independent internal audit",
+     "Higher sales",
+     "Lower costs"
+    ],
+    "a": 1,
+    "why": "The audit committee and independent audit are the oversight mechanism over the numbers.",
+    "whyopt": [
+     "Unrelated.",
+     "Correct.",
+     "Not governance.",
+     "Not governance."
+    ]
+   },
+   {
+    "q": "A purchasing officer receives a gift above the policy limit. The action:",
+    "opts": [
+     "Accept",
+     "Decline, report and document",
+     "Accept then complain",
+     "Ignore it"
+    ],
+    "a": 1,
+    "why": "Declining, reporting and recording protect both the decision and the officer.",
+    "whyopt": [
+     "Breaches policy.",
+     "Correct.",
+     "Does not protect the decision.",
+     "Concealment."
+    ]
+   },
+   {
+    "q": "An employment contract setting pay below the legal minimum is:",
+    "opts": [
+     "Valid if the worker agrees",
+     "Void in that clause",
+     "Always valid",
+     "Adjusted later"
+    ],
+    "a": 1,
+    "why": "The law is a floor the parties cannot contract below.",
+    "whyopt": [
+     "Consent does not cure it.",
+     "Correct.",
+     "Untrue.",
+     "Not left for later."
+    ]
+   },
+   {
+    "q": "The elements of a valid contract are:",
+    "opts": [
+     "Offer, acceptance, consideration, capacity, intention",
+     "A signature only",
+     "A deposit",
+     "A third-party certificate"
+    ],
+    "a": 0,
+    "why": "These five elements make a contract valid.",
+    "whyopt": [
+     "Correct.",
+     "Not enough.",
+     "Not an element.",
+     "Not a condition."
+    ]
+   },
+   {
+    "q": "Which is an internal control?",
+    "opts": [
+     "Segregation of duties",
+     "Raising salaries",
+     "Changing supplier",
+     "A marketing campaign"
+    ],
+    "a": 0,
+    "why": "Segregation prevents conflict and theft.",
+    "whyopt": [
+     "Correct.",
+     "Not a control.",
+     "Not a control.",
+     "Not a control."
+    ]
+   },
+   {
+    "q": "Corporate social responsibility is measured by:",
+    "opts": [
+     "Announcements",
+     "Actions and impact",
+     "Company size",
+     "Headcount"
+    ],
+    "a": 1,
+    "why": "Actions, not promises.",
+    "whyopt": [
+     "Not enough.",
+     "Correct.",
+     "It does not define it.",
+     "It does not define it."
+    ]
+   },
+   {
+    "q": "A conflict of interest appears when:",
+    "opts": [
+     "Working hours rise",
+     "A personal interest influences a professional decision",
+     "A customer asks for a discount",
+     "A report is requested"
+    ],
+    "a": 1,
+    "why": "Influence over judgement is the core of the conflict.",
+    "whyopt": [
+     "Unrelated.",
+     "Correct.",
+     "A commercial decision.",
+     "Normal work."
+    ]
+   },
+   {
+    "q": "The last step in an ethical dilemma after the channels are exhausted:",
+    "opts": [
+     "Comply",
+     "Escalate externally then resign",
+     "Stay silent",
+     "Postpone"
+    ],
+    "a": 1,
+    "why": "The last option, not the first.",
+    "whyopt": [
+     "Participation.",
+     "Correct.",
+     "Concealment.",
+     "Not a resolution."
+    ]
+   },
+   {
+    "q": "An effective board includes:",
+    "opts": [
+     "Independent members",
+     "Only executive management",
+     "A single member",
+     "No committees"
+    ],
+    "a": 0,
+    "why": "Independence is the condition for real oversight.",
+    "whyopt": [
+     "Correct.",
+     "It loses independence.",
+     "Not enough.",
+     "Committees are essential."
+    ]
+   },
+   {
+    "q": "Which breaches governance?",
+    "opts": [
+     "An independent audit committee",
+     "One person as chair and chief executive",
+     "Annual disclosure",
+     "Internal audit"
+    ],
+    "a": 1,
+    "why": "Combining the two roles weakens oversight.",
+    "whyopt": [
+     "Sound.",
+     "Correct.",
+     "Sound.",
+     "Sound."
+    ]
+   },
+   {
+    "q": "Law differs from ethics because:",
+    "opts": [
+     "Law is a binding minimum",
+     "Ethics do not matter",
+     "Law is optional",
+     "Ethics are legally binding"
+    ],
+    "a": 0,
+    "why": "Law binds as a floor while ethics reaches further.",
+    "whyopt": [
+     "Correct.",
+     "Untrue.",
+     "Law is binding.",
+     "Ethics are not legally binding."
+    ]
+   },
+   {
+    "q": "Keeping minutes and shareholder resolutions is:",
+    "opts": [
+     "Optional",
+     "A legal and administrative duty",
+     "Management private",
+     "Unnecessary for small companies"
+    ],
+    "a": 1,
+    "why": "Records are part of lawful company administration.",
+    "whyopt": [
+     "Mandatory.",
+     "Correct.",
+     "Not private.",
+     "Necessary for all."
+    ]
+   },
+   {
+    "q": "A symbolic gift within the policy limit:",
+    "opts": [
+     "Always forbidden",
+     "May be accepted after disclosure and recording",
+     "Is not recorded",
+     "Is accepted quietly"
+    ],
+    "a": 1,
+    "why": "Disclosure and recording are the safeguard.",
+    "whyopt": [
+     "Not always forbidden.",
+     "Correct.",
+     "It is recorded.",
+     "Breaches transparency."
+    ]
+   },
+   {
+    "q": "A manager exceeding his authority:",
+    "opts": [
+     "Bears no responsibility",
+     "Is responsible for the excess",
+     "Only the company is responsible",
+     "Only the employee is"
+    ],
+    "a": 1,
+    "why": "Excess authority is personal responsibility alongside the organisation.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Not alone.",
+     "Not the employee."
+    ]
+   },
+   {
+    "q": "Which is fraudulent reporting?",
+    "opts": [
+     "Hiding a confirmed liability",
+     "Disclosing an error",
+     "Recording an expense in its period",
+     "Deferring unearned revenue"
+    ],
+    "a": 0,
+    "why": "Hiding liabilities misleads users.",
+    "whyopt": [
+     "Correct.",
+     "Sound.",
+     "Sound.",
+     "Sound."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain governance principles and how they protect the numbers in the statements.",
+    "a": [
+     "Governance distributes power and responsibility: an independent board, an audit committee, separation of chair and chief executive, independent internal audit and disclosure.",
+     "It protects the numbers in three ways: oversight of reporting, control over management override, and transparency for external users.",
+     "Without it, whoever holds executive power can mislead, which is more dangerous than an ordinary accounting error."
+    ]
+   },
+   {
+    "q": "Compare the accountant legal and ethical responsibility with an example.",
+    "a": [
+     "Legal responsibility is what law, regulation and standards impose: correct recording, disclosure and filings. Ethical responsibility is wider: honesty, fairness and avoiding conflicts of interest.",
+     "Example: deferring an accrued expense may be unlawful where it breaches standards and misleads, and is unethical even where no clause is broken because it conceals the truth.",
+     "The accountant is responsible for his conduct, and documented escalation is what protects him professionally and legally."
+    ]
+   }
+  ]
+ }
+}

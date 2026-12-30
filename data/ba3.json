@@ -1,0 +1,1047 @@
+{
+ "slug": "ba3",
+ "crumb_ar": "إتقان CIMA · شهادة الأعمال · BA3",
+ "crumb_en": "Itqan CIMA · Certificate · BA3",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA3 هي المادة التي تُعلّمك كيف تُبنى القوائم من المعاملة: مبادئ ومفاهيم ولوائح (١٠٪)، ثم تسجيل المعاملات (٥٠٪ وهو نصف المادة)، ثم إعداد حسابات المنشأة الفردية (٣٠٪)، ثم تحليل القوائم (١٠٪). والوزن الأكبر للتسجيل يعني أن الامتحان يطلب منك القيد والترحيل والتسوية أكثر من أي شيء آخر."
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة التي تحكم المادة: كل قيد متوازن، وكل رقم في القوائم يمكن تتبعه إلى معاملة، وكل تسوية تُفسَّر. ومن غير هذا الترتيب يصبح الرصيد رقمًا بلا معنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA3 teaches how statements are built from the transaction: principles, concepts and regulations (10%), then recording transactions (50%, half the subject), then preparing accounts for single entities (30%) and analysing statements (10%). The heavy weight on recording means the exam asks for entries, postings and adjustments more than anything else."
+    },
+    {
+     "type": "p",
+     "t": "The rule that governs the subject: every entry balances, every number in the statements traces to a transaction, and every adjustment is explained. Without that order a balance is a number with no meaning."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) المبادئ والمفاهيم واللوائح (١٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الاستحقاق يعترف بالإيراد عند تحققه والمصروف عند حدوثه، والمقابلة تحمّل المصروف على فترة إيراده، والحيطة تمنع المبالغة في الأصول والأرباح، والاستمرارية تفترض استمرار النشاط، والتكلفة التاريخية أساس القياس الأولي. واللوائح تحدد شكل القوائم ومتطلبات الإفصاح، والمعايير تحدد الاعتراف والقياس."
+    },
+    {
+     "type": "h",
+     "t": "ب) تسجيل المعاملات (٥٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "كل معاملة لها طرفان: مدين ودائن. وتُسجل في دفتر اليومية زمنيًا، وتُرحّل إلى دفتر الأستاذ حيث يُجمع كل حساب، ثم يُستخرج ميزان المراجعة. والتسويات في نهاية الفترة خمسة أنواع: مخزون آخر الفترة، الإهلاك، المصروفات المستحقة، المصروفات المقدمة، والإيرادات المستحقة أو المقدمة. وميزان المراجعة المتوازن لا يعني صحة القيود، ولذلك تُجرى التسويات والمراجعة."
+    },
+    {
+     "type": "h",
+     "t": "ج) إعداد حسابات المنشأة الفردية (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "تُعد قائمة الدخل من الإيراد ناقص تكلفة المبيعات ناقص المصروفات، وقائمة المركز المالي من الأصول والالتزامات ورأس المال، ويُضاف الربح ويُخصم المسحوبات الشخصية للوصول إلى رأس المال الختامي. والقاعدة: رأس المال الختامي = رأس المال الأول + الربح − المسحوبات (+ أي إضافات)."
+    },
+    {
+     "type": "h",
+     "t": "د) تحليل القوائم (١٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "النسب الأساسية: التداول والسريعة للسيولة، والرفع للمخاطرة، ودوران المخزون والمدينين للنشاط، وهامش الربح الإجمالي والصافي للربحية. وتُقرأ في اتجاه زمني، ويُفسَّر تغيرها بسبب لا برقم."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Principles, concepts and regulations (10%)"
+    },
+    {
+     "type": "p",
+     "t": "Accrual recognises revenue when earned and expense when incurred, matching charges the expense to the period of its revenue, prudence prevents overstating assets and profit, going concern assumes continuity, and historical cost is the initial measurement basis. Regulations set the statement format and disclosure, and standards set recognition and measurement."
+    },
+    {
+     "type": "h",
+     "t": "B) Recording transactions (50%)"
+    },
+    {
+     "type": "p",
+     "t": "Every transaction has two sides, debit and credit. It is recorded in the journal chronologically, posted to the ledger where each account accumulates, and a trial balance is extracted. Five period-end adjustments follow: closing inventory, depreciation, accrued expenses, prepaid expenses and accrued or deferred income. A balanced trial balance does not prove correct entries, which is why adjustments and review come after it."
+    },
+    {
+     "type": "h",
+     "t": "C) Accounts for single entities (30%)"
+    },
+    {
+     "type": "p",
+     "t": "The income statement runs from revenue less cost of sales less expenses, and the balance sheet from assets, liabilities and capital, adding profit and deducting drawings to reach closing capital. The rule: closing capital = opening capital + profit - drawings, plus any additional capital introduced."
+    },
+    {
+     "type": "h",
+     "t": "D) Analysis of statements (10%)"
+    },
+    {
+     "type": "p",
+     "t": "The core ratios are current and quick for liquidity, leverage for risk, inventory and receivable turnover for activity, and gross and net margin for profitability. They are read over time and their movement is explained by a cause rather than by the number itself."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، المادة هي يومك: قيد فاتورة، تسجيل تحصيل، جرد، إهلاك، ثم إقفال. والخطأ الذي يكلّف أكثر هو تأجيل التسجيل ثم إدخال كل شيء في يوم واحد، فتصير التسويات عملية إنقاذ لا مراجعة."
+    },
+    {
+     "type": "p",
+     "t": "والجانب الثاني: المنشأة الفردية تختلف عن الشركة في رأس المال والمسحوبات والتوزيعات، والخلط بينها ينتج قائمة مركز مالي لا تتوازن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice the subject is your day: recording an invoice, a collection, a count, depreciation, then closing. The costliest error is deferring entries and posting everything in one day, which turns adjustment into rescue rather than review."
+    },
+    {
+     "type": "p",
+     "t": "The second point: a sole trader differs from a company in capital, drawings and dividends, and confusing them produces a balance sheet that does not balance."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "منشأة فردية: رأس المال أول الفترة ١٠٠٬٠٠٠ (نقد ٧٥٬٠٠٠ + مخزون ٢٥٬٠٠٠). خلال الفترة: مبيعات ٣٠٠٬٠٠٠ (نقد ٢٢٠٬٠٠٠ وآجل ٨٠٬٠٠٠)، مشتريات ١٨٠٬٠٠٠ (نقد ١٢٠٬٠٠٠ وآجل ٦٠٬٠٠٠)، مصروفات مدفوعة ٤٥٬٠٠٠، ومخزون آخر الفترة ٣٥٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "القوائم من الأرصدة",
+     "lines": [
+      [
+       "النقد = ٧٥٬٠٠٠ + ٢٢٠٬٠٠٠ − ١٢٠٬٠٠٠ − ٤٥٬٠٠٠",
+       "١٣٠٬٠٠٠"
+      ],
+      [
+       "المدينون = ٨٠٬٠٠٠ − التحصيلات (٥٠٬٠٠٠ ما زالت مستحقة)",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "الدائنون = ٦٠٬٠٠٠ − المسدد (٣٠٬٠٠٠ ما زالت مستحقة)",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "تكلفة المبيعات = ٢٥٬٠٠٠ + ١٨٠٬٠٠٠ − ٣٥٬٠٠٠",
+       "١٧٠٬٠٠٠"
+      ],
+      [
+       "الربح = ٣٠٠٬٠٠٠ − ١٧٠٬٠٠٠ − ٤٥٬٠٠٠",
+       "٨٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المركز المالي",
+     "lines": [
+      [
+       "الأصول: نقد ١٣٠٬٠٠٠ + مدينون ٥٠٬٠٠٠ + مخزون ٣٥٬٠٠٠",
+       "٢١٥٬٠٠٠"
+      ],
+      [
+       "الالتزامات: دائنون",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "رأس المال الختامي = ١٠٠٬٠٠٠ + ٨٥٬٠٠٠ − مسحوبات ٠",
+       "١٨٥٬٠٠٠"
+      ],
+      [
+       "الإجمالي: ٣٠٬٠٠٠ + ١٨٥٬٠٠٠",
+       "٢١٥٬٠٠٠ ✓"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: كل رقم جاء من معاملة أو تسوية، والتوازن تحقق لأن كل قيد متوازن ولأن المخزون الافتتاحي دخل في تكلفة المبيعات. ولو نُسي المخزون الافتتاحي لارتفع الربح ٢٥٬٠٠٠ ولما توازنت الميزانية. ولو حُسبت المشتريات مصروفًا كاملًا بدل تكلفة مبيعات لانخفض الربح وأُغفل المخزون الختامي كأصل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A sole trader: opening capital 100,000 (cash 75,000 and inventory 25,000). During the period: sales 300,000 (220,000 cash and 80,000 credit), purchases 180,000 (120,000 cash and 60,000 credit), expenses paid 45,000, and closing inventory 35,000."
+    },
+    {
+     "type": "calc",
+     "title": "Building the statements",
+     "lines": [
+      [
+       "Cash = 75,000 + 220,000 - 120,000 - 45,000",
+       "130,000"
+      ],
+      [
+       "Receivables = 80,000 less collections (50,000 still outstanding)",
+       "50,000"
+      ],
+      [
+       "Payables = 60,000 less payments (30,000 still outstanding)",
+       "30,000"
+      ],
+      [
+       "Cost of sales = 25,000 + 180,000 - 35,000",
+       "170,000"
+      ],
+      [
+       "Profit = 300,000 - 170,000 - 45,000",
+       "85,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Balance sheet",
+     "lines": [
+      [
+       "Assets: cash 130,000 + receivables 50,000 + inventory 35,000",
+       "215,000"
+      ],
+      [
+       "Liabilities: payables",
+       "30,000"
+      ],
+      [
+       "Closing capital = 100,000 + 85,000 - drawings 0",
+       "185,000"
+      ],
+      [
+       "Total: 30,000 + 185,000",
+       "215,000 checked"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: every number came from a transaction or an adjustment, and the balance holds because every entry balances and because opening inventory entered cost of sales. Had opening inventory been omitted, profit would be overstated by 25,000 and the balance sheet would not balance; had purchases been expensed in full instead of cost of sales, profit would fall and closing inventory would be missing as an asset."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الاستحقاق والمقابلة والحيطة والاستمرارية أربعة مبادئ تُسأل في كل امتحان.",
+      "كل قيد: مدين = دائن، والميزانية تتوازن لأن القيود متوازنة لا لأن الأرقام صحيحة.",
+      "تكلفة المبيعات = مخزون أول + مشتريات − مخزون آخر.",
+      "رأس المال الختامي = رأس المال الأول + الربح − المسحوبات.",
+      "ميزان المراجعة لا يكشف القيد في الحساب الخطأ أو المكرر أو المحذوف بالكامل.",
+      "خطأ شائع: معاملة المشتريات بالأجل تُسجل مصروفًا بدل أصل والتزام.",
+      "خطأ شائع: إغفال الإهلاك لأنه «غير نقدي» — هو مصروف واجب.",
+      "خطأ شائع: الخلط بين المسحوبات والمصروف في المنشأة الفردية."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Accrual, matching, prudence and going concern are tested in every exam.",
+      "Every entry: debit equals credit, and the balance sheet balances because entries balance, not because the numbers are right.",
+      "Cost of sales = opening inventory + purchases - closing inventory.",
+      "Closing capital = opening capital + profit - drawings.",
+      "A trial balance hides an entry in the wrong account, a duplicate, or a wholly omitted entry.",
+      "Common error: recording a credit purchase as an expense instead of an asset and a liability.",
+      "Common error: omitting depreciation because it is non-cash; it is a required expense.",
+      "Common error: confusing drawings with an expense in a sole trader."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA3 تبني القوائم من المعاملة: مبادئ تحكم الاعتراف، وقيد مزدوج ودورة محاسبية، وتسويات نهاية الفترة، ثم قوائم المنشأة الفردية ونسبها. والقاعدة الجامعة: كل رقم له مصدر، وكل تسوية لها سبب مكتوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA3 builds the statements from the transaction: principles governing recognition, double entry and the accounting cycle, period-end adjustments, then the sole trader statements and their ratios. The governing rule: every number has a source and every adjustment a written reason."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "معادلة الميزانية",
+       "الأصول = الالتزامات + رأس المال",
+       "أساس التسجيل"
+      ],
+      [
+       "تكلفة المبيعات",
+       "مخزون أول + مشتريات − مخزون آخر",
+       "قائمة الدخل"
+      ],
+      [
+       "رأس المال الختامي",
+       "رأس المال الأول + الربح − المسحوبات",
+       "المركز المالي"
+      ],
+      [
+       "الإهلاك بالقسط الثابت",
+       "(التكلفة − المتبقي) ÷ العمر",
+       "مصروف غير نقدي"
+      ],
+      [
+       "نسبة التداول",
+       "المتداول ÷ الالتزامات المتداولة",
+       "السيولة"
+      ],
+      [
+       "هامش الربح الإجمالي",
+       "(المبيعات − تكلفة المبيعات) ÷ المبيعات",
+       "الربحية"
+      ]
+     ],
+     "title": "معادلات BA3"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Balance sheet equation",
+       "Assets = Liabilities + Capital",
+       "Recording basis"
+      ],
+      [
+       "Cost of sales",
+       "Opening inventory + purchases - closing inventory",
+       "Income statement"
+      ],
+      [
+       "Closing capital",
+       "Opening capital + profit - drawings",
+       "Balance sheet"
+      ],
+      [
+       "Straight-line depreciation",
+       "(Cost - residual) / life",
+       "Non-cash expense"
+      ],
+      [
+       "Current ratio",
+       "Current assets / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Gross margin",
+       "(Sales - cost of sales) / sales",
+       "Profitability"
+      ]
+     ],
+     "title": "BA3 equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "BA3 — أساسيات المحاسبة المالية",
+  "sub": "المادة الثالثة في شهادة الأعمال: مبادئ ولوائح ١٠٪، تسجيل المعاملات ٥٠٪، إعداد حسابات المنشأة الفردية ٣٠٪، وتحليل القوائم ١٠٪ — بمثال كامل من الأرصدة إلى الميزانية.",
+  "tree": [
+   {
+    "t": "المبادئ واللوائح",
+    "kids": [
+     "الاستحقاق",
+     "المقابلة",
+     "الحيطة",
+     "الاستمرارية"
+    ]
+   },
+   {
+    "t": "تسجيل المعاملات",
+    "kids": [
+     "القيد المزدوج",
+     "اليومية",
+     "الأستاذ",
+     "ميزان المراجعة",
+     "التسويات"
+    ]
+   },
+   {
+    "t": "حسابات المنشأة الفردية",
+    "kids": [
+     "قائمة الدخل",
+     "المركز المالي",
+     "رأس المال والمسحوبات"
+    ]
+   },
+   {
+    "t": "التحليل",
+    "kids": [
+     "السيولة",
+     "الربحية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مخزون أول ٢٥٬٠٠٠ ومشتريات ١٨٠٬٠٠٠ ومخزون آخر ٣٥٬٠٠٠. تكلفة المبيعات:",
+    "opts": [
+     "١٧٠٬٠٠٠",
+     "١٩٠٬٠٠٠",
+     "٢٠٥٬٠٠٠",
+     "١٤٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٥٬٠٠٠ + ١٨٠٬٠٠٠ − ٣٥٬٠٠٠ = ١٧٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "نسي المخزون الآخر.",
+     "جمع بدل طرح.",
+     "طرح خطأ."
+    ]
+   },
+   {
+    "q": "شراء بضاعة بالأجل ١٠٬٠٠٠. القيد:",
+    "opts": [
+     "مدين مصروف / دائن نقدية",
+     "مدين مخزون / دائن دائنون",
+     "مدين دائنون / دائن مخزون",
+     "مدين نقدية / دائن مخزون"
+    ],
+    "a": 1,
+    "why": "أصل مقابل التزام.",
+    "whyopt": [
+     "لا نقد ولا مصروف.",
+     "صحيح.",
+     "عكس القيد.",
+     "لا نقد."
+    ]
+   },
+   {
+    "q": "مصروف مدفوع مقدمًا يُسجل:",
+    "opts": [
+     "مصروفًا كاملًا",
+     "أصلًا",
+     "التزامًا",
+     "إيرادًا"
+    ],
+    "a": 1,
+    "why": "نصيب الفترات القادمة أصل.",
+    "whyopt": [
+     "يخالف الاستحقاق.",
+     "صحيح.",
+     "ليس التزامًا.",
+     "ليس إيرادًا."
+    ]
+   },
+   {
+    "q": "رأس المال ١٠٠٬٠٠٠ والربح ٨٥٬٠٠٠ والمسحوبات ٢٠٬٠٠٠. رأس المال الختامي:",
+    "opts": [
+     "١٦٥٬٠٠٠",
+     "١٨٥٬٠٠٠",
+     "٢٠٥٬٠٠٠",
+     "١٤٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٠٬٠٠٠ + ٨٥٬٠٠٠ − ٢٠٬٠٠٠ = ١٦٥٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "نسي المسحوبات.",
+     "جمع المسحوبات.",
+     "طرح الربح."
+    ]
+   },
+   {
+    "q": "ميزان مراجعة متوازن يعني:",
+    "opts": [
+     "صحة كل القيود",
+     "تساوي المدين بالدائن",
+     "جهوزية القوائم",
+     "انعدام الأخطاء"
+    ],
+    "a": 1,
+    "why": "التوازن لا يثبت الصحة.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "التسويات لازمة.",
+     "لا يثبت ذلك."
+    ]
+   },
+   {
+    "q": "الإهلاك يؤثر على:",
+    "opts": [
+     "النقد",
+     "الأصل والربح",
+     "الالتزامات",
+     "رأس المال فقط"
+    ],
+    "a": 1,
+    "why": "يخفض الأصل والربح ولا يمس النقد.",
+    "whyopt": [
+     "لا نقد.",
+     "صحيح.",
+     "لا التزام.",
+     "يخفض رأس المال عبر الربح."
+    ]
+   },
+   {
+    "q": "إيراد مستحق لم يُحصّل:",
+    "opts": [
+     "لا يُسجل",
+     "يُسجل أصلًا وإيرادًا",
+     "يُسجل التزامًا",
+     "يُسجل نقدًا"
+    ],
+    "a": 1,
+    "why": "الاستحقاق يقتضي تسجيله مع مدين مقابل.",
+    "whyopt": [
+     "يخالف الاستحقاق.",
+     "صحيح.",
+     "ليس التزامًا.",
+     "لا نقد."
+    ]
+   },
+   {
+    "q": "أي معيار يمنع المبالغة في الأرباح؟",
+    "opts": [
+     "الاستمرارية",
+     "الحيطة",
+     "التكلفة التاريخية",
+     "الثبات"
+    ],
+    "a": 1,
+    "why": "الحيطة تمنع المبالغة في الأصول والأرباح.",
+    "whyopt": [
+     "تفترض الاستمرار.",
+     "صحيح.",
+     "أساس القياس.",
+     "الثبات في السياسة."
+    ]
+   },
+   {
+    "q": "المسحوبات الشخصية للمالك:",
+    "opts": [
+     "مصروف",
+     "تخفيض رأس المال",
+     "التزام",
+     "إيراد"
+    ],
+    "a": 1,
+    "why": "تخفيض لحقوق المالك لا مصروف.",
+    "whyopt": [
+     "ليست مصروفًا.",
+     "صحيح.",
+     "ليست التزامًا.",
+     "ليست إيرادًا."
+    ]
+   },
+   {
+    "q": "سداد مورد ٣٠٬٠٠٠ نقدًا:",
+    "opts": [
+     "يخفض النقد والدائنين",
+     "يخفض النقد والمصروف",
+     "يزيد المصروف",
+     "يخفض المخزون"
+    ],
+    "a": 0,
+    "why": "نقد مقابل التزام.",
+    "whyopt": [
+     "صحيح.",
+     "المصروف سُجل سابقًا.",
+     "ليس مصروفًا.",
+     "المخزون ثابت."
+    ]
+   },
+   {
+    "q": "نسبة التداول ١٫٥ والالتزامات المتداولة ٨٠٬٠٠٠. الأصول المتداولة:",
+    "opts": [
+     "١٢٠٬٠٠٠",
+     "٥٣٬٣٣٣",
+     "٨٠٬٠٠٠",
+     "١٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٫٥ × ٨٠٬٠٠٠ = ١٢٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "قسمة خطأ.",
+     "هذه الالتزامات.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "الفرق بين المصروف والأصل:",
+    "opts": [
+     "الحجم",
+     "المنفعة المستقبلية",
+     "التوقيت فقط",
+     "طريقة الدفع"
+    ],
+    "a": 1,
+    "why": "الأصل له منفعة مستقبلية، والمصروف استُهلك.",
+    "whyopt": [
+     "ليس الحجم.",
+     "صحيح.",
+     "ليس التوقيت وحده.",
+     "ليست طريقة الدفع."
+    ]
+   },
+   {
+    "q": "دفتر اليومية يُستخدم لـ:",
+    "opts": [
+     "تجميع الحسابات",
+     "تسجيل المعاملات زمنيًا",
+     "إعداد القوائم",
+     "تسجيل النقد فقط"
+    ],
+    "a": 1,
+    "why": "اليومية زمنية والأستاذ تجميعي.",
+    "whyopt": [
+     "هذا الأستاذ.",
+     "صحيح.",
+     "القوائم بعد التسويات.",
+     "يشمل كل المعاملات."
+    ]
+   },
+   {
+    "q": "إغفال مخزون آخر الفترة يؤدي إلى:",
+    "opts": [
+     "ربح أعلى وأصول أقل",
+     "ربح أقل وأصول أقل",
+     "ربح أعلى وأصول أعلى",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "يُحمَّل كله على تكلفة المبيعات فيرتفع الربح ويغيب الأصل.",
+    "whyopt": [
+     "صحيح.",
+     "العكس.",
+     "الأصول تقل.",
+     "أثر كبير."
+    ]
+   },
+   {
+    "q": "أي بند يُعد التزامًا؟",
+    "opts": [
+     "مخزون",
+     "دائنون",
+     "نقد",
+     "مدينون"
+    ],
+    "a": 1,
+    "why": "الدائنون التزام، والباقي أصول.",
+    "whyopt": [
+     "أصل.",
+     "صحيح.",
+     "أصل.",
+     "أصل."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح التسويات الخمسة في نهاية الفترة وأثر كل منها على القوائم.",
+    "a": [
+     "مخزون آخر الفترة: يخفض تكلفة المبيعات ويظهر أصلًا. الإهلاك: يخفض الأصل والربح ولا يمس النقد.",
+     "المصروف المستحق: يزيد المصروف والالتزام. المصروف المقدم: يُخرج من المصروف ويظهر أصلًا. الإيراد المستحق أو المقدم: يُعدّل الإيراد ويُنشئ أصلًا أو التزامًا.",
+     "وكل تسوية تُسجل قبل الإقفال، وبدونها تُعرض القوائم على أرقام غير صحيحة."
+    ]
+   },
+   {
+    "q": "كيف تُبنى قائمة المركز المالي لمنشأة فردية من الأرصدة؟",
+    "a": [
+     "تُجمع الأصول (نقد ومدينون ومخزون وأصول ثابتة بعد الإهلاك) ويُجمع الالتزامون.",
+     "ثم رأس المال الختامي = رأس المال الأول + الربح − المسحوبات، ويُضاف أي رأس مال جديد.",
+     "ويجب أن يتساوى مجموع الأصول مع الالتزامات + رأس المال؛ وأي فرق يعني تسوية مفقودة أو خطأ ترحيل."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "BA3 — Fundamentals of Financial Accounting",
+  "sub": "The third Certificate subject: principles and regulations 10%, recording transactions 50%, accounts for single entities 30% and statement analysis 10%, with a full example from balances to the balance sheet.",
+  "tree": [
+   {
+    "t": "Principles and regulations",
+    "kids": [
+     "Accrual",
+     "Matching",
+     "Prudence",
+     "Going concern"
+    ]
+   },
+   {
+    "t": "Recording",
+    "kids": [
+     "Double entry",
+     "Journal",
+     "Ledger",
+     "Trial balance",
+     "Adjustments"
+    ]
+   },
+   {
+    "t": "Single entity accounts",
+    "kids": [
+     "Income statement",
+     "Balance sheet",
+     "Capital and drawings"
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     "Liquidity",
+     "Profitability"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Opening inventory 25,000, purchases 180,000, closing inventory 35,000. Cost of sales:",
+    "opts": [
+     "170,000",
+     "190,000",
+     "205,000",
+     "145,000"
+    ],
+    "a": 0,
+    "why": "25,000 + 180,000 - 35,000 = 170,000.",
+    "whyopt": [
+     "Correct.",
+     "Closing omitted.",
+     "Added instead of deducted.",
+     "Wrong subtraction."
+    ]
+   },
+   {
+    "q": "Goods bought on credit for 10,000. The entry:",
+    "opts": [
+     "Dr expense / Cr cash",
+     "Dr inventory / Cr payables",
+     "Dr payables / Cr inventory",
+     "Dr cash / Cr inventory"
+    ],
+    "a": 1,
+    "why": "An asset against a liability.",
+    "whyopt": [
+     "No cash and no expense.",
+     "Correct.",
+     "Reversed entry.",
+     "No cash."
+    ]
+   },
+   {
+    "q": "A prepaid expense is recorded as:",
+    "opts": [
+     "A full expense",
+     "An asset",
+     "A liability",
+     "Revenue"
+    ],
+    "a": 1,
+    "why": "The share of future periods is an asset.",
+    "whyopt": [
+     "Breaches accrual.",
+     "Correct.",
+     "Not a liability.",
+     "Not revenue."
+    ]
+   },
+   {
+    "q": "Capital 100,000, profit 85,000, drawings 20,000. Closing capital:",
+    "opts": [
+     "165,000",
+     "185,000",
+     "205,000",
+     "145,000"
+    ],
+    "a": 0,
+    "why": "100,000 + 85,000 - 20,000 = 165,000.",
+    "whyopt": [
+     "Correct.",
+     "Drawings omitted.",
+     "Drawings added.",
+     "Profit deducted."
+    ]
+   },
+   {
+    "q": "A balanced trial balance proves:",
+    "opts": [
+     "All entries correct",
+     "Debits equal credits",
+     "Statements are ready",
+     "No errors exist"
+    ],
+    "a": 1,
+    "why": "Balance does not prove correctness.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Adjustments still needed.",
+     "It does not."
+    ]
+   },
+   {
+    "q": "Depreciation affects:",
+    "opts": [
+     "Cash",
+     "The asset and profit",
+     "Liabilities",
+     "Capital only"
+    ],
+    "a": 1,
+    "why": "It reduces the asset and profit, never cash.",
+    "whyopt": [
+     "No cash.",
+     "Correct.",
+     "Not a liability.",
+     "It reduces capital through profit."
+    ]
+   },
+   {
+    "q": "Revenue earned but not collected:",
+    "opts": [
+     "Is not recorded",
+     "Is recorded as an asset and revenue",
+     "Is recorded as a liability",
+     "Is recorded as cash"
+    ],
+    "a": 1,
+    "why": "Accrual requires recording it with a receivable.",
+    "whyopt": [
+     "Breaches accrual.",
+     "Correct.",
+     "Not a liability.",
+     "No cash."
+    ]
+   },
+   {
+    "q": "Which concept prevents overstating profit?",
+    "opts": [
+     "Going concern",
+     "Prudence",
+     "Historical cost",
+     "Consistency"
+    ],
+    "a": 1,
+    "why": "Prudence prevents overstating assets and profit.",
+    "whyopt": [
+     "Assumes continuity.",
+     "Correct.",
+     "Measurement basis.",
+     "Policy consistency."
+    ]
+   },
+   {
+    "q": "Owner drawings are:",
+    "opts": [
+     "An expense",
+     "A reduction of capital",
+     "A liability",
+     "Revenue"
+    ],
+    "a": 1,
+    "why": "A reduction of owner equity, not an expense.",
+    "whyopt": [
+     "Not an expense.",
+     "Correct.",
+     "Not a liability.",
+     "Not revenue."
+    ]
+   },
+   {
+    "q": "Paying a supplier 30,000 cash:",
+    "opts": [
+     "Reduces cash and payables",
+     "Reduces cash and expense",
+     "Raises expense",
+     "Reduces inventory"
+    ],
+    "a": 0,
+    "why": "Cash against a liability.",
+    "whyopt": [
+     "Correct.",
+     "The expense was recorded at purchase.",
+     "Not an expense.",
+     "Inventory unchanged."
+    ]
+   },
+   {
+    "q": "Current ratio 1.5 and current liabilities 80,000. Current assets:",
+    "opts": [
+     "120,000",
+     "53,333",
+     "80,000",
+     "160,000"
+    ],
+    "a": 0,
+    "why": "1.5 x 80,000 = 120,000.",
+    "whyopt": [
+     "Correct.",
+     "Divided wrongly.",
+     "That is the liability.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "The difference between an expense and an asset is:",
+    "opts": [
+     "Size",
+     "Future benefit",
+     "Timing only",
+     "Payment method"
+    ],
+    "a": 1,
+    "why": "An asset carries future benefit; an expense is consumed.",
+    "whyopt": [
+     "Not size.",
+     "Correct.",
+     "Not timing alone.",
+     "Not the payment method."
+    ]
+   },
+   {
+    "q": "The journal is used to:",
+    "opts": [
+     "Accumulate accounts",
+     "Record transactions chronologically",
+     "Prepare statements",
+     "Record cash only"
+    ],
+    "a": 1,
+    "why": "The journal is chronological and the ledger accumulates.",
+    "whyopt": [
+     "That is the ledger.",
+     "Correct.",
+     "Statements follow adjustments.",
+     "It covers all transactions."
+    ]
+   },
+   {
+    "q": "Omitting closing inventory leads to:",
+    "opts": [
+     "Higher profit and lower assets",
+     "Lower profit and lower assets",
+     "Higher profit and higher assets",
+     "No effect"
+    ],
+    "a": 0,
+    "why": "It is all charged to cost of sales, so profit rises and the asset is missing.",
+    "whyopt": [
+     "Correct.",
+     "The reverse.",
+     "Assets fall.",
+     "A large effect."
+    ]
+   },
+   {
+    "q": "Which is a liability?",
+    "opts": [
+     "Inventory",
+     "Payables",
+     "Cash",
+     "Receivables"
+    ],
+    "a": 1,
+    "why": "Payables are a liability; the rest are assets.",
+    "whyopt": [
+     "Asset.",
+     "Correct.",
+     "Asset.",
+     "Asset."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain the five period-end adjustments and their effect on the statements.",
+    "a": [
+     "Closing inventory reduces cost of sales and appears as an asset. Depreciation reduces the asset and profit without touching cash.",
+     "An accrued expense raises the expense and the liability. A prepaid expense is removed from expense and shown as an asset. Accrued or deferred income adjusts revenue and creates an asset or a liability.",
+     "Every adjustment is recorded before closing, and without them the statements show wrong numbers."
+    ]
+   },
+   {
+    "q": "How is a sole trader balance sheet built from the balances?",
+    "a": [
+     "Assets are added (cash, receivables, inventory and fixed assets net of depreciation) and liabilities are added.",
+     "Closing capital = opening capital + profit - drawings, plus any new capital introduced.",
+     "Total assets must equal liabilities plus capital; any difference means a missing adjustment or a posting error."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1131 @@
+{
+ "slug": "ba2",
+ "crumb_ar": "إتقان CIMA · شهادة الأعمال · BA2",
+ "crumb_en": "Itqan CIMA · Certificate · BA2",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA2 هي قلب المحاسبة الإدارية: كيف تُصنَّف التكلفة، وكيف تُحمّل على المنتج، وكيف تُستخدم في التخطيط والرقابة والقرار. والفرق الذي يحكم المادة كلها: التكلفة لأغراض التقارير (كاملة) والتكلفة لأغراض القرار (متغيرة أو حدية)."
+    },
+    {
+     "type": "p",
+     "t": "والمنهج موزون رسميًا: محاسبة إدارية ١٠٪، تكاليف ٢٥٪، تخطيط ورقابة ٣٠٪، وقرارات استراتيجية ٣٥٪. والوزن الأكبر للقرارات، لأن الامتحان يسأل «ماذا نفعل» أكثر من «كيف نسجل»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA2 is the heart of management accounting: how cost is classified, how it is absorbed into the product, and how it is used for planning, control and decisions. One distinction governs the whole subject: cost for reporting (full) and cost for decisions (variable or marginal)."
+    },
+    {
+     "type": "p",
+     "t": "The official weighting is management accounting 10%, costing 25%, planning and control 30% and strategic decision making 35%. Decisions carry the largest weight because the exam asks what to do more often than how to record."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) المحاسبة الإدارية (١٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "المحاسبة الإدارية تخدم الإدارة الداخلية: تخطيط ورقابة وقرار، بلا معايير ملزمة وبأفق مستقبلي، وتشمل معلومات غير مالية. والفرق عن المالية في المستخدم والغرض والقواعد لا في البيانات."
+    },
+    {
+     "type": "h",
+     "t": "ب) التكاليف (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "التكلفة تُصنف بحسب السلوك (متغيرة وثابتة ومختلطة)، وبحسب التتبع (مباشرة وغير مباشرة)، وبحسب الوظيفة (إنتاج وتسويق وإداري). والتكلفة الاستيعابية تحمّل الثابتة على الإنتاج بمعدل مخطط، والتكلفة المتغيرة تحمّل المتغيرة فقط وتذهب بالثابتة إلى قائمة الدخل، والفرق بينهما يظهر في قيمة المخزون والربح عندما يتغير مستوى المخزون."
+    },
+    {
+     "type": "h",
+     "t": "ج) التخطيط والرقابة (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الموازنة الشاملة تبدأ بالمبيعات وتنتهي بالقوائم المخططة، والموازنة المرنة تُعاد صياغتها عند الحجم الفعلي لفصل انحراف الحجم عن انحراف الأداء. والانحرافات: انحراف سعر وسعر/كمية للمواد، ومعدل وكفاءة للعمالة، وإنفاق وكفاءة للتكاليف غير المباشرة. والقاعدة: كل انحراف يُنسب إلى المسؤول الذي يستطيع التأثير فيه."
+    },
+    {
+     "type": "h",
+     "t": "د) القرارات الاستراتيجية (٣٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "تحليل التعادل يحدد الحجم الذي يغطي الثابتة، وهامش الأمان يقيس المسافة بين المبيعات الحالية والتعادل، ودرجة الرفع التشغيلي تقيس حساسية الربح للمبيعات. والتكاليف الملائمة للقرار هي المستقبلية المختلفة بين البدائل: التكلفة الغارقة تُستبعد، وتكلفة الفرصة تُدخل. وتُستخدم في قرارات الصنع أو الشراء، والطلبات الخاصة، والإضافة أو السحب."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Management accounting (10%)"
+    },
+    {
+     "type": "p",
+     "t": "Management accounting serves internal management through planning, control and decisions, with no mandatory standards, a forward horizon and non-financial information included. It differs from financial accounting in user, purpose and rules, not in the underlying data."
+    },
+    {
+     "type": "h",
+     "t": "B) Costing (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Cost is classified by behaviour (variable, fixed, mixed), by traceability (direct, indirect) and by function (production, marketing, administration). Absorption costing charges fixed production cost to output at a predetermined rate, while variable costing charges only variable cost and sends fixed cost to the income statement, so the difference appears in inventory value and profit whenever inventory levels change."
+    },
+    {
+     "type": "h",
+     "t": "C) Planning and control (30%)"
+    },
+    {
+     "type": "p",
+     "t": "The master budget runs from sales to the pro forma statements, and the flexible budget is restated at actual volume to separate the volume variance from the performance variance. Variances cover material price and usage, labour rate and efficiency, and overhead spending and efficiency. The rule: each variance is attributed to the manager who can influence it."
+    },
+    {
+     "type": "h",
+     "t": "D) Strategic decision making (35%)"
+    },
+    {
+     "type": "p",
+     "t": "Breakeven analysis finds the volume covering fixed cost, the margin of safety measures the distance between current sales and breakeven, and the degree of operating leverage measures how profit responds to sales. Relevant costs are future and differ between alternatives: sunk cost is excluded and opportunity cost included. They drive make-or-buy, special order and add-or-drop decisions."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، المادة تُستخدم شهريًا: إقفال تكلفة الإنتاج، تحليل انحرافات، تحديث توقعات، وقرارات تسعير وشراء. والخطأ العملي الأشهر هو استخدام التكلفة الكاملة في قرار قصير الأجل، فيُرفض طلب مربح أو يُقبل شراء غير مجدٍ."
+    },
+    {
+     "type": "p",
+     "t": "والجانب الثاني: الفصل بين التكلفة والطاقة. قرار الطلب الخاص لا يُقبل لأن السعر أقل من التكلفة الكاملة، بل لأن المساهمة موجبة والطاقة فائضة ولا يتأثر السعر العادي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice the subject is used monthly: closing production cost, analysing variances, updating forecasts, and pricing and buying decisions. The commonest practical error is using full cost in a short-term decision, rejecting a profitable order or accepting a poor purchase."
+    },
+    {
+     "type": "p",
+     "t": "The second point is separating cost from capacity. A special order is not accepted because the price exceeds full cost, but because contribution is positive, capacity is idle and the normal price is unaffected."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة: سعر البيع ٥٠، التكلفة المتغيرة للوحدة ٣٠، التكاليف الثابتة ١٢٠٬٠٠٠، والمبيعات الحالية ٨٬٠٠٠ وحدة. المعيار للمواد ٣ كجم بسعر ٤، والفعلي ٥٬٠٠٠ وحدة استخدمت ١٥٬٥٠٠ كجم بتكلفة ٦٣٬٥٥٠."
+    },
+    {
+     "type": "calc",
+     "title": "التعادل والرفع التشغيلي",
+     "lines": [
+      [
+       "هامش المساهمة للوحدة = ٥٠ − ٣٠",
+       "٢٠"
+      ],
+      [
+       "التعادل = ١٢٠٬٠٠٠ ÷ ٢٠",
+       "٦٬٠٠٠ وحدة"
+      ],
+      [
+       "هامش الأمان = ٨٬٠٠٠ − ٦٬٠٠٠",
+       "٢٬٠٠٠ وحدة (٢٥٪)"
+      ],
+      [
+       "الربح الحالي = (٨٬٠٠٠ × ٢٠) − ١٢٠٬٠٠٠",
+       "٤٠٬٠٠٠"
+      ],
+      [
+       "درجة الرفع التشغيلي = ١٦٠٬٠٠٠ ÷ ٤٠٬٠٠٠",
+       "٤ مرات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الاستيعابية مقابل المتغيرة",
+     "lines": [
+      [
+       "معدل التحميل الثابت = ١٢٠٬٠٠٠ ÷ ٨٬٠٠٠",
+       "١٥ للوحدة"
+      ],
+      [
+       "تكلفة الوحدة استيعابيًا = ٣٠ + ١٥",
+       "٤٥"
+      ],
+      [
+       "أنتجت ٩٬٠٠٠ وباعت ٨٬٠٠٠",
+       "مخزون آخر ١٬٠٠٠ × ٤٥ = ٤٥٬٠٠٠"
+      ],
+      [
+       "الربح استيعابيًا = (٨٬٠٠٠ × ٥٠) − (٨٬٠٠٠ × ٤٥) − مصروفات بيع صفر",
+       "٤٠٬٠٠٠ + ١٥٬٠٠٠ = ٥٥٬٠٠٠"
+      ],
+      [
+       "الربح بالمتغيرة = ١٦٠٬٠٠٠ − ١٢٠٬٠٠٠",
+       "٤٠٬٠٠٠"
+      ],
+      [
+       "الفرق ١٥٬٠٠٠ = ١٬٠٠٠ وحدة × ١٥",
+       "تأثير المخزون"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "انحرافات المواد",
+     "lines": [
+      [
+       "السعر الفعلي = ٦٣٬٥٥٠ ÷ ١٥٬٥٠٠",
+       "٤٫١٠"
+      ],
+      [
+       "انحراف السعر = (٤٫١٠ − ٤) × ١٥٬٥٠٠",
+       "١٬٥٥٠ غير مؤاتٍ"
+      ],
+      [
+       "الكمية المعيارية = ٥٬٠٠٠ × ٣",
+       "١٥٬٠٠٠ كجم"
+      ],
+      [
+       "انحراف الكمية = (١٥٬٥٠٠ − ١٥٬٠٠٠) × ٤",
+       "٢٬٠٠٠ غير مؤاتٍ"
+      ],
+      [
+       "إجمالي انحراف المواد",
+       "٣٬٥٥٠ غير مؤاتٍ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: التعادل ٦٬٠٠٠ وحدة والهامش الحالي ٢٬٠٠٠ فقط، ورفع تشغيلي ٤ يعني أن انخفاض المبيعات ١٠٪ يخفض الربح ٤٠٪. والفرق بين الربح الاستيعابي والمتغير ١٥٬٠٠٠ ليس مكسبًا حقيقيًا بل تكلفة ثابتة انتقلت إلى المخزون، وستظهر مصروفًا عند البيع. والانحرافات تُقرأ معًا: دفع أعلى وكمية أكبر قد يعنيان جودة مختلفة للمواد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company sells at 50 with variable cost 30, fixed cost 120,000 and current sales of 8,000 units. The material standard is 3 kg at 4, while actual output of 5,000 units used 15,500 kg costing 63,550."
+    },
+    {
+     "type": "calc",
+     "title": "Breakeven and operating leverage",
+     "lines": [
+      [
+       "Contribution per unit = 50 - 30",
+       "20"
+      ],
+      [
+       "Breakeven = 120,000 / 20",
+       "6,000 units"
+      ],
+      [
+       "Margin of safety = 8,000 - 6,000",
+       "2,000 units (25%)"
+      ],
+      [
+       "Current profit = (8,000 x 20) - 120,000",
+       "40,000"
+      ],
+      [
+       "Degree of operating leverage = 160,000 / 40,000",
+       "4 times"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Absorption against variable costing",
+     "lines": [
+      [
+       "Fixed absorption rate = 120,000 / 8,000",
+       "15 a unit"
+      ],
+      [
+       "Absorption unit cost = 30 + 15",
+       "45"
+      ],
+      [
+       "Produced 9,000 and sold 8,000",
+       "Closing inventory 1,000 x 45 = 45,000"
+      ],
+      [
+       "Absorption profit = (8,000 x 50) - (8,000 x 45)",
+       "40,000 + 15,000 = 55,000"
+      ],
+      [
+       "Variable profit = 160,000 - 120,000",
+       "40,000"
+      ],
+      [
+       "Difference 15,000 = 1,000 units x 15",
+       "The inventory effect"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Material variances",
+     "lines": [
+      [
+       "Actual price = 63,550 / 15,500",
+       "4.10"
+      ],
+      [
+       "Price variance = (4.10 - 4) x 15,500",
+       "1,550 unfavourable"
+      ],
+      [
+       "Standard quantity = 5,000 x 3",
+       "15,000 kg"
+      ],
+      [
+       "Usage variance = (15,500 - 15,000) x 4",
+       "2,000 unfavourable"
+      ],
+      [
+       "Total material variance",
+       "3,550 unfavourable"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: breakeven is 6,000 units with a margin of only 2,000, and an operating leverage of 4 means a 10% fall in sales cuts profit by 40%. The 15,000 gap between absorption and variable profit is not a real gain but fixed cost moved into inventory, which will appear as expense on sale. Variances are read together: paying more and using more may both point to a different material quality."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التكلفة الكاملة للتقارير، والمتغيرة للقرار.",
+      "الفرق بين الربح الاستيعابي والمتغير = التغير في المخزون × معدل التحميل الثابت.",
+      "التعادل = الثابتة ÷ هامش المساهمة للوحدة؛ وهامش الأمان = المبيعات − التعادل.",
+      "درجة الرفع التشغيلي = هامش المساهمة ÷ الربح؛ كل ١٪ مبيعات تعني × درجة الرفع في الربح.",
+      "انحراف السعر بالكمية الفعلية، وانحراف الكمية بالكمية المعيارية من حيث السعر.",
+      "خطأ شائع: تحميل التكاليف الثابتة على قرار قصير الأجل.",
+      "خطأ شائع: اعتبار زيادة المخزون ربحًا حقيقيًا في الاستيعابية.",
+      "خطأ شائع: مقارنة الفعلي بالموازنة الأصلية مع تغير الحجم."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Full cost for reporting, variable cost for decisions.",
+      "The gap between absorption and variable profit equals the inventory change times the fixed absorption rate.",
+      "Breakeven = fixed cost / contribution per unit; margin of safety = sales - breakeven.",
+      "Degree of operating leverage = contribution / profit; each 1% of sales moves profit by that multiple.",
+      "The price variance uses actual quantity, and the usage variance uses the standard price.",
+      "Common error: charging fixed cost into a short-term decision.",
+      "Common error: treating an inventory build as real profit under absorption.",
+      "Common error: comparing actual with the original budget after volume changed."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA2 تعطي أدوات القياس والقرار: تصنيف التكلفة، التحميل والاستيعابية مقابل المتغيرة، الموازنة المرنة والانحرافات، ثم التعادل والتكاليف الملائمة. والقاعدة الجامعة: كل رقم تكلفة يُستخدم للغرض الذي بُني له، وكل قرار يُقاس بالتكلفة المستقبلية المختلفة لا بالماضوية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA2 supplies measurement and decision tools: cost classification, absorption against variable costing, the flexible budget and variances, then breakeven and relevant cost. The governing rule: every cost number serves the purpose it was built for, and every decision is measured on future differing cost, not on what is past."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "هامش المساهمة",
+       "السعر − التكلفة المتغيرة للوحدة",
+       "القرار والتحليل"
+      ],
+      [
+       "التعادل بالوحدات",
+       "التكاليف الثابتة ÷ هامش المساهمة للوحدة",
+       "حجم التعادل"
+      ],
+      [
+       "هامش الأمان",
+       "(المبيعات − التعادل) ÷ المبيعات",
+       "مسافة الخسارة"
+      ],
+      [
+       "درجة الرفع التشغيلي",
+       "هامش المساهمة ÷ الربح",
+       "حساسية الربح"
+      ],
+      [
+       "معدل التحميل",
+       "التكاليف غير المباشرة المخططة ÷ أساس النشاط",
+       "التكلفة الكاملة"
+      ],
+      [
+       "انحراف سعر المواد",
+       "(السعر الفعلي − المعياري) × الكمية الفعلية",
+       "المشتريات"
+      ],
+      [
+       "انحراف كمية المواد",
+       "(الكمية الفعلية − المعيارية) × السعر المعياري",
+       "الإنتاج"
+      ],
+      [
+       "تكلفة ملائمة",
+       "تكلفة مستقبلية تختلف بين البدائل",
+       "القرار"
+      ]
+     ],
+     "title": "معادلات BA2"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Contribution per unit",
+       "Price - variable cost per unit",
+       "Decision and analysis"
+      ],
+      [
+       "Breakeven units",
+       "Fixed cost / contribution per unit",
+       "Breakeven volume"
+      ],
+      [
+       "Margin of safety",
+       "(Sales - breakeven) / sales",
+       "Distance to loss"
+      ],
+      [
+       "Operating leverage",
+       "Contribution / profit",
+       "Profit sensitivity"
+      ],
+      [
+       "Overhead rate",
+       "Planned overhead / activity base",
+       "Full cost"
+      ],
+      [
+       "Material price variance",
+       "(Actual price - standard) x actual quantity",
+       "Purchasing"
+      ],
+      [
+       "Material usage variance",
+       "(Actual quantity - standard) x standard price",
+       "Production"
+      ],
+      [
+       "Relevant cost",
+       "A future cost differing between alternatives",
+       "Decisions"
+      ]
+     ],
+     "title": "BA2 equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "BA2 — أساسيات المحاسبة الإدارية",
+  "sub": "المادة الثانية في شهادة الأعمال: محاسبة إدارية ١٠٪، تكاليف ٢٥٪، تخطيط ورقابة ٣٠٪، وقرارات استراتيجية ٣٥٪ — بالاستيعابية والمتغيرة والتعادل والانحرافات، بمثال محلول.",
+  "tree": [
+   {
+    "t": "المحاسبة الإدارية",
+    "kids": [
+     "الغرض",
+     "الفرق عن المالية"
+    ]
+   },
+   {
+    "t": "التكاليف",
+    "kids": [
+     "التصنيف",
+     "الاستيعابية",
+     "المتغيرة",
+     "التحميل"
+    ]
+   },
+   {
+    "t": "التخطيط والرقابة",
+    "kids": [
+     "الموازنة الشاملة",
+     "المرنة",
+     "الانحرافات"
+    ]
+   },
+   {
+    "t": "القرارات",
+    "kids": [
+     "التعادل",
+     "الملائمة",
+     "الطلبات الخاصة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سعر ٥٠ وتكلفة متغيرة ٣٠ وثابتة ١٢٠٬٠٠٠. التعادل:",
+    "opts": [
+     "٦٬٠٠٠",
+     "٤٬٠٠٠",
+     "٢٬٤٠٠",
+     "٨٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٠٬٠٠٠ ÷ ٢٠ = ٦٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "قسمة على السعر.",
+     "هذه المبيعات الحالية."
+    ]
+   },
+   {
+    "q": "أنتجت ٩٬٠٠٠ وباعت ٨٬٠٠٠ ومعدل التحميل الثابت ١٥. الفرق بين الربح الاستيعابي والمتغير:",
+    "opts": [
+     "١٥٬٠٠٠",
+     "صفر",
+     "٤٠٬٠٠٠",
+     "٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٬٠٠٠ وحدة في المخزون × ١٥ = ١٥٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "لا يتساويان.",
+     "هذا الربح.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "درجة الرفع التشغيلي ٤ وانخفضت المبيعات ١٠٪. الربح:",
+    "opts": [
+     "ينخفض ٤٠٪",
+     "ينخفض ١٠٪",
+     "ينخفض ٤٪",
+     "يزيد"
+    ],
+    "a": 0,
+    "why": "الرفع ٤ يعني ٤ × ١٠٪ = ٤٠٪.",
+    "whyopt": [
+     "صحيح.",
+     "يتجاهل الرفع.",
+     "قسمة خطأ.",
+     "العكس."
+    ]
+   },
+   {
+    "q": "انحراف سعر المواد يُحسب بـ:",
+    "opts": [
+     "الكمية المعيارية",
+     "الكمية الفعلية",
+     "السعر المعياري للكمية الفعلية فقط",
+     "الكمية المخططة"
+    ],
+    "a": 1,
+    "why": "فرق السعر يُقاس على ما اشتُري فعلًا.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "هذا جزء من الحساب.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "تكلفة غارقة في قرار:",
+    "opts": [
+     "تُدخل",
+     "تُستبعد",
+     "تُقسم",
+     "تُؤجل"
+    ],
+    "a": 1,
+    "why": "حدثت ولا تُسترد فلا تؤثر في القرار.",
+    "whyopt": [
+     "تخالف المفهوم.",
+     "صحيح.",
+     "لا تجزئة.",
+     "لا تأجيل."
+    ]
+   },
+   {
+    "q": "أي تكلفة تُعد ملائمة للقرار؟",
+    "opts": [
+     "الماضية الثابتة",
+     "المستقبلية المختلفة بين البدائل",
+     "الإهلاك",
+     "التكلفة العامة الموزعة"
+    ],
+    "a": 1,
+    "why": "الملاءمة = مستقبلية + تختلف بين البدائل.",
+    "whyopt": [
+     "ماضية.",
+     "صحيح.",
+     "غير نقدية وغالبًا غير ملائمة.",
+     "توزيع تحكمي."
+    ]
+   },
+   {
+    "q": "التكلفة المتغيرة تختلف عن الاستيعابية في أن:",
+    "opts": [
+     "تشمل الثابتة",
+     "تستبعد الثابتة من تكلفة المنتج",
+     "تلغي المتغيرة",
+     "تُستخدم للتقارير الخارجية"
+    ],
+    "a": 1,
+    "why": "المتغيرة تحمّل المنتج بالمتغيرة فقط.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "لا تلغيها.",
+     "الاستيعابية للتقارير."
+    ]
+   },
+   {
+    "q": "موازنة مرنة عند ١٠٬٠٠٠ وحدة: متغيرة ٢٠ وثابتة ٥٠٬٠٠٠. الإجمالي:",
+    "opts": [
+     "٢٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٣٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٬٠٠٠ × ٢٠ + ٥٠٬٠٠٠ = ٢٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "نسي الثابتة.",
+     "نسي المتغيرة.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "طاقة فائضة وطلب خاص بسعر يغطي المتغيرة ويزيد. القرار:",
+    "opts": [
+     "الرفض",
+     "القبول بشرط عدم تأثر السعر العادي",
+     "القبول دائمًا",
+     "رفع السعر"
+    ],
+    "a": 1,
+    "why": "المساهمة موجبة والطاقة فائضة والشرط عدم الإضرار بالعملاء الحاليين.",
+    "whyopt": [
+     "يرفض مساهمة موجبة.",
+     "صحيح.",
+     "الشرط ضروري.",
+     "ليس بالضرورة."
+    ]
+   },
+   {
+    "q": "انحراف كفاءة العمالة غير المؤاتي يعني:",
+    "opts": [
+     "أجر أعلى",
+     "ساعات أكثر من المعيار",
+     "مواد أرخص",
+     "طاقة فائضة"
+    ],
+    "a": 1,
+    "why": "الكفاءة تقيس الساعات مقابل المعيار.",
+    "whyopt": [
+     "هذا انحراف المعدل.",
+     "صحيح.",
+     "لا علاقة.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "المحاسبة الإدارية تختلف عن المالية في:",
+    "opts": [
+     "المعايير الملزمة",
+     "الجمهور الداخلي والأفق المستقبلي",
+     "الدقة",
+     "المحاسبة المزدوجة"
+    ],
+    "a": 1,
+    "why": "الغرض والجمهور والقواعد.",
+    "whyopt": [
+     "الإدارية بلا معايير ملزمة.",
+     "صحيح.",
+     "كلتاهما تحتاج دقة.",
+     "كلتاهما تستخدم القيد."
+    ]
+   },
+   {
+    "q": "هامش أمان ٢٬٠٠٠ على مبيعات ٨٬٠٠٠. النسبة:",
+    "opts": [
+     "٢٥٪",
+     "٢٠٪",
+     "٤٠٪",
+     "٧٥٪"
+    ],
+    "a": 0,
+    "why": "٢٬٠٠٠ ÷ ٨٬٠٠٠ = ٢٥٪.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "الصنع أو الشراء يُقرر بـ:",
+    "opts": [
+     "التكلفة الكاملة",
+     "التكاليف المتجنبة وتكلفة الفرصة",
+     "سعر السوق فقط",
+     "التكلفة الغارقة"
+    ],
+    "a": 1,
+    "why": "المقارنة بما يُوفَّر فعلًا مقابل سعر المورد.",
+    "whyopt": [
+     "تشمل ما لا يُتجنب.",
+     "صحيح.",
+     "غير كافٍ.",
+     "لا تدخل."
+    ]
+   },
+   {
+    "q": "انحراف الإنفاق في التكاليف غير المباشرة يقارن:",
+    "opts": [
+     "الفعلي بالموازنة المرنة",
+     "الفعلي بالموازنة الأصلية",
+     "المعيار بالفعلي للكمية",
+     "الثابتة بالمتغيرة"
+    ],
+    "a": 0,
+    "why": "المقارنة الصحيحة عند الحجم الفعلي.",
+    "whyopt": [
+     "صحيح.",
+     "يخلط الحجم.",
+     "هذا انحراف الكفاءة.",
+     "مقارنة غير صحيحة."
+    ]
+   },
+   {
+    "q": "زيادة المخزون في نظام الاستيعابية تؤدي إلى:",
+    "opts": [
+     "ربح أعلى من المتغيرة",
+     "ربح أقل",
+     "لا فرق",
+     "خسارة"
+    ],
+    "a": 0,
+    "why": "جزء من الثابتة يبقى في المخزون فلا يُحمَّل على الدخل.",
+    "whyopt": [
+     "صحيح.",
+     "العكس.",
+     "يوجد فرق.",
+     "ليست خسارة بالضرورة."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح الفرق بين التكلفة الاستيعابية والمتغيرة وأثره على الربح عند تغير المخزون.",
+    "a": [
+     "الاستيعابية تحمّل الثابتة على الإنتاج بمعدل مخطط، فتدخل ضمن تكلفة الوحدة والمخزون. والمتغيرة تحمّل المنتج بالمتغيرة فقط وتذهب بالثابتة إلى قائمة الدخل كاملة.",
+     "عندما يزيد المخزون تبقى جزء من الثابتة في الميزانية فيرتفع الربح الاستيعابي عن المتغير، وعندما ينقص المخزون ينعكس الاتجاه.",
+     "الفرق يساوي التغير في المخزون × معدل التحميل الثابت، ولهذا لا يُستخدم الربح الاستيعابي لتحفيز مدير على زيادة الإنتاج بلا بيع."
+    ]
+   },
+   {
+    "q": "متى تُقبل الطلبات الخاصة، وما الشروط التي تحكم القرار؟",
+    "a": [
+     "تُقبل إذا كان الإيراد الحدّي يغطي التكلفة المتغيرة وتكلفة الفرصة، أي إن المساهمة موجبة.",
+     "الشروط: وجود طاقة فائضة، وعدم تأثير على السعر العادي أو على العملاء الحاليين، وعدم وجود بديل أعلى ربحية للطاقة.",
+     "ولو كانت الطاقة مطلوبة لعميل بسعر أعلى، فتكلفة الفرصة هي الهامش المفقود، وقد يصبح القرار رفضًا رغم السعر الأعلى من المتغيرة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "BA2 — Fundamentals of Management Accounting",
+  "sub": "The second Certificate subject: management accounting 10%, costing 25%, planning and control 30% and strategic decision making 35%, with absorption, variable costing, breakeven and variances fully worked.",
+  "tree": [
+   {
+    "t": "Management accounting",
+    "kids": [
+     "Purpose",
+     "Difference from financial"
+    ]
+   },
+   {
+    "t": "Costing",
+    "kids": [
+     "Classification",
+     "Absorption",
+     "Variable",
+     "Overhead rates"
+    ]
+   },
+   {
+    "t": "Planning and control",
+    "kids": [
+     "Master budget",
+     "Flexible budget",
+     "Variances"
+    ]
+   },
+   {
+    "t": "Decisions",
+    "kids": [
+     "Breakeven",
+     "Relevant cost",
+     "Special orders"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Price 50, variable cost 30, fixed cost 120,000. Breakeven:",
+    "opts": [
+     "6,000",
+     "4,000",
+     "2,400",
+     "8,000"
+    ],
+    "a": 0,
+    "why": "120,000 / 20 = 6,000.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Divided by price.",
+     "That is current sales."
+    ]
+   },
+   {
+    "q": "Produced 9,000, sold 8,000, fixed absorption rate 15. The gap between absorption and variable profit:",
+    "opts": [
+     "15,000",
+     "Zero",
+     "40,000",
+     "5,000"
+    ],
+    "a": 0,
+    "why": "1,000 units in inventory x 15 = 15,000.",
+    "whyopt": [
+     "Correct.",
+     "They are not equal.",
+     "That is profit.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Operating leverage is 4 and sales fall 10%. Profit:",
+    "opts": [
+     "Falls 40%",
+     "Falls 10%",
+     "Falls 4%",
+     "Rises"
+    ],
+    "a": 0,
+    "why": "Leverage of 4 means 4 x 10% = 40%.",
+    "whyopt": [
+     "Correct.",
+     "Ignores leverage.",
+     "Divided by mistake.",
+     "The reverse."
+    ]
+   },
+   {
+    "q": "The material price variance uses:",
+    "opts": [
+     "Standard quantity",
+     "Actual quantity",
+     "Standard price of actual quantity only",
+     "Planned quantity"
+    ],
+    "a": 1,
+    "why": "The price difference is measured on what was actually bought.",
+    "whyopt": [
+     "Not correct.",
+     "Correct.",
+     "That is part of the sum.",
+     "Not correct."
+    ]
+   },
+   {
+    "q": "A sunk cost in a decision is:",
+    "opts": [
+     "Included",
+     "Excluded",
+     "Split",
+     "Deferred"
+    ],
+    "a": 1,
+    "why": "It has occurred and cannot be recovered, so it cannot affect the decision.",
+    "whyopt": [
+     "Contradicts the concept.",
+     "Correct.",
+     "No split.",
+     "No deferral."
+    ]
+   },
+   {
+    "q": "Which cost is relevant to a decision?",
+    "opts": [
+     "Past fixed cost",
+     "A future cost differing between alternatives",
+     "Depreciation",
+     "Allocated general overhead"
+    ],
+    "a": 1,
+    "why": "Relevance means future and differing.",
+    "whyopt": [
+     "Past.",
+     "Correct.",
+     "Non-cash and usually irrelevant.",
+     "Arbitrary allocation."
+    ]
+   },
+   {
+    "q": "Variable costing differs from absorption costing because it:",
+    "opts": [
+     "Includes fixed cost",
+     "Excludes fixed cost from product cost",
+     "Removes variable cost",
+     "Is used for external reporting"
+    ],
+    "a": 1,
+    "why": "Variable costing charges the product with variable cost only.",
+    "whyopt": [
+     "The reverse.",
+     "Correct.",
+     "It does not.",
+     "Absorption is for reporting."
+    ]
+   },
+   {
+    "q": "Flexible budget at 10,000 units: variable 20 and fixed 50,000. Total:",
+    "opts": [
+     "250,000",
+     "200,000",
+     "50,000",
+     "300,000"
+    ],
+    "a": 0,
+    "why": "10,000 x 20 + 50,000 = 250,000.",
+    "whyopt": [
+     "Correct.",
+     "Fixed omitted.",
+     "Variable omitted.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "With idle capacity, a special order priced above variable cost should be:",
+    "opts": [
+     "Rejected",
+     "Accepted provided the normal price is unaffected",
+     "Always accepted",
+     "Repriced"
+    ],
+    "a": 1,
+    "why": "Contribution is positive with idle capacity and no harm to existing customers.",
+    "whyopt": [
+     "Rejects positive contribution.",
+     "Correct.",
+     "The condition matters.",
+     "Not necessarily."
+    ]
+   },
+   {
+    "q": "An unfavourable labour efficiency variance means:",
+    "opts": [
+     "A higher rate",
+     "More hours than standard",
+     "Cheaper material",
+     "Idle capacity"
+    ],
+    "a": 1,
+    "why": "Efficiency compares hours with standard.",
+    "whyopt": [
+     "That is the rate variance.",
+     "Correct.",
+     "Unrelated.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "Management accounting differs from financial accounting in:",
+    "opts": [
+     "Mandatory standards",
+     "Internal audience and forward horizon",
+     "Accuracy",
+     "Double entry"
+    ],
+    "a": 1,
+    "why": "It differs in purpose, audience and rules.",
+    "whyopt": [
+     "Management has no mandatory standards.",
+     "Correct.",
+     "Both need accuracy.",
+     "Both use double entry."
+    ]
+   },
+   {
+    "q": "A margin of safety of 2,000 on sales of 8,000 is:",
+    "opts": [
+     "25%",
+     "20%",
+     "40%",
+     "75%"
+    ],
+    "a": 0,
+    "why": "2,000 / 8,000 = 25%.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Make or buy is decided on:",
+    "opts": [
+     "Full cost",
+     "Avoidable costs and opportunity cost",
+     "Market price alone",
+     "Sunk cost"
+    ],
+    "a": 1,
+    "why": "The comparison is avoidable cost against the supplier price.",
+    "whyopt": [
+     "Includes costs that remain.",
+     "Correct.",
+     "Not enough.",
+     "Excluded."
+    ]
+   },
+   {
+    "q": "The overhead spending variance compares:",
+    "opts": [
+     "Actual with the flexible budget",
+     "Actual with the original budget",
+     "Standard with actual quantity",
+     "Fixed with variable"
+    ],
+    "a": 0,
+    "why": "The correct comparison is at actual volume.",
+    "whyopt": [
+     "Correct.",
+     "Mixes volume.",
+     "That is the efficiency variance.",
+     "An invalid comparison."
+    ]
+   },
+   {
+    "q": "Building inventory under absorption costing leads to:",
+    "opts": [
+     "Higher profit than variable costing",
+     "Lower profit",
+     "No difference",
+     "A loss"
+    ],
+    "a": 0,
+    "why": "Part of the fixed cost stays in inventory and is not charged to income.",
+    "whyopt": [
+     "Correct.",
+     "The reverse.",
+     "There is a difference.",
+     "Not necessarily a loss."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain the difference between absorption and variable costing and its effect on profit when inventory changes.",
+    "a": [
+     "Absorption costing charges fixed production cost to output at a predetermined rate, so it enters unit cost and inventory. Variable costing charges the product with variable cost only and sends all fixed cost to the income statement.",
+     "When inventory rises, part of the fixed cost stays on the balance sheet, so absorption profit exceeds variable profit, and the effect reverses when inventory falls.",
+     "The gap equals the inventory change times the fixed absorption rate, which is why absorption profit should not reward a manager for producing without selling."
+    ]
+   },
+   {
+    "q": "When should special orders be accepted, and what conditions govern the decision?",
+    "a": [
+     "They are accepted when incremental revenue covers variable cost and opportunity cost, meaning contribution is positive.",
+     "The conditions: idle capacity, no effect on the normal price or on existing customers, and no more profitable alternative use of the capacity.",
+     "If the capacity is wanted by a higher-priced customer, the opportunity cost is the lost contribution and the decision may be to reject despite a price above variable cost."
+    ]
+   }
+  ]
+ }
+}
