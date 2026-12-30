@@ -1502,6 +1502,125 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الحوكمة تحمي مصالح:",
+    "opts": [
+     "المساهمين وأصحاب المصلحة",
+     "الإدارة فقط",
+     "الموردين فقط",
+     "العملاء فقط"
+    ],
+    "a": 0,
+    "why": "المساهمين وأصحاب المصلحة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "توقيع عقد بلا قراءة:",
+    "opts": [
+     "مخاطرة قانونية",
+     "آمن",
+     "مطلوب",
+     "لا ضرر"
+    ],
+    "a": 0,
+    "why": "مخاطرة قانونية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتيال في المصروفات يكتشف بـ:",
+    "opts": [
+     "مراجعة العينات",
+     "الثقة",
+     "الحظ",
+     "التقارير الذاتية"
+    ],
+    "a": 0,
+    "why": "مراجعة العينات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبدأ الكفاءة المهنية يتطلب:",
+    "opts": [
+     "تحديث المعرفة",
+     "السرعة",
+     "العمولة",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "تحديث المعرفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن تضارب المصالح يحمي:",
+    "opts": [
+     "ثقة الأطراف",
+     "الربح",
+     "المخزون",
+     "الفروع"
+    ],
+    "a": 0,
+    "why": "الثقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المسؤولية المحدودة تعني:",
+    "opts": [
+     "مسؤولية الشريك بحد حصته",
+     "مسؤولية غير محدودة",
+     "لا مسؤولية",
+     "مسؤولية الإدارة"
+    ],
+    "a": 0,
+    "why": "بحد الحصة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخالفة قواعد المنافسة تعرض المنشأة لـ:",
+    "opts": [
+     "غرامات ودعاوى",
+     "زيادة الربح",
+     "خفض التكلفة",
+     "تحسين السمعة"
+    ],
+    "a": 0,
+    "why": "غرامات ودعاوى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2659,6 +2778,125 @@
     ],
     "a": 0,
     "why": "Worker rights.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Governance protects:",
+    "opts": [
+     "Shareholders and stakeholders",
+     "Management only",
+     "Suppliers only",
+     "Customers only"
+    ],
+    "a": 0,
+    "why": "Shareholders and stakeholders.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Signing a contract unread is:",
+    "opts": [
+     "A legal risk",
+     "Safe",
+     "Required",
+     "Harmless"
+    ],
+    "a": 0,
+    "why": "Legal risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Expense fraud is detected by:",
+    "opts": [
+     "Sample review",
+     "Trust",
+     "Luck",
+     "Self-reporting"
+    ],
+    "a": 0,
+    "why": "Sample review.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Professional competence requires:",
+    "opts": [
+     "Updating knowledge",
+     "Speed",
+     "Commission",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Updating knowledge.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Disclosing a conflict of interest protects:",
+    "opts": [
+     "Stakeholder trust",
+     "Profit",
+     "Inventory",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "Trust.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Limited liability means:",
+    "opts": [
+     "Liability capped at the share",
+     "Unlimited liability",
+     "No liability",
+     "Management liability"
+    ],
+    "a": 0,
+    "why": "Capped at the share.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Breaching competition rules exposes the firm to:",
+    "opts": [
+     "Fines and litigation",
+     "Higher profit",
+     "Lower cost",
+     "Better reputation"
+    ],
+    "a": 0,
+    "why": "Fines and litigation.",
     "whyopt": [
      "Correct",
      "No",

@@ -1461,6 +1461,125 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في SCS، قرار بيع فرع خارجي يُبرر بـ:",
+    "opts": [
+     "قيمة أعلى وتحرير رأس مال",
+     "قيمته الدفترية",
+     "عمره",
+     "موقعه"
+    ],
+    "a": 0,
+    "why": "قيمة وتحرير.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة الدخول لسوق بلا شريك محلي:",
+    "opts": [
+     "مخاطرة تنظيمية وسوقية",
+     "لا مخاطرة",
+     "مخاطرة منخفضة",
+     "مخاطرة مالية فقط"
+    ],
+    "a": 0,
+    "why": "تنظيمية وسوقية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم ما يقيس نجاح استراتيجية:",
+    "opts": [
+     "تحقق المؤشرات الرائدة",
+     "عدد الاجتماعات",
+     "حجم الميزانية",
+     "طول الخطة"
+    ],
+    "a": 0,
+    "why": "المؤشرات الرائدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تمويل استحواذ بالدين يزيد:",
+    "opts": [
+     "الرفع والمخاطرة",
+     "السيولة",
+     "المرونة",
+     "الأرباح"
+    ],
+    "a": 0,
+    "why": "الرفع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٨٪ من ٧ ملايين قيمة عائدًا وتكلفة ١٠٪، خسارة القيمة:",
+    "opts": [
+     "١٤٠٬٠٠٠",
+     "٥٦٠٬٠٠٠",
+     "٧٠٠٬٠٠٠",
+     "٥٦٠٬٠٠٠ فقط"
+    ],
+    "a": 0,
+    "why": "٢٪ × ٧ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل ترتيب لعرض SCS:",
+    "opts": [
+     "تحليل ثم بدائل ثم توصية",
+     "توصية ثم تحليل",
+     "تعريفات",
+     "أرقام"
+    ],
+    "a": 0,
+    "why": "تحليل ثم بدائل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة قائمة على علاقة مع عميل كبير:",
+    "opts": [
+     "مخاطرة تركيز",
+     "ميزة مستدامة",
+     "قوة",
+     "استقرار"
+    ],
+    "a": 0,
+    "why": "مخاطرة تركيز.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2616,6 +2735,125 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "In the SCS selling a foreign branch is justified by:",
+    "opts": [
+     "Higher value and released capital",
+     "Book value",
+     "Its age",
+     "Its location"
+    ],
+    "a": 0,
+    "why": "Value and released capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Entering without a local partner carries:",
+    "opts": [
+     "Regulatory and market risk",
+     "No risk",
+     "Low risk",
+     "Financial risk only"
+    ],
+    "a": 0,
+    "why": "Regulatory and market risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best measure of strategic success is:",
+    "opts": [
+     "Delivery of leading indicators",
+     "Meeting count",
+     "Budget size",
+     "Plan length"
+    ],
+    "a": 0,
+    "why": "Leading indicators.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Funding an acquisition with debt raises:",
+    "opts": [
+     "Gearing and risk",
+     "Liquidity",
+     "Flexibility",
+     "Profit"
+    ],
+    "a": 0,
+    "why": "Gearing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An 8% return on 7 million against a 10% cost destroys value of:",
+    "opts": [
+     "140,000",
+     "560,000",
+     "700,000",
+     "2 million"
+    ],
+    "a": 0,
+    "why": "2% x 7 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best SCS order is:",
+    "opts": [
+     "Analysis, options, then recommendation",
+     "Recommendation then analysis",
+     "Definitions",
+     "Numbers"
+    ],
+    "a": 0,
+    "why": "Analysis, options, recommendation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An advantage based on one large customer carries:",
+    "opts": [
+     "Concentration risk",
+     "A sustainable advantage",
+     "Strength",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Concentration risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

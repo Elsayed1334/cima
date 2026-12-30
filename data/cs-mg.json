@@ -1469,6 +1469,125 @@
      "هذه الثابتة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في MCS، قرار ترقية نظام يحتاج:",
+    "opts": [
+     "تكلفة انتقال وتدريب",
+     "سعر الترخيص",
+     "اسم المورد",
+     "عدد المستخدمين"
+    ],
+    "a": 0,
+    "why": "انتقال وتدريب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحسين أيام التحصيل ٣ أيام على ٧٣٠٬٠٠٠ يحرر:",
+    "opts": [
+     "٦٬٠٠٠",
+     "٣٬٠٠٠",
+     "١٢٬٠٠٠",
+     "٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٣٠٬٠٠٠ ÷ ٣٦٥ × ٣.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار تعيين موظف إضافي يُبرر بـ:",
+    "opts": [
+     "مساهمة إضافية تفوق التكلفة",
+     "عدد الموظفين",
+     "رأي الإدارة",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "مساهمة تفوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر رضا العميل المنخفض يؤثر على:",
+    "opts": [
+     "الاحتفاظ والإيراد",
+     "المخزون",
+     "الإهلاك",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "الاحتفاظ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٤٥٪ مساهمة على ٢ مليون وثابتة ٧٠٠٬٠٠٠، الربح:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "٧٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٠ − ٧٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار إعادة هيكلة يحتاج:",
+    "opts": [
+     "تكلفة التغيير والوفر",
+     "عدد الأقسام",
+     "رأي الإدارة",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "تكلفة ووفر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مقياس لكفاءة رأس المال العامل:",
+    "opts": [
+     "دورة التحويل النقدي",
+     "عدد الموظفين",
+     "حجم المكتب",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "دورة التحويل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2624,6 +2743,125 @@
      "That is contribution",
      "That is fixed",
      "Wrong"
+    ]
+   },
+   {
+    "q": "In the MCS a system upgrade needs:",
+    "opts": [
+     "Transition cost and training",
+     "Licence price",
+     "Supplier name",
+     "User count"
+    ],
+    "a": 0,
+    "why": "Transition and training.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cutting collection by three days on 730,000 releases:",
+    "opts": [
+     "6,000",
+     "3,000",
+     "12,000",
+     "20,000"
+    ],
+    "a": 0,
+    "why": "730,000 / 365 x 3.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "An extra hire is justified by:",
+    "opts": [
+     "Extra contribution above cost",
+     "Headcount",
+     "Management view",
+     "Market price"
+    ],
+    "a": 0,
+    "why": "Contribution above cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Low customer satisfaction affects:",
+    "opts": [
+     "Retention and revenue",
+     "Inventory",
+     "Depreciation",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Retention and revenue.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 45% contribution on 2 million and fixed costs of 700,000 give profit of:",
+    "opts": [
+     "200,000",
+     "900,000",
+     "700,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "900 - 700.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A restructuring decision needs:",
+    "opts": [
+     "Cost of change and the saving",
+     "Department count",
+     "Management view",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Cost and saving.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best working capital efficiency measure is:",
+    "opts": [
+     "The cash conversion cycle",
+     "Headcount",
+     "Office size",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Cash cycle.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
