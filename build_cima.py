@@ -21,10 +21,11 @@ HEAD = '''<!doctype html>
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://cima.itqan-ifrs.com/assets/logo-cima-200.jpg">
 <link rel="stylesheet" href="assets/explain.css?v=1">
 </head><body>
 <header class="top"><div class="nav">
-<a class="brand" href="index.html"><span class="ar">إتقان CIMA</span><span class="en">Itqan CIMA</span></a>
+<a class="brand" href="index.html"><img src="assets/logo-cima-200.jpg" alt="إتقان CIMA" width="46" height="46" class="lgcma"><span class="ar">إتقان CIMA</span><span class="en">Itqan CIMA</span></a>
 <span class="sp"></span>
 <a class="l" href="ba.html"><span class="ar">شهادة الأعمال</span><span class="en">Certificate</span></a>
 <a class="l" href="operational.html"><span class="ar">Operational</span><span class="en">Operational</span></a>
