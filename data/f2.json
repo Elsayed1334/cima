@@ -1458,6 +1458,91 @@
      "هذه الأصول",
      "جمع خاطئ"
     ]
+   },
+   {
+    "q": "أهم شرط لتجميع الابن:",
+    "opts": [
+     "السيطرة الفعلية",
+     "نسبة ٢٠٪",
+     "اتفاق توزيع",
+     "اسم مشترك"
+    ],
+    "a": 0,
+    "why": "سيطرة فعلية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الشهرة تُعرض كـ:",
+    "opts": [
+     "أصل غير ملموس",
+     "التزام",
+     "مصروف",
+     "إيراد"
+    ],
+    "a": 0,
+    "why": "أصل غير ملموس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نسبة السيولة السريعة أقل من ١ تعني:",
+    "opts": [
+     "ضغطًا محتملًا",
+     "قوة",
+     "ربحًا",
+     "استقرارًا"
+    ],
+    "a": 0,
+    "why": "ضغط محتمل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن المخاطر يساعد المستثمر في:",
+    "opts": [
+     "تقدير العائد والمخاطرة",
+     "زيادة الربح",
+     "خفض الضريبة",
+     "تحديد السعر"
+    ],
+    "a": 0,
+    "why": "تقدير العائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٦٠٠٬٠٠٠ دين و٤٠٠٬٠٠٠ حقوق، نسبة الدين للأصول:",
+    "opts": [
+     "٦٠٪",
+     "٤٠٪",
+     "٤٠٠٪",
+     "١٥٠٪"
+    ],
+    "a": 0,
+    "why": "٦٠٠ ÷ ١٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه حصة الحقوق",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2544,6 +2629,91 @@
      "That is liabilities",
      "That is assets",
      "Wrong sum"
+    ]
+   },
+   {
+    "q": "The key condition for consolidating a subsidiary is:",
+    "opts": [
+     "Actual control",
+     "A 20% holding",
+     "A distribution deal",
+     "A shared name"
+    ],
+    "a": 0,
+    "why": "Actual control.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Goodwill is presented as:",
+    "opts": [
+     "An intangible asset",
+     "A liability",
+     "An expense",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "An intangible.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A quick ratio below 1 suggests:",
+    "opts": [
+     "Possible pressure",
+     "Strength",
+     "Profit",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Pressure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Risk disclosure helps the investor:",
+    "opts": [
+     "Assess return and risk",
+     "Raise profit",
+     "Lower tax",
+     "Set price"
+    ],
+    "a": 0,
+    "why": "Assess return and risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Debt of 600,000 and equity of 400,000 give a debt-to-assets ratio of:",
+    "opts": [
+     "60%",
+     "40%",
+     "400%",
+     "150%"
+    ],
+    "a": 0,
+    "why": "600 / 1000.",
+    "whyopt": [
+     "Correct",
+     "That is the equity share",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

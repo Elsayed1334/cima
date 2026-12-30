@@ -1435,6 +1435,91 @@
      "هذه التكلفة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "سجل المخاطر يُحدث بعد:",
+    "opts": [
+     "أي تغيير جوهري",
+     "كل شهر فقط",
+     "لا يُحدث",
+     "بعد سنة"
+    ],
+    "a": 0,
+    "why": "أي تغيير جوهري.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على المستخدمين تشمل:",
+    "opts": [
+     "صلاحيات حسب الدور",
+     "صلاحيات كاملة",
+     "كلمة سر مشتركة",
+     "لا رقابة"
+    ],
+    "a": 0,
+    "why": "صلاحيات حسب الدور.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطر التوقف الكامل للنظام يُدار بـ:",
+    "opts": [
+     "نسخ احتياطي وموقع بديل",
+     "تجاهل",
+     "تأجيل",
+     "خفض السعر"
+    ],
+    "a": 0,
+    "why": "نسخ وموقع بديل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحايل على الضوابط يكتشف بـ:",
+    "opts": [
+     "مراجعة مستقلة",
+     "ثقة",
+     "الحظ",
+     "التقارير الذاتية"
+    ],
+    "a": 0,
+    "why": "مراجعة مستقلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٣٠٠٬٠٠٠ خسارة متوقعة و٦٠٬٠٠٠ ضابط يخفضها ٥٠٪، الوفر:",
+    "opts": [
+     "٩٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٢٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٥٠ − ٦٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه التكلفة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2509,6 +2594,91 @@
     ],
     "a": 0,
     "why": "375 - 150.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The risk register is updated after:",
+    "opts": [
+     "Any material change",
+     "Each month only",
+     "Never",
+     "A year"
+    ],
+    "a": 0,
+    "why": "Any material change.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "User control includes:",
+    "opts": [
+     "Role-based access",
+     "Full access",
+     "Shared passwords",
+     "No control"
+    ],
+    "a": 0,
+    "why": "Role-based access.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Total system outage risk is managed with:",
+    "opts": [
+     "Backups and an alternate site",
+     "Ignoring it",
+     "Delay",
+     "A price cut"
+    ],
+    "a": 0,
+    "why": "Backups and alternate site.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Control override is detected by:",
+    "opts": [
+     "Independent review",
+     "Trust",
+     "Luck",
+     "Self-reporting"
+    ],
+    "a": 0,
+    "why": "Independent review.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 300,000 and a 60,000 control halving it give a net saving of:",
+    "opts": [
+     "90,000",
+     "150,000",
+     "60,000",
+     "240,000"
+    ],
+    "a": 0,
+    "why": "150 - 60.",
     "whyopt": [
      "Correct",
      "Before cost",

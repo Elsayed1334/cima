@@ -1436,6 +1436,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تقييم مشروع بقيمة نهائية كبيرة يحتاج:",
+    "opts": [
+     "حساسية للنمو والخصم",
+     "رقمًا واحدًا",
+     "تجاهل",
+     "تخفيض القيمة"
+    ],
+    "a": 0,
+    "why": "حساسية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سياسة توزيع ثابتة تفيد في:",
+    "opts": [
+     "ثقة المساهمين",
+     "زيادة الدين",
+     "خفض الربح",
+     "تقليل النقد"
+    ],
+    "a": 0,
+    "why": "ثقة المساهمين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر إعادة التمويل تزيد مع:",
+    "opts": [
+     "قرب الاستحقاق",
+     "طول الأجل",
+     "انخفاض الفائدة",
+     "زيادة النقد"
+    ],
+    "a": 0,
+    "why": "قرب الاستحقاق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مضاعف الربح يفيد في:",
+    "opts": [
+     "تقدير سوقي سريع",
+     "تحديد السياسة",
+     "حساب الضريبة",
+     "إعداد الموازنة"
+    ],
+    "a": 0,
+    "why": "تقدير سريع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٣ ملايين تدفق و١٢٪ خصم ونمو صفر، القيمة:",
+    "opts": [
+     "٢٥ مليونًا",
+     "٣ ملايين",
+     "٣٦ مليونًا",
+     "١٢ مليونًا"
+    ],
+    "a": 0,
+    "why": "٣ ÷ ٠٫١٢.",
+    "whyopt": [
+     "صحيح",
+     "هذا التدفق",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2522,6 +2607,91 @@
     "whyopt": [
      "Correct",
      "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Valuation with a large terminal value needs:",
+    "opts": [
+     "Sensitivity to growth and the rate",
+     "One number",
+     "Ignoring it",
+     "A haircut"
+    ],
+    "a": 0,
+    "why": "Sensitivity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A stable dividend policy helps:",
+    "opts": [
+     "Shareholder confidence",
+     "More debt",
+     "Lower profit",
+     "Less cash"
+    ],
+    "a": 0,
+    "why": "Confidence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Refinancing risk rises with:",
+    "opts": [
+     "Near maturity",
+     "Longer maturity",
+     "Lower rates",
+     "More cash"
+    ],
+    "a": 0,
+    "why": "Near maturity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The earnings multiple helps with:",
+    "opts": [
+     "A quick market estimate",
+     "Setting policy",
+     "Computing tax",
+     "Budgeting"
+    ],
+    "a": 0,
+    "why": "Quick estimate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 3 million flow, a 12% rate and zero growth give a value of:",
+    "opts": [
+     "25 million",
+     "3 million",
+     "36 million",
+     "12 million"
+    ],
+    "a": 0,
+    "why": "3 / 0.12.",
+    "whyopt": [
+     "Correct",
+     "That is the flow",
      "Wrong",
      "Wrong"
     ]

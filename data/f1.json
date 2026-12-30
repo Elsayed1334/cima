@@ -1559,6 +1559,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قائمة التغير في حقوق الملكية توضح:",
+    "opts": [
+     "حركة الأسهم والتوزيعات والربح",
+     "النقد",
+     "المخزون",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "حركة الحقوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المخصص للديون تؤثر على:",
+    "opts": [
+     "الربح والأصول",
+     "النقد",
+     "حقوق الملكية فقط",
+     "الضريبة فقط"
+    ],
+    "a": 0,
+    "why": "ربح وأصول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاعتراف بالالتزام عند:",
+    "opts": [
+     "وجود التزام حالي محتمل",
+     "نية الدفع",
+     "الطلب",
+     "الفاتورة"
+    ],
+    "a": 0,
+    "why": "التزام حالي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٤٠٠٬٠٠٠ ومخزون ٥٠٬٠٠٠، أيام المخزون (٣٦٥):",
+    "opts": [
+     "٤٦ يومًا",
+     "٥٠ يومًا",
+     "٣٠ يومًا",
+     "٢٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٥٠ ÷ (٤٠٠÷٣٦٥).",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التدفق التمويلي يشمل:",
+    "opts": [
+     "القروض والتوزيعات وإصدار الأسهم",
+     "المبيعات",
+     "المخزون",
+     "الأصول الثابتة"
+    ],
+    "a": 0,
+    "why": "قروض وتوزيعات.",
+    "whyopt": [
+     "صحيح",
+     "هذا تشغيلي",
+     "هذا تشغيلي",
+     "هذا استثماري"
+    ]
    }
   ],
   "essay": [
@@ -2632,6 +2717,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "The statement of changes in equity shows:",
+    "opts": [
+     "Share, dividend and profit movements",
+     "Cash",
+     "Inventory",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Equity movements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher doubtful debt allowance affects:",
+    "opts": [
+     "Profit and assets",
+     "Cash",
+     "Equity only",
+     "Tax only"
+    ],
+    "a": 0,
+    "why": "Profit and assets.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A liability is recognised when:",
+    "opts": [
+     "A present obligation is probable",
+     "An intention to pay exists",
+     "An order is placed",
+     "An invoice is issued"
+    ],
+    "a": 0,
+    "why": "Present obligation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 400,000 with inventory of 50,000 give inventory days of:",
+    "opts": [
+     "46",
+     "50",
+     "30",
+     "20"
+    ],
+    "a": 0,
+    "why": "50 / (400 / 365).",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Financing flow includes:",
+    "opts": [
+     "Loans, dividends and share issues",
+     "Sales",
+     "Inventory",
+     "Fixed assets"
+    ],
+    "a": 0,
+    "why": "Loans and dividends.",
+    "whyopt": [
+     "Correct",
+     "That is operating",
+     "That is operating",
+     "That is investing"
     ]
    }
   ],
