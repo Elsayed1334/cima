@@ -1644,6 +1644,125 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٩٦٬٠٠٠ ومساهمة ٢٤، التعادل:",
+    "opts": [
+     "٤٬٠٠٠ وحدة",
+     "٢٬٤٠٠",
+     "٩٬٦٠٠",
+     "٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٦ ÷ ٢٤.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التكلفة الحدية تفيد في:",
+    "opts": [
+     "قرارات قصيرة الأجل",
+     "تقييم المخزون",
+     "التقارير الخارجية",
+     "حساب الإهلاك"
+    ],
+    "a": 0,
+    "why": "قرارات قصيرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "معدل التحميل يُحسب على:",
+    "opts": [
+     "أساس نشاط مناسب",
+     "الربح",
+     "الإيراد",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "أساس نشاط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٨٤٠٬٠٠٠ وتكلفة متغيرة ٥٠٤٬٠٠٠ وثابتة ٢٥٠٬٠٠٠، الربح:",
+    "opts": [
+     "٨٦٬٠٠٠",
+     "٣٣٦٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٣٦ − ٢٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار إيقاف منتج يجب أن يراعي:",
+    "opts": [
+     "التكاليف المتجنبة",
+     "إجمالي التكلفة",
+     "سعر السوق",
+     "عدد المنافسين"
+    ],
+    "a": 0,
+    "why": "تكاليف متجنبة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نظام التكاليف المعيارية يفيد في:",
+    "opts": [
+     "الرقابة وقياس الانحراف",
+     "التسعير فقط",
+     "التمويل",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "رقابة وانحراف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الحجم مع ثبات التكاليف الثابتة:",
+    "opts": [
+     "تخفض التكلفة للوحدة",
+     "ترفعها",
+     "لا أثر",
+     "تخفض الربح"
+    ],
+    "a": 0,
+    "why": "تخفض تكلفة الوحدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2801,6 +2920,125 @@
     ],
     "a": 0,
     "why": "Capacity, demand, contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fixed cost 96,000 with a contribution of 24 gives break-even of:",
+    "opts": [
+     "4,000 units",
+     "2,400",
+     "9,600",
+     "5,000"
+    ],
+    "a": 0,
+    "why": "96 / 24.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Marginal costing helps with:",
+    "opts": [
+     "Short-term decisions",
+     "Inventory valuation",
+     "External reports",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Short-term decisions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The absorption rate is computed on:",
+    "opts": [
+     "A suitable activity base",
+     "Profit",
+     "Revenue",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "An activity base.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 840,000, variable 504,000 and fixed 250,000 give profit of:",
+    "opts": [
+     "86,000",
+     "336,000",
+     "250,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "336 - 250.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Discontinuing a product must consider:",
+    "opts": [
+     "Avoidable costs",
+     "Total cost",
+     "Market price",
+     "Competitor count"
+    ],
+    "a": 0,
+    "why": "Avoidable costs.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Standard costing helps with:",
+    "opts": [
+     "Control and variance measurement",
+     "Pricing only",
+     "Financing",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Control and variances.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "More volume with fixed costs unchanged:",
+    "opts": [
+     "Lowers unit cost",
+     "Raises it",
+     "No effect",
+     "Lowers profit"
+    ],
+    "a": 0,
+    "why": "Lowers unit cost.",
     "whyopt": [
      "Correct",
      "No",

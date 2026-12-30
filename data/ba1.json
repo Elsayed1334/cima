@@ -1559,6 +1559,125 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "العرض الكلي يتأثر بـ:",
+    "opts": [
+     "التكاليف والتقنية",
+     "الإعلان",
+     "سعر السهم",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "تكاليف وتقنية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الطلب على السلعة يرتفع مع:",
+    "opts": [
+     "انخفاض سعرها",
+     "ارتفاع سعرها",
+     "انخفاض الدخل",
+     "ارتفاع البديل"
+    ],
+    "a": 0,
+    "why": "سعر أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التضخم الجامح يضر بـ:",
+    "opts": [
+     "الثقة والاستثمار",
+     "الإنتاج فقط",
+     "الصادرات فقط",
+     "الأسعار فقط"
+    ],
+    "a": 0,
+    "why": "الثقة والاستثمار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "السياسة المالية التوسعية تزيد:",
+    "opts": [
+     "الإنفاق والطلب",
+     "الضرائب",
+     "الفائدة",
+     "الادخار"
+    ],
+    "a": 0,
+    "why": "إنفاق وطلب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سوق المنافسة الكاملة يحقق:",
+    "opts": [
+     "كفاءة تخصيص الموارد",
+     "أرباحًا دائمة",
+     "حواجز دخول",
+     "تمايزًا"
+    ],
+    "a": 0,
+    "why": "كفاءة تخصيص.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستثمار الأجنبي يفيد في:",
+    "opts": [
+     "رأس المال والتقنية",
+     "الأسعار فقط",
+     "الواردات فقط",
+     "البطالة"
+    ],
+    "a": 0,
+    "why": "رأس مال وتقنية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاقتصاد يعاني ركودًا تضخميًا عندما:",
+    "opts": [
+     "يرتفع التضخم مع ضعف النمو",
+     "ينخفض التضخم",
+     "ينمو بسرعة",
+     "يثبت السعر"
+    ],
+    "a": 0,
+    "why": "تضخم مع ضعف نمو.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2719,6 +2838,125 @@
     ],
     "a": 0,
     "why": "Borrowing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Aggregate supply is affected by:",
+    "opts": [
+     "Costs and technology",
+     "Advertising",
+     "Share price",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Costs and technology.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Demand for a good rises with:",
+    "opts": [
+     "A lower price",
+     "A higher price",
+     "Lower income",
+     "A dearer substitute"
+    ],
+    "a": 0,
+    "why": "Lower price.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Hyperinflation harms:",
+    "opts": [
+     "Confidence and investment",
+     "Output only",
+     "Exports only",
+     "Prices only"
+    ],
+    "a": 0,
+    "why": "Confidence and investment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Expansionary fiscal policy raises:",
+    "opts": [
+     "Spending and demand",
+     "Taxes",
+     "Interest",
+     "Saving"
+    ],
+    "a": 0,
+    "why": "Spending and demand.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A perfectly competitive market achieves:",
+    "opts": [
+     "Allocative efficiency",
+     "Persistent profit",
+     "Entry barriers",
+     "Differentiation"
+    ],
+    "a": 0,
+    "why": "Allocative efficiency.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Foreign investment brings:",
+    "opts": [
+     "Capital and technology",
+     "Prices only",
+     "Imports only",
+     "Unemployment"
+    ],
+    "a": 0,
+    "why": "Capital and technology.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Stagflation occurs when:",
+    "opts": [
+     "Inflation rises with weak growth",
+     "Inflation falls",
+     "Growth is fast",
+     "Prices are stable"
+    ],
+    "a": 0,
+    "why": "Inflation with weak growth.",
     "whyopt": [
      "Correct",
      "No",

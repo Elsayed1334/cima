@@ -1521,6 +1521,125 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قيمة نهائية بلا نمو تعادل:",
+    "opts": [
+     "التدفق ÷ معدل الخصم",
+     "التدفق × ٢",
+     "التدفق",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "تدفق ÷ خصم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مزيج التمويل الأمثل يهدف إلى:",
+    "opts": [
+     "أقل تكلفة رأس مال ممكنة",
+     "أعلى دين",
+     "أعلى حقوق",
+     "أعلى ضريبة"
+    ],
+    "a": 0,
+    "why": "أقل تكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقلب أسعار الفائدة يؤثر على:",
+    "opts": [
+     "قيمة الدين وتكلفته",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "قيمة الدين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم بأعلى من القيمة الدفترية يحتاج:",
+    "opts": [
+     "أرباحًا مستقبلية مبررة",
+     "لا مبرر",
+     "تخفيضًا",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "أرباح مستقبلية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٤ مليون قيمة و١٫٦ مليون ربح، المضاعف:",
+    "opts": [
+     "١٥",
+     "١٢",
+     "٢٠",
+     "٢٤"
+    ],
+    "a": 0,
+    "why": "٢٤ ÷ ١٫٦.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مخاطر العملة على المشتريات تُدار بـ:",
+    "opts": [
+     "عقد آجل للشراء",
+     "زيادة المخزون",
+     "خفض السعر",
+     "زيادة الدين"
+    ],
+    "a": 0,
+    "why": "عقد آجل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة التوزيعات مع نقص النقد:",
+    "opts": [
+     "تزيد المخاطرة",
+     "تحسن السيولة",
+     "لا أثر",
+     "تخفض الدين"
+    ],
+    "a": 0,
+    "why": "تزيد المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2694,6 +2813,125 @@
      "That is the flow",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Terminal value with no growth equals:",
+    "opts": [
+     "Flow / discount rate",
+     "Flow x 2",
+     "Flow",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "Flow over rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The optimal financing mix aims at:",
+    "opts": [
+     "The lowest possible cost of capital",
+     "The most debt",
+     "The most equity",
+     "The highest tax"
+    ],
+    "a": 0,
+    "why": "Lowest cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Interest rate volatility affects:",
+    "opts": [
+     "Debt value and cost",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Debt value.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A valuation above book value needs:",
+    "opts": [
+     "Justified future earnings",
+     "No justification",
+     "A discount",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Future earnings.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A value of 24 million on a profit of 1.6 million implies a multiple of:",
+    "opts": [
+     "15",
+     "12",
+     "20",
+     "24"
+    ],
+    "a": 0,
+    "why": "24 / 1.6.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Currency risk on purchases is managed with:",
+    "opts": [
+     "A forward purchase contract",
+     "More inventory",
+     "A price cut",
+     "More debt"
+    ],
+    "a": 0,
+    "why": "A forward.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher dividends with scarce cash:",
+    "opts": [
+     "Raises risk",
+     "Improves liquidity",
+     "No effect",
+     "Lowers debt"
+    ],
+    "a": 0,
+    "why": "Raises risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

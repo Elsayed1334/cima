@@ -1558,6 +1558,125 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيد شراء مخزون على الحساب:",
+    "opts": [
+     "مدين مخزون / دائن دائنون",
+     "مدين نقد",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "مخزون مقابل دائنون.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قيد إعادة تقييم أصل بالزيادة:",
+    "opts": [
+     "مدين أصل / دائن احتياطي",
+     "مدين مصروف",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "أصل مقابل احتياطي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إجمالي الأصول ٨٠٠٬٠٠٠ وحقوق ٣٠٠٬٠٠٠، الالتزامات:",
+    "opts": [
+     "٥٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "١٫١ مليون"
+    ],
+    "a": 0,
+    "why": "٨٠٠ − ٣٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الحقوق",
+     "هذه الأصول",
+     "جمع خاطئ"
+    ]
+   },
+   {
+    "q": "مصروف مستحق يُسجل في:",
+    "opts": [
+     "قائمة الدخل والميزانية",
+     "الميزانية فقط",
+     "التدفقات",
+     "حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "الدخل والميزانية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خصم على المدينين يُعد:",
+    "opts": [
+     "تخفيضًا للإيراد",
+     "مصروفًا",
+     "أصلًا",
+     "التزامًا"
+    ],
+    "a": 0,
+    "why": "تخفيض إيراد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الجرد الفعلي يهدف إلى:",
+    "opts": [
+     "التحقق من الكمية والقيمة",
+     "حساب الضريبة",
+     "تحديد السعر",
+     "زيادة المبيعات"
+    ],
+    "a": 0,
+    "why": "تحقق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الأرباح المحتجزة تؤدي إلى:",
+    "opts": [
+     "زيادة حقوق الملكية",
+     "خفضها",
+     "زيادة الالتزامات",
+     "خفض الأصول"
+    ],
+    "a": 0,
+    "why": "زيادة الحقوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2717,6 +2836,125 @@
     ],
     "a": 0,
     "why": "Outstanding items.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The entry for buying inventory on credit is:",
+    "opts": [
+     "Dr Inventory / Cr Payables",
+     "Dr Cash",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Inventory against payables.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The entry for an upward asset revaluation is:",
+    "opts": [
+     "Dr Asset / Cr Revaluation reserve",
+     "Dr Expense",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Asset against reserve.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Total assets 800,000 and equity 300,000 give liabilities of:",
+    "opts": [
+     "500,000",
+     "300,000",
+     "800,000",
+     "1.1 million"
+    ],
+    "a": 0,
+    "why": "800 - 300.",
+    "whyopt": [
+     "Correct",
+     "That is equity",
+     "That is assets",
+     "Wrong sum"
+    ]
+   },
+   {
+    "q": "An accrued expense is recorded in:",
+    "opts": [
+     "Profit or loss and the position statement",
+     "The position statement only",
+     "Cash flow",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "Both statements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A discount allowed is:",
+    "opts": [
+     "A reduction of revenue",
+     "An expense",
+     "An asset",
+     "A liability"
+    ],
+    "a": 0,
+    "why": "Revenue reduction.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A physical stock count aims to:",
+    "opts": [
+     "Verify quantity and value",
+     "Compute tax",
+     "Set price",
+     "Raise sales"
+    ],
+    "a": 0,
+    "why": "Verify.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher retained earnings lead to:",
+    "opts": [
+     "Higher equity",
+     "Lower equity",
+     "Higher liabilities",
+     "Lower assets"
+    ],
+    "a": 0,
+    "why": "Higher equity.",
     "whyopt": [
      "Correct",
      "No",
