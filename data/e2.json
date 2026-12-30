@@ -893,6 +893,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "خطة تطوير الفريق تُقاس بـ:",
+    "opts": [
+     "تحسن مهارة محددة",
+     "عدد الدورات",
+     "ساعات التدريب",
+     "الميزانية"
+    ],
+    "a": 0,
+    "why": "تحسن مهارة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بثلاثة مسارات حرجة محتملة يُدار بـ:",
+    "opts": [
+     "تحليل الشبكة والمسار الحرج",
+     "جدول بسيط",
+     "الحدس",
+     "التقدير"
+    ],
+    "a": 0,
+    "why": "شبكة ومسار حرج.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تأخير مورد مؤثر على المسار الحرج:",
+    "opts": [
+     "يؤخر المشروع كله",
+     "لا يؤثر",
+     "يؤثر جزئيًا فقط",
+     "يعجل"
+    ],
+    "a": 0,
+    "why": "يؤخر المشروع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مؤشر لجودة الخدمة:",
+    "opts": [
+     "نسبة الشكاوى المتكررة",
+     "عدد الموظفين",
+     "حجم المكتب",
+     "عدد الاجتماعات"
+    ],
+    "a": 0,
+    "why": "شكاوى متكررة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يقوم على الاشتراك يحتاج:",
+    "opts": [
+     "معدل احتفاظ مرتفع",
+     "سعرًا مرتفعًا",
+     "مخزونًا كبيرًا",
+     "فروعًا"
+    ],
+    "a": 0,
+    "why": "احتفاظ مرتفع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1449,6 +1534,91 @@
     ],
     "a": 0,
     "why": "A quality and speed trade-off.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A team development plan is measured by:",
+    "opts": [
+     "A specific skill improvement",
+     "Course count",
+     "Training hours",
+     "Budget"
+    ],
+    "a": 0,
+    "why": "Skill improvement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with several possible critical paths is managed with:",
+    "opts": [
+     "Network and critical path analysis",
+     "A simple list",
+     "Intuition",
+     "Estimation"
+    ],
+    "a": 0,
+    "why": "Network and critical path.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A supplier delay on the critical path:",
+    "opts": [
+     "Delays the whole project",
+     "Has no effect",
+     "Partly affects",
+     "Accelerates"
+    ],
+    "a": 0,
+    "why": "Delays the project.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best service quality indicator is:",
+    "opts": [
+     "Recurring complaint rate",
+     "Headcount",
+     "Office size",
+     "Meeting count"
+    ],
+    "a": 0,
+    "why": "Recurring complaints.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A subscription business model needs:",
+    "opts": [
+     "High retention",
+     "A high price",
+     "Large inventory",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "High retention.",
     "whyopt": [
      "Correct",
      "No",

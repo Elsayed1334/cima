@@ -972,6 +972,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قوى بورتر الخمس تشمل:",
+    "opts": [
+     "قوة المشترين والموردين والبدائل والداخلين والمنافسة",
+     "البيئة القانونية",
+     "التقنية",
+     "الثقافة"
+    ],
+    "a": 0,
+    "why": "خمس قوى.",
+    "whyopt": [
+     "صحيح",
+     "هذه PESTEL",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "بديل يبني قدرة لكنه يخفض الربح الآن:",
+    "opts": [
+     "يُقيَّم بأثره طويل الأجل",
+     "يُرفض",
+     "يُقبل بلا تحليل",
+     "يُؤجل دائمًا"
+    ],
+    "a": 0,
+    "why": "أثر طويل الأجل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستراتيجية الرقمية تفشل غالبًا بسبب:",
+    "opts": [
+     "غياب القدرة التنظيمية",
+     "التقنية نفسها",
+     "السعر",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "غياب القدرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة الاستراتيجية تُبنى على:",
+    "opts": [
+     "فرضيات ومؤشرات",
+     "ميزانية فقط",
+     "ربح شهري",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "فرضيات ومؤشرات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حصة سوق ٢٥٪ من سوق ٨٠ مليونًا تعني مبيعات:",
+    "opts": [
+     "٢٠ مليونًا",
+     "٢٥ مليونًا",
+     "٨ ملايين",
+     "٦٤ مليونًا"
+    ],
+    "a": 0,
+    "why": "٢٥٪ × ٨٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1554,6 +1639,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Porter five forces include:",
+    "opts": [
+     "Buyer and supplier power, substitutes, entrants and rivalry",
+     "Legal environment",
+     "Technology",
+     "Culture"
+    ],
+    "a": 0,
+    "why": "The five forces.",
+    "whyopt": [
+     "Correct",
+     "That is PESTEL",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An option that builds capability but lowers current profit is:",
+    "opts": [
+     "Judged on its long-term effect",
+     "Rejected",
+     "Accepted without analysis",
+     "Always deferred"
+    ],
+    "a": 0,
+    "why": "Long-term effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Digital strategy usually fails because of:",
+    "opts": [
+     "Missing organisational capability",
+     "The technology itself",
+     "Price",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Missing capability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Strategic control rests on:",
+    "opts": [
+     "Assumptions and indicators",
+     "The budget only",
+     "Monthly profit",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "Assumptions and indicators.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 25% share of an 80 million market means sales of:",
+    "opts": [
+     "20 million",
+     "25 million",
+     "8 million",
+     "64 million"
+    ],
+    "a": 0,
+    "why": "25% x 80.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

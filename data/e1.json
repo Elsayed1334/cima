@@ -1000,6 +1000,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "المحاسب في العالم الرقمي يتحول من جامع بيانات إلى:",
+    "opts": [
+     "محلل ومستشار قرار",
+     "مدخل بيانات",
+     "مراجع خارجي",
+     "مسؤول تقنية"
+    ],
+    "a": 0,
+    "why": "تحليل واستشارة.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "جودة البيانات تعني:",
+    "opts": [
+     "دقة واكتمال وتوقيت",
+     "حجم كبير",
+     "لون التقرير",
+     "عدد الجداول"
+    ],
+    "a": 0,
+    "why": "دقة واكتمال وتوقيت.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الخدمة السحابية تخفض:",
+    "opts": [
+     "الاستثمار الأولي في الأجهزة",
+     "المخاطرة إلى صفر",
+     "الحاجة للسياسات",
+     "المرونة"
+    ],
+    "a": 0,
+    "why": "استثمار أولي أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "العكس"
+    ]
+   },
+   {
+    "q": "لو زادت تكلفة التقنية ٢٠٪ بلا تبني:",
+    "opts": [
+     "القيمة المتوقعة تنخفض",
+     "تزيد",
+     "لا تتغير",
+     "تضاعف"
+    ],
+    "a": 0,
+    "why": "تكلفة بلا عائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم ضابط على مدخلات النظام المالي:",
+    "opts": [
+     "صلاحيات محددة وسجل تغييرات",
+     "سرعة الإدخال",
+     "عدد الشاشات",
+     "اسم المستخدم"
+    ],
+    "a": 0,
+    "why": "صلاحيات وسجل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1571,6 +1656,91 @@
     ],
     "a": 0,
     "why": "Decision quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In a digital world the accountant moves from data gatherer to:",
+    "opts": [
+     "Analyst and decision adviser",
+     "Data entry clerk",
+     "External auditor",
+     "IT administrator"
+    ],
+    "a": 0,
+    "why": "Analysis and advice.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Data quality means:",
+    "opts": [
+     "Accuracy, completeness and timeliness",
+     "Large volume",
+     "Report colour",
+     "Table count"
+    ],
+    "a": 0,
+    "why": "Accuracy, completeness, timeliness.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cloud services reduce:",
+    "opts": [
+     "Upfront hardware investment",
+     "Risk to zero",
+     "The need for policy",
+     "Flexibility"
+    ],
+    "a": 0,
+    "why": "Lower upfront spend.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "The opposite"
+    ]
+   },
+   {
+    "q": "If technology cost rises 20% with no adoption:",
+    "opts": [
+     "Expected value falls",
+     "It rises",
+     "Unchanged",
+     "Doubles"
+    ],
+    "a": 0,
+    "why": "Cost without benefit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key control over financial system inputs is:",
+    "opts": [
+     "Defined access rights and an audit trail",
+     "Entry speed",
+     "Screen count",
+     "The username"
+    ],
+    "a": 0,
+    "why": "Access rights and a log.",
     "whyopt": [
      "Correct",
      "No",
