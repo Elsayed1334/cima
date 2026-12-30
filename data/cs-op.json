@@ -992,6 +992,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، تحليل تكلفة العميل يبدأ بـ:",
+    "opts": [
+     "تكلفة خدمته وإيراده",
+     "رأي المبيعات",
+     "سعر المنافس",
+     "حجم الشركة"
+    ],
+    "a": 0,
+    "why": "تكلفة وإيراد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو كانت تكلفة خدمة عميل أعلى من إيراده:",
+    "opts": [
+     "مراجعة السعر أو الخدمة",
+     "الاستمرار دائمًا",
+     "رفع التكلفة",
+     "لا إجراء"
+    ],
+    "a": 0,
+    "why": "مراجعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخزون بقيمة ٢٠٠٬٠٠٠ وتخفيض ١٥٪، الخسارة:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "١٥٬٠٠٠",
+     "٤٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٥٪ × ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل ترتيب لفقرات الإجابة:",
+    "opts": [
+     "المطلوب ثم التحليل ثم التوصية",
+     "التوصية ثم التحليل",
+     "تعريفات",
+     "أرقام بلا ترتيب"
+    ],
+    "a": 0,
+    "why": "مطلوب ثم تحليل ثم توصية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٣٠٠٬٠٠٠ تكلفة و٩٠٬٠٠٠ توفير سنوي، الاسترداد:",
+    "opts": [
+     "٣٫٣ سنة",
+     "٢ سنة",
+     "٤ سنة",
+     "٥ سنة"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ ÷ ٩٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1644,6 +1729,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "In the OCS, customer cost analysis starts with:",
+    "opts": [
+     "The cost to serve and the revenue",
+     "The sales view",
+     "Competitor price",
+     "Company size"
+    ],
+    "a": 0,
+    "why": "Cost and revenue.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If serving a customer costs more than the revenue:",
+    "opts": [
+     "Review the price or the service",
+     "Always continue",
+     "Raise the cost",
+     "No action"
+    ],
+    "a": 0,
+    "why": "Review.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Inventory of 200,000 written down 15% gives a loss of:",
+    "opts": [
+     "30,000",
+     "20,000",
+     "15,000",
+     "45,000"
+    ],
+    "a": 0,
+    "why": "15% x 200,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best order for the answer is:",
+    "opts": [
+     "Requirement, analysis, then recommendation",
+     "Recommendation then analysis",
+     "Definitions",
+     "Numbers with no order"
+    ],
+    "a": 0,
+    "why": "Requirement, analysis, recommendation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 300,000 cost with a 90,000 annual saving has a payback of:",
+    "opts": [
+     "3.3 years",
+     "2 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "300,000 / 90,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

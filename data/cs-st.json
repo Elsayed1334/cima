@@ -951,6 +951,91 @@
      "حساب خاطئ",
      "لا"
     ]
+   },
+   {
+    "q": "في SCS، قرار بيع وحدة غير مربحة يُبرر بـ:",
+    "opts": [
+     "قيمة أعلى للمشترى وتحرير رأس مال",
+     "الخسارة فقط",
+     "عدد الموظفين",
+     "عمر الوحدة"
+    ],
+    "a": 0,
+    "why": "قيمة وتحرير رأس مال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطة استجابة لمنافس جديد تحتاج:",
+    "opts": [
+     "تحليل قدراته وسرعة ردنا",
+     "تجاهل",
+     "خفض السعر فورًا",
+     "زيادة الإعلان فقط"
+    ],
+    "a": 0,
+    "why": "تحليل وسرعة رد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "مشروع بقيمة حالية ٤٫٥ مليون واستثمار ٤ ملايين، الصافي:",
+    "opts": [
+     "٥٠٠٬٠٠٠",
+     "٤ ملايين",
+     "٤٫٥ مليون",
+     "٣٫٥ مليون"
+    ],
+    "a": 0,
+    "why": "٤٫٥ − ٤.",
+    "whyopt": [
+     "صحيح",
+     "هذا الاستثمار",
+     "هذه القيمة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أهم مؤشر لصحة الاستراتيجية:",
+    "opts": [
+     "اتساق القرارات مع القدرات",
+     "عدد الاجتماعات",
+     "حجم الميزانية",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "اتساق مع القدرات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خفض التكلفة ٨٪ على قاعدة ١٢ مليونًا يعطي وفرًا:",
+    "opts": [
+     "٩٦٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "١٫٢ مليون"
+    ],
+    "a": 0,
+    "why": "٨٪ × ١٢ مليونًا.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1596,6 +1681,91 @@
      "Wrong",
      "Wrong",
      "No"
+    ]
+   },
+   {
+    "q": "In the SCS, selling a non-core unit is justified by:",
+    "opts": [
+     "Higher value to the buyer and released capital",
+     "The loss only",
+     "Headcount",
+     "Unit age"
+    ],
+    "a": 0,
+    "why": "Value and released capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A response plan to a new entrant needs:",
+    "opts": [
+     "An analysis of its capabilities and our response speed",
+     "Ignoring it",
+     "An immediate price cut",
+     "More ads only"
+    ],
+    "a": 0,
+    "why": "Analysis and response speed.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
+    ]
+   },
+   {
+    "q": "A present value of 4.5 million on a 4 million investment gives an NPV of:",
+    "opts": [
+     "500,000",
+     "4 million",
+     "4.5 million",
+     "3.5 million"
+    ],
+    "a": 0,
+    "why": "4.5 - 4.",
+    "whyopt": [
+     "Correct",
+     "That is the investment",
+     "That is the present value",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The key sign of a sound strategy is:",
+    "opts": [
+     "Decisions consistent with capabilities",
+     "Meeting count",
+     "Budget size",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Consistency with capabilities.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An 8% cost cut on a 12 million base saves:",
+    "opts": [
+     "960,000",
+     "800,000",
+     "120,000",
+     "1.2 million"
+    ],
+    "a": 0,
+    "why": "8% x 12 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

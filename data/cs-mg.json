@@ -959,6 +959,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في MCS، قرار تسعير يحتاج معرفة:",
+    "opts": [
+     "المرونة والهامش والطاقة",
+     "السعر فقط",
+     "اسم المنتج",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "مرونة وهامش وطاقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو رُفع السعر ١٠٪ وفقد ٥٪ من الحجم:",
+    "opts": [
+     "الإيراد يزيد",
+     "ينخفض",
+     "ثابت",
+     "يتضاعف"
+    ],
+    "a": 0,
+    "why": "زيادة صافية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر جودة يقاس بعد التسليم:",
+    "opts": [
+     "معدل الإرجاع",
+     "ساعات العمل",
+     "حجم المصنع",
+     "عدد الماكينات"
+    ],
+    "a": 0,
+    "why": "معدل الإرجاع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل رد على متطلب تقييم مشروع بثلاث سنوات:",
+    "opts": [
+     "صافي القيمة وفترة الاسترداد",
+     "الربح فقط",
+     "رأي",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "صافي واسترداد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الطاقة ٢٥٪ وتكلفة ثابتة ٢٠٪:",
+    "opts": [
+     "التعادل يتحسن إذا زاد الحجم",
+     "يسوء دائمًا",
+     "لا أثر",
+     "الربح يقل"
+    ],
+    "a": 0,
+    "why": "يتحسن مع الحجم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1604,6 +1689,91 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "In the MCS a pricing decision needs:",
+    "opts": [
+     "Elasticity, margin and capacity",
+     "The price only",
+     "Product name",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Elasticity, margin, capacity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If price rises 10% and volume falls 5%:",
+    "opts": [
+     "Revenue rises",
+     "It falls",
+     "It is unchanged",
+     "It doubles"
+    ],
+    "a": 0,
+    "why": "A net increase.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A post-delivery quality measure is:",
+    "opts": [
+     "Return rate",
+     "Labour hours",
+     "Plant size",
+     "Machine count"
+    ],
+    "a": 0,
+    "why": "Return rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best answer to a three-year project appraisal is:",
+    "opts": [
+     "NPV and payback",
+     "Profit only",
+     "Opinion",
+     "Price"
+    ],
+    "a": 0,
+    "why": "NPV and payback.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Capacity up 25% with fixed cost up 20%:",
+    "opts": [
+     "Break-even improves if volume rises",
+     "Always worsens",
+     "No effect",
+     "Profit falls"
+    ],
+    "a": 0,
+    "why": "Improves with volume.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
