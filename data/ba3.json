@@ -963,6 +963,91 @@
      "جزئي",
      "لا"
     ]
+   },
+   {
+    "q": "قيد سداد مورد نقدًا:",
+    "opts": [
+     "مدين دائنون / دائن نقد",
+     "مدين نقد / دائن دائنون",
+     "مدين مصروف",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "نقص التزام ونقص نقد.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الفرق بين الربح والنقد يفسره:",
+    "opts": [
+     "قائمة التدفقات النقدية",
+     "الميزانية",
+     "الموازنة",
+     "الإهلاك فقط"
+    ],
+    "a": 0,
+    "why": "قائمة التدفقات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "إيراد مُستحق لم يُحصل:",
+    "opts": [
+     "أصل",
+     "التزام",
+     "مصروف",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "مستحق لنا = أصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الخطأ في التصنيف (مصروف كأصل) يؤدي إلى:",
+    "opts": [
+     "مبالغة في الربح والأصول",
+     "خفض الربح",
+     "لا أثر",
+     "خفض الأصول"
+    ],
+    "a": 0,
+    "why": "مبالغة في الاثنين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أصول ٩٠٠٬٠٠٠ والتزامات ٣٥٠٬٠٠٠، حقوق الملكية:",
+    "opts": [
+     "٥٥٠٬٠٠٠",
+     "٣٥٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٬٢٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٠٬٠٠٠ − ٣٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الالتزامات",
+     "هذه الأصول",
+     "جمع خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1532,6 +1617,91 @@
      "Broader formula",
      "Partial",
      "No"
+    ]
+   },
+   {
+    "q": "The entry for paying a supplier in cash is:",
+    "opts": [
+     "Dr Payables / Cr Cash",
+     "Dr Cash / Cr Payables",
+     "Dr Expense",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Lower liability, lower cash.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The gap between profit and cash is explained by:",
+    "opts": [
+     "The cash flow statement",
+     "The position statement",
+     "The budget",
+     "Depreciation only"
+    ],
+    "a": 0,
+    "why": "The cash flow statement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
+    ]
+   },
+   {
+    "q": "Accrued revenue not yet collected is:",
+    "opts": [
+     "An asset",
+     "A liability",
+     "An expense",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "Receivable, so an asset.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Classifying an expense as an asset leads to:",
+    "opts": [
+     "Overstated profit and assets",
+     "Lower profit",
+     "No effect",
+     "Lower assets"
+    ],
+    "a": 0,
+    "why": "Both overstated.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Assets of 900,000 and liabilities of 350,000 give equity of:",
+    "opts": [
+     "550,000",
+     "350,000",
+     "900,000",
+     "1,250,000"
+    ],
+    "a": 0,
+    "why": "900,000 - 350,000.",
+    "whyopt": [
+     "Correct",
+     "That is liabilities",
+     "That is assets",
+     "Wrong sum"
     ]
    }
   ],

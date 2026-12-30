@@ -907,6 +907,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مبدأ الموضوعية يعني:",
+    "opts": [
+     "الاعتماد على أدلة",
+     "الرأي الشخصي",
+     "السرعة",
+     "السرية"
+    ],
+    "a": 0,
+    "why": "أدلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تعارض بين سياسة الشركة والقانون:",
+    "opts": [
+     "يُتبع القانون",
+     "تُتبع السياسة",
+     "يُجمع بينهما",
+     "يُؤجل"
+    ],
+    "a": 0,
+    "why": "القانون أولًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لجنة المراجعة ترفع تقاريرها إلى:",
+    "opts": [
+     "المجلس",
+     "الإدارة التنفيذية",
+     "الموردين",
+     "الموظفين"
+    ],
+    "a": 0,
+    "why": "المجلس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخالفة قانون المنافسة مثال على:",
+    "opts": [
+     "خطر قانوني",
+     "خطر تشغيلي",
+     "خطر مالي",
+     "خطر تقني"
+    ],
+    "a": 0,
+    "why": "قانوني.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل سلوك عند شك في مخالفة:",
+    "opts": [
+     "الإبلاغ عبر القناة الرسمية",
+     "التجاهل",
+     "التحدث للصحافة",
+     "الانتظار"
+    ],
+    "a": 0,
+    "why": "إبلاغ رسمي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1469,6 +1554,91 @@
     ],
     "a": 0,
     "why": "Contracts and companies.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Objectivity means relying on:",
+    "opts": [
+     "Evidence",
+     "Personal opinion",
+     "Speed",
+     "Confidentiality"
+    ],
+    "a": 0,
+    "why": "Evidence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Where company policy conflicts with the law:",
+    "opts": [
+     "The law prevails",
+     "Policy prevails",
+     "Combine both",
+     "Delay"
+    ],
+    "a": 0,
+    "why": "The law prevails.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The audit committee reports to:",
+    "opts": [
+     "The board",
+     "Executive management",
+     "Suppliers",
+     "Employees"
+    ],
+    "a": 0,
+    "why": "The board.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Breaching competition law is an example of:",
+    "opts": [
+     "Legal risk",
+     "Operational risk",
+     "Financial risk",
+     "Technical risk"
+    ],
+    "a": 0,
+    "why": "Legal risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best conduct on a suspected breach is:",
+    "opts": [
+     "Report through the official channel",
+     "Ignore it",
+     "Talk to the press",
+     "Wait"
+    ],
+    "a": 0,
+    "why": "Official reporting.",
     "whyopt": [
      "Correct",
      "No",

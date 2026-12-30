@@ -1049,6 +1049,91 @@
      "صيغة خاطئة",
      "صيغة خاطئة"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٧٥٬٠٠٠ وهامش مساهمة للوحدة ١٥، التعادل:",
+    "opts": [
+     "٥٬٠٠٠ وحدة",
+     "٧٬٥٠٠",
+     "٣٬٠٠٠",
+     "١٬٥٠٠"
+    ],
+    "a": 0,
+    "why": "٧٥٬٠٠٠ ÷ ١٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التحميل الزائد للتكاليف غير المباشرة يؤدي إلى:",
+    "opts": [
+     "انحراف إيجابي في التحميل",
+     "خسارة",
+     "لا أثر",
+     "نقص المخزون"
+    ],
+    "a": 0,
+    "why": "تحميل زائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الجودة من الفشل الخارجي مثال:",
+    "opts": [
+     "معالجة شكوى عميل",
+     "التدريب",
+     "الفحص",
+     "التصميم"
+    ],
+    "a": 0,
+    "why": "فشل خارجي.",
+    "whyopt": [
+     "صحيح",
+     "هذه وقاية",
+     "هذا تقييم",
+     "هذه وقاية"
+    ]
+   },
+   {
+    "q": "الموازنة النقدية تهدف إلى:",
+    "opts": [
+     "توقع التدفق والسيولة",
+     "حساب الضريبة",
+     "تقييم المخزون",
+     "تحديد السعر"
+    ],
+    "a": 0,
+    "why": "توقع السيولة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زاد الحجم ١٠٪ والتكاليف الثابتة ثابتة، الربح:",
+    "opts": [
+     "يزيد بمقدار زيادة المساهمة",
+     "لا يتغير",
+     "يقل",
+     "يتضاعف"
+    ],
+    "a": 0,
+    "why": "يزيد بالمساهمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1616,6 +1701,91 @@
      "Wrong formula",
      "Wrong formula",
      "Wrong formula"
+    ]
+   },
+   {
+    "q": "Fixed cost 75,000 with a contribution of 15 per unit gives break-even of:",
+    "opts": [
+     "5,000 units",
+     "7,500",
+     "3,000",
+     "1,500"
+    ],
+    "a": 0,
+    "why": "75,000 / 15.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Over-absorbed overhead leads to:",
+    "opts": [
+     "A favourable absorption variance",
+     "A loss",
+     "No effect",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Over-absorption.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An external failure cost example is:",
+    "opts": [
+     "Handling a customer complaint",
+     "Training",
+     "Inspection",
+     "Design"
+    ],
+    "a": 0,
+    "why": "External failure.",
+    "whyopt": [
+     "Correct",
+     "That is prevention",
+     "That is appraisal",
+     "That is prevention"
+    ]
+   },
+   {
+    "q": "A cash budget aims to:",
+    "opts": [
+     "Forecast flow and liquidity",
+     "Compute tax",
+     "Value inventory",
+     "Set price"
+    ],
+    "a": 0,
+    "why": "Forecast liquidity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If volume rises 10% with fixed costs unchanged, profit:",
+    "opts": [
+     "Rises by the extra contribution",
+     "Is unchanged",
+     "Falls",
+     "Doubles"
+    ],
+    "a": 0,
+    "why": "Rises by the extra contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

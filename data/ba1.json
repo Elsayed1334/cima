@@ -964,6 +964,91 @@
      "هذا مخطط",
      "لا"
     ]
+   },
+   {
+    "q": "الدورة الاقتصادية تمر بـ:",
+    "opts": [
+     "انتعاش ورواج وتباطؤ وكساد",
+     "صعود فقط",
+     "هبوط فقط",
+     "ثبات"
+    ],
+    "a": 0,
+    "why": "أربع مراحل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سعر التوازن يتحقق عندما:",
+    "opts": [
+     "يتساوى العرض والطلب",
+     "يزيد العرض",
+     "يزيد الطلب",
+     "تتدخل الحكومة"
+    ],
+    "a": 0,
+    "why": "تساوي العرض والطلب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "رفع الضرائب على الدخل يقلل:",
+    "opts": [
+     "الاستهلاك المتاح",
+     "الإنتاج",
+     "العرض الكلي",
+     "الصادرات فقط"
+    ],
+    "a": 0,
+    "why": "الدخل المتاح.",
+    "whyopt": [
+     "صحيح",
+     "قد يقلل لاحقًا",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "البطالة الهيكلية تنشأ من:",
+    "opts": [
+     "عدم توافق المهارات مع الوظائف",
+     "الطلب الموسمي",
+     "دورة اقتصادية فقط",
+     "التقاعد"
+    ],
+    "a": 0,
+    "why": "عدم توافق مهارات.",
+    "whyopt": [
+     "صحيح",
+     "هذه موسمية",
+     "هذه دورية",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزان تجاري موجب يعني:",
+    "opts": [
+     "الصادرات أكبر من الواردات",
+     "العكس",
+     "لا تجارة",
+     "عجزًا"
+    ],
+    "a": 0,
+    "why": "صادرات أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1533,6 +1618,91 @@
      "Correct",
      "That is free market",
      "That is planned",
+     "No"
+    ]
+   },
+   {
+    "q": "The business cycle passes through:",
+    "opts": [
+     "Recovery, boom, slowdown and recession",
+     "Rise only",
+     "Fall only",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Four phases.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Equilibrium price occurs when:",
+    "opts": [
+     "Supply equals demand",
+     "Supply rises",
+     "Demand rises",
+     "Government intervenes"
+    ],
+    "a": 0,
+    "why": "Supply equals demand.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher income tax reduces:",
+    "opts": [
+     "Disposable consumption",
+     "Output",
+     "Aggregate supply",
+     "Exports only"
+    ],
+    "a": 0,
+    "why": "Disposable income.",
+    "whyopt": [
+     "Correct",
+     "May later",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "Structural unemployment arises from:",
+    "opts": [
+     "A mismatch between skills and jobs",
+     "Seasonal demand",
+     "The cycle only",
+     "Retirement"
+    ],
+    "a": 0,
+    "why": "A skills mismatch.",
+    "whyopt": [
+     "Correct",
+     "That is seasonal",
+     "That is cyclical",
+     "No"
+    ]
+   },
+   {
+    "q": "A trade surplus means:",
+    "opts": [
+     "Exports exceed imports",
+     "The reverse",
+     "No trade",
+     "A deficit"
+    ],
+    "a": 0,
+    "why": "Exports above imports.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
      "No"
     ]
    }
