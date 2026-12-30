@@ -988,6 +988,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الطاقة المتاحة ١٠٬٠٠٠ ساعة وساعات المنتج ٢، أقصى إنتاج:",
+    "opts": [
+     "٥٬٠٠٠ وحدة",
+     "٢٠٬٠٠٠ وحدة",
+     "١٠٬٠٠٠ وحدة",
+     "٢٬٥٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "١٠٬٠٠٠ ÷ ٢.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "تكلفة متغيرة ٨ وسعر ٢٠، نسبة هامش المساهمة:",
+    "opts": [
+     "٦٠٪",
+     "٤٠٪",
+     "٨٠٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "١٢ ÷ ٢٠ = ٦٠٪.",
+    "whyopt": [
+     "صحيح",
+     "هذه التكلفة",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "موازنة الصفر تُبنى من:",
+    "opts": [
+     "تبرير كل بند من الصفر",
+     "السنة السابقة زائد ٥٪",
+     "الحدس",
+     "المبيعات فقط"
+    ],
+    "a": 0,
+    "why": "تبرير كل بند.",
+    "whyopt": [
+     "صحيح",
+     "هذه التزايدية",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف إجمالي =",
+    "opts": [
+     "سعري + كمية",
+     "سعري فقط",
+     "كمية فقط",
+     "إيراد − تكلفة"
+    ],
+    "a": 0,
+    "why": "مجموع الانحرافين.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الصنع أو الشراء يعتمد على:",
+    "opts": [
+     "التكاليف المتجنبة والطاقة المحررة",
+     "التكلفة الكاملة",
+     "سعر البيع",
+     "عدد الموردين"
+    ],
+    "a": 0,
+    "why": "تكاليف متجنبة وطاقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1481,6 +1566,91 @@
     ],
     "a": 0,
     "why": "Relevant costs and contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Capacity of 10,000 hours with 2 hours per unit allows:",
+    "opts": [
+     "5,000 units",
+     "20,000 units",
+     "10,000 units",
+     "2,500 units"
+    ],
+    "a": 0,
+    "why": "10,000 / 2.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Variable cost 8 and price 20 give a contribution ratio of:",
+    "opts": [
+     "60%",
+     "40%",
+     "80%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "12 / 20 = 60%.",
+    "whyopt": [
+     "Correct",
+     "That is the cost share",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Zero-based budgeting builds from:",
+    "opts": [
+     "Justifying every item from zero",
+     "Last year plus 5%",
+     "Intuition",
+     "Sales only"
+    ],
+    "a": 0,
+    "why": "Justify each item.",
+    "whyopt": [
+     "Correct",
+     "That is incremental",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A total variance equals:",
+    "opts": [
+     "Price variance plus quantity variance",
+     "Price variance only",
+     "Quantity variance only",
+     "Revenue less cost"
+    ],
+    "a": 0,
+    "why": "The sum of both.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "A make-or-buy decision depends on:",
+    "opts": [
+     "Avoidable costs and released capacity",
+     "Full cost",
+     "Selling price",
+     "Supplier count"
+    ],
+    "a": 0,
+    "why": "Avoidable costs and capacity.",
     "whyopt": [
      "Correct",
      "No",

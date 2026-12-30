@@ -887,6 +887,91 @@
      "متأخرة",
      "لا"
     ]
+   },
+   {
+    "q": "التحليل الخارجي يشمل:",
+    "opts": [
+     "البيئة والصناعة",
+     "الموارد",
+     "الثقافة",
+     "الهيكل"
+    ],
+    "a": 0,
+    "why": "بيئة وصناعة.",
+    "whyopt": [
+     "صحيح",
+     "هذا داخلي",
+     "هذا داخلي",
+     "هذا داخلي"
+    ]
+   },
+   {
+    "q": "المنظومة تفيد في:",
+    "opts": [
+     "تحديد من يملك القدرة النادرة",
+     "حساب الإهلاك",
+     "إعداد الموازنة",
+     "تسعير المنتج"
+    ],
+    "a": 0,
+    "why": "توزيع القدرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستراتيجية الرقمية تُقاس بـ:",
+    "opts": [
+     "التبني والقيمة",
+     "عدد المبادرات",
+     "حجم الميزانية",
+     "عدد التطبيقات"
+    ],
+    "a": 0,
+    "why": "تبني وقيمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة تُقلَّد في ٦ أشهر:",
+    "opts": [
+     "غير مستدامة",
+     "مستدامة",
+     "قوية",
+     "نادرة"
+    ],
+    "a": 0,
+    "why": "سهلة التقليد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التركيز على شريحة يخدمها المنافس بضعف:",
+    "opts": [
+     "اختيار تركيز",
+     "قيادة تكلفة",
+     "تمييز شامل",
+     "تنويع"
+    ],
+    "a": 0,
+    "why": "تركيز على شريحة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1383,6 +1468,91 @@
      "Correct",
      "Not enough",
      "Too late",
+     "No"
+    ]
+   },
+   {
+    "q": "External analysis covers:",
+    "opts": [
+     "The environment and the industry",
+     "Resources",
+     "Culture",
+     "Structure"
+    ],
+    "a": 0,
+    "why": "Environment and industry.",
+    "whyopt": [
+     "Correct",
+     "That is internal",
+     "That is internal",
+     "That is internal"
+    ]
+   },
+   {
+    "q": "The ecosystem helps identify:",
+    "opts": [
+     "Who holds the scarce capability",
+     "Depreciation",
+     "Budgeting",
+     "Product pricing"
+    ],
+    "a": 0,
+    "why": "Where capability sits.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Digital strategy is measured by:",
+    "opts": [
+     "Adoption and value",
+     "Initiative count",
+     "Budget size",
+     "App count"
+    ],
+    "a": 0,
+    "why": "Adoption and value.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An advantage copied in six months is:",
+    "opts": [
+     "Not sustainable",
+     "Sustainable",
+     "Strong",
+     "Rare"
+    ],
+    "a": 0,
+    "why": "Easily imitated.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Focusing on a segment a rival serves poorly is:",
+    "opts": [
+     "A focus choice",
+     "Cost leadership",
+     "Broad differentiation",
+     "Diversification"
+    ],
+    "a": 0,
+    "why": "A focus strategy.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
      "No"
     ]
    }

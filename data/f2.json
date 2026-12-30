@@ -863,6 +863,91 @@
      "جزئي",
      "لا"
     ]
+   },
+   {
+    "q": "استبعاد المعاملات البينية يمنع:",
+    "opts": [
+     "تضخيم الإيراد والتكلفة",
+     "الشهرة",
+     "الأقلية",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "يمنع التضخيم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ارتفاع نسبة السيولة السريعة يشير إلى:",
+    "opts": [
+     "قدرة أفضل على السداد القريب",
+     "مخاطرة أعلى",
+     "ربح أعلى",
+     "رفع أعلى"
+    ],
+    "a": 0,
+    "why": "سيولة أفضل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن الأطراف ذات العلاقة يهدف إلى:",
+    "opts": [
+     "شفافية المعاملات",
+     "خفض الضريبة",
+     "زيادة الإيراد",
+     "إخفاء المخاطر"
+    ],
+    "a": 0,
+    "why": "شفافية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة رأس المال العامل بلا تمويل طويل تؤدي إلى:",
+    "opts": [
+     "ضغط سيولة",
+     "تحسن السيولة",
+     "خفض الرفع",
+     "زيادة الربح"
+    ],
+    "a": 0,
+    "why": "ضغط سيولة.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "هامش الربح الصافي ٨٪ ومبيعات ٢ مليون، الربح:",
+    "opts": [
+     "١٦٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٦٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٪ × ٢٬٠٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1354,6 +1439,91 @@
      "That is horizontal",
      "Partial",
      "No"
+    ]
+   },
+   {
+    "q": "Eliminating intragroup transactions prevents:",
+    "opts": [
+     "Inflated revenue and cost",
+     "Goodwill",
+     "Minority",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "It prevents inflation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher quick ratio indicates:",
+    "opts": [
+     "Better ability to meet near-term payments",
+     "Higher risk",
+     "Higher profit",
+     "Higher gearing"
+    ],
+    "a": 0,
+    "why": "Better liquidity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Related party disclosure aims at:",
+    "opts": [
+     "Transparency of transactions",
+     "Lower tax",
+     "Higher revenue",
+     "Hiding risk"
+    ],
+    "a": 0,
+    "why": "Transparency.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Rising working capital with no long-term funding leads to:",
+    "opts": [
+     "Liquidity pressure",
+     "Better liquidity",
+     "Lower gearing",
+     "Higher profit"
+    ],
+    "a": 0,
+    "why": "Liquidity pressure.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An 8% net margin on sales of 2 million gives profit of:",
+    "opts": [
+     "160,000",
+     "80,000",
+     "200,000",
+     "16,000"
+    ],
+    "a": 0,
+    "why": "8% x 2,000,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

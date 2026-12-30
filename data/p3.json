@@ -840,6 +840,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "خطران بنفس الخسارة المتوقعة: يُرتَّب بـ:",
+    "opts": [
+     "الأثر الأقصى والسيولة",
+     "الاسم",
+     "القسم",
+     "تاريخ الاكتشاف"
+    ],
+    "a": 0,
+    "why": "أثر وسيولة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ضابط وقائي مثال:",
+    "opts": [
+     "المصادقة قبل الصرف",
+     "المطابقة الشهرية",
+     "الجرد السنوي",
+     "تقرير الانحراف"
+    ],
+    "a": 0,
+    "why": "يمنع قبل الحدوث.",
+    "whyopt": [
+     "صحيح",
+     "هذا اكتشافي",
+     "هذا اكتشافي",
+     "هذا اكتشافي"
+    ]
+   },
+   {
+    "q": "نقل المخاطرة بتأمين يفيد عندما:",
+    "opts": [
+     "الخسارة كبيرة والاحتمال منخفض",
+     "الخسارة صغيرة",
+     "الاحتمال مرتفع دائمًا",
+     "لا يمكن القياس"
+    ],
+    "a": 0,
+    "why": "خسارة كبيرة احتمال منخفض.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "اختراق بيانات: أهم إجراء أولي:",
+    "opts": [
+     "احتواء الحادث وحماية البيانات",
+     "إخفاء الحادث",
+     "إيقاف كل الخدمات",
+     "انتظار التحقيق"
+    ],
+    "a": 0,
+    "why": "احتواء ثم حماية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة الأقل تكلفة من الخسارة عندما:",
+    "opts": [
+     "تكلفتها أقل من الوفر المتوقع",
+     "تكون مجانية",
+     "تكون معقدة",
+     "تُنفذ سنويًا"
+    ],
+    "a": 0,
+    "why": "مقارنة تكلفة/وفر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1319,6 +1404,91 @@
     ],
     "a": 0,
     "why": "Monitoring and controls.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Two risks with the same expected loss are ranked by:",
+    "opts": [
+     "Maximum impact and liquidity",
+     "Name",
+     "Department",
+     "Discovery date"
+    ],
+    "a": 0,
+    "why": "Impact and liquidity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An example of a preventive control is:",
+    "opts": [
+     "Authorisation before payment",
+     "Monthly reconciliation",
+     "Annual stock count",
+     "A variance report"
+    ],
+    "a": 0,
+    "why": "It prevents before the event.",
+    "whyopt": [
+     "Correct",
+     "That is detective",
+     "That is detective",
+     "That is detective"
+    ]
+   },
+   {
+    "q": "Insuring is useful when:",
+    "opts": [
+     "The loss is large and the probability low",
+     "The loss is small",
+     "Probability is always high",
+     "It cannot be measured"
+    ],
+    "a": 0,
+    "why": "Large loss, low probability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "On a data breach the first action is:",
+    "opts": [
+     "Contain the incident and protect data",
+     "Hide it",
+     "Stop all services",
+     "Wait for the investigation"
+    ],
+    "a": 0,
+    "why": "Contain then protect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A control is worth its cost when:",
+    "opts": [
+     "Its cost is below the expected saving",
+     "It is free",
+     "It is complex",
+     "It runs yearly"
+    ],
+    "a": 0,
+    "why": "Cost against saving.",
     "whyopt": [
      "Correct",
      "No",

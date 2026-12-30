@@ -808,6 +808,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مؤشر يقيس الوقت المستغرق لخدمة العميل:",
+    "opts": [
+     "مؤشر عمليات",
+     "مؤشر مالي",
+     "مؤشر تعلم",
+     "مؤشر سوق"
+    ],
+    "a": 0,
+    "why": "من منظور العمليات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بمسار حرج ١٠ أسابيع ومسار آخر ٧: أقصر مدة:",
+    "opts": [
+     "١٠ أسابيع",
+     "٧ أسابيع",
+     "١٧ أسبوعًا",
+     "٣ أسابيع"
+    ],
+    "a": 0,
+    "why": "المسار الحرج يحكم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جمع خاطئ",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصلحة رئيسية من تحليل أصحاب المصلحة:",
+    "opts": [
+     "توقع المقاومة وإدارتها",
+     "خفض التكلفة",
+     "زيادة المخزون",
+     "تغيير السعر"
+    ],
+    "a": 0,
+    "why": "توقع المقاومة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التقييم بلا معيار مقارنة:",
+    "opts": [
+     "يفقد المعنى",
+     "كافٍ",
+     "أفضل",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "بلا معيار لا معنى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت المكافأة على الجودة فقط:",
+    "opts": [
+     "قد تنخفض السرعة",
+     "تزيد السرعة",
+     "لا أثر",
+     "يقل الإيراد دائمًا"
+    ],
+    "a": 0,
+    "why": "مقايضة الجودة/السرعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1279,6 +1364,91 @@
     ],
     "a": 0,
     "why": "Perceived quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A measure of time to serve a customer is:",
+    "opts": [
+     "A process measure",
+     "A financial measure",
+     "A learning measure",
+     "A market measure"
+    ],
+    "a": 0,
+    "why": "A process perspective.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with a 10-week critical path and a 7-week other path takes:",
+    "opts": [
+     "10 weeks",
+     "7 weeks",
+     "17 weeks",
+     "3 weeks"
+    ],
+    "a": 0,
+    "why": "The critical path governs.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Wrong sum",
+     "No"
+    ]
+   },
+   {
+    "q": "A key benefit of stakeholder analysis is:",
+    "opts": [
+     "Anticipating and managing resistance",
+     "Lower cost",
+     "Higher inventory",
+     "A price change"
+    ],
+    "a": 0,
+    "why": "Anticipating resistance.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A measure with no benchmark:",
+    "opts": [
+     "Loses meaning",
+     "Is sufficient",
+     "Is better",
+     "Is required"
+    ],
+    "a": 0,
+    "why": "Without a benchmark it means little.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If the bonus rewards quality alone:",
+    "opts": [
+     "Speed may fall",
+     "Speed rises",
+     "No effect",
+     "Revenue always falls"
+    ],
+    "a": 0,
+    "why": "A quality and speed trade-off.",
     "whyopt": [
      "Correct",
      "No",

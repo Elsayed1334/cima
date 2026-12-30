@@ -964,6 +964,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قائمة التغير في حقوق الملكية تعرض:",
+    "opts": [
+     "حركة حقوق الملكية خلال الفترة",
+     "النقد",
+     "المخزون",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "حركة الحقوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإهلاك المتراكم يظهر كـ:",
+    "opts": [
+     "حساب مقابل للأصل",
+     "التزام",
+     "إيراد",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "حساب مقابل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ضريبة الدخل المؤجلة تُصنف كـ:",
+    "opts": [
+     "التزام أو أصل غير متداول",
+     "نقد",
+     "إيراد",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "غير متداول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة أيام الدائنين مع ثبات الباقي:",
+    "opts": [
+     "تحسن السيولة",
+     "تدهور السيولة",
+     "لا أثر",
+     "تزيد المخزون"
+    ],
+    "a": 0,
+    "why": "تأخير الدفع يحسن النقد.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٧٣٠٬٠٠٠ ومخزون ٦٠٬٠٠٠، أيام المخزون (على ٣٦٥):",
+    "opts": [
+     "٣٠ يومًا",
+     "٦٠ يومًا",
+     "٢٤ يومًا",
+     "٣٦ يومًا"
+    ],
+    "a": 0,
+    "why": "٦٠٬٠٠٠ ÷ ٢٬٠٠٠ = ٣٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1437,6 +1522,91 @@
     ],
     "a": 0,
     "why": "45,000 / (365,000 / 365).",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The statement of changes in equity shows:",
+    "opts": [
+     "Movements in equity over the period",
+     "Cash",
+     "Inventory",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Equity movements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Accumulated depreciation appears as:",
+    "opts": [
+     "A contra asset account",
+     "A liability",
+     "Revenue",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "A contra account.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Deferred tax is classified as:",
+    "opts": [
+     "A non-current liability or asset",
+     "Cash",
+     "Revenue",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "Non-current.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher payable days with everything else fixed:",
+    "opts": [
+     "Improves liquidity",
+     "Worsens liquidity",
+     "No effect",
+     "Raises inventory"
+    ],
+    "a": 0,
+    "why": "Later payment improves cash.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 730,000 with inventory of 60,000 give inventory days of:",
+    "opts": [
+     "30",
+     "60",
+     "24",
+     "36"
+    ],
+    "a": 0,
+    "why": "60,000 / 2,000 = 30.",
     "whyopt": [
      "Correct",
      "Wrong",

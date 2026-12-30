@@ -830,6 +830,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة رأس مال ١٠٪ ومشروع بعائد ٨٪:",
+    "opts": [
+     "يُرفض",
+     "يُقبل",
+     "تعادل",
+     "يُؤجل"
+    ],
+    "a": 0,
+    "why": "تحت التكلفة يُرفض.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المخزون مع ثبات المبيعات تؤدي إلى:",
+    "opts": [
+     "زيادة رأس المال المستخدم",
+     "انخفاض رأس المال المستخدم",
+     "تحسن السيولة",
+     "خفض التكلفة"
+    ],
+    "a": 0,
+    "why": "رأس مال أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "العكس",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مقياس لأداء وحدة استثمارية:",
+    "opts": [
+     "الدخل المتبقي",
+     "حجم الإيراد",
+     "عدد الموظفين",
+     "عمر الأصول"
+    ],
+    "a": 0,
+    "why": "الدخل المتبقي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سعر تحويل بالتكلفة الكاملة قد يضر:",
+    "opts": [
+     "حافز الوحدة البائعة",
+     "المشتري فقط",
+     "الإدارة العليا",
+     "العميل"
+    ],
+    "a": 0,
+    "why": "لا يترك هامشًا للبائع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على رأس المال العامل تشمل:",
+    "opts": [
+     "المخزون والمدينين والدائنين",
+     "الإهلاك",
+     "الأسهم",
+     "الضرائب فقط"
+    ],
+    "a": 0,
+    "why": "مكونات رأس المال العامل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1307,6 +1392,91 @@
     ],
     "a": 0,
     "why": "A higher rate or worse case.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "With a 10% cost of capital, an 8% project is:",
+    "opts": [
+     "Rejected",
+     "Accepted",
+     "Break-even",
+     "Deferred"
+    ],
+    "a": 0,
+    "why": "Below the cost it is rejected.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher inventory with unchanged sales leads to:",
+    "opts": [
+     "More capital employed",
+     "Lower capital employed",
+     "Better liquidity",
+     "Lower cost"
+    ],
+    "a": 0,
+    "why": "More capital tied up.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "The opposite",
+     "No"
+    ]
+   },
+   {
+    "q": "The best measure for an investment unit is:",
+    "opts": [
+     "Residual income",
+     "Revenue size",
+     "Headcount",
+     "Asset age"
+    ],
+    "a": 0,
+    "why": "Residual income.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A full-cost transfer price may harm:",
+    "opts": [
+     "The selling unit incentive",
+     "The buyer only",
+     "Top management",
+     "The customer"
+    ],
+    "a": 0,
+    "why": "It leaves no margin for the seller.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Working capital control covers:",
+    "opts": [
+     "Inventory, receivables and payables",
+     "Depreciation",
+     "Shares",
+     "Tax only"
+    ],
+    "a": 0,
+    "why": "The working capital components.",
     "whyopt": [
      "Correct",
      "No",

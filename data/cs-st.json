@@ -526,6 +526,193 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في SCS، الميزة المستدامة تحتاج:",
+    "opts": [
+     "قدرة نادرة يصعب تقليدها",
+     "سعرًا منخفضًا",
+     "إعلانًا كبيرًا",
+     "حجمًا فقط"
+    ],
+    "a": 0,
+    "why": "قدرة نادرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار دخول سوق جديد يُقيَّم بـ:",
+    "opts": [
+     "العائد والمخاطرة والقدرة",
+     "حجم السوق فقط",
+     "السعر فقط",
+     "رأي الإدارة"
+    ],
+    "a": 0,
+    "why": "ثلاثة أبعاد.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم شركة للاستحواذ يعتمد على:",
+    "opts": [
+     "التدفقات المخصومة والمضاعف",
+     "قيمة الأصول فقط",
+     "الربح الحالي فقط",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "تدفقات ومضاعف.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة استراتيجية رئيسية في SCS تُذكر:",
+    "opts": [
+     "واحدة بأثر رقمي",
+     "قائمة طويلة",
+     "بلا رقم",
+     "عامة"
+    ],
+    "a": 0,
+    "why": "واحدة برقم.",
+    "whyopt": [
+     "صحيح",
+     "تشتت",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطة التنفيذ تحتاج:",
+    "opts": [
+     "خطوات وموارد ومسؤول ووقت",
+     "نية فقط",
+     "شعار",
+     "ميزانية بلا خطوات"
+    ],
+    "a": 0,
+    "why": "خطوات وموارد ومسؤول ووقت.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٬٠٠٠٬٠٠٠ استثمار و٢٤٠٬٠٠٠ عائد سنوي، العائد:",
+    "opts": [
+     "١٢٪",
+     "١٠٪",
+     "٨٪",
+     "٢٤٪"
+    ],
+    "a": 0,
+    "why": "٢٤٠٬٠٠٠ ÷ ٢٬٠٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مؤشر رائد لاستراتيجية نمو:",
+    "opts": [
+     "عدد العملاء الجدد",
+     "الربح السنوي",
+     "التدفق النقدي",
+     "صافي الأصول"
+    ],
+    "a": 0,
+    "why": "عملاء جدد يقودون النمو.",
+    "whyopt": [
+     "صحيح",
+     "متأخر",
+     "متأخر",
+     "متأخر"
+    ]
+   },
+   {
+    "q": "البديل الأقل ربحًا لكنه يبني قدرة مستقبلية:",
+    "opts": [
+     "يُقيَّم بأثر القدرة لا بالربح الحالي",
+     "يُرفض فورًا",
+     "يُقبل بلا تحليل",
+     "يُؤجل"
+    ],
+    "a": 0,
+    "why": "أثر القدرة.",
+    "whyopt": [
+     "صحيح",
+     "متسرع",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "في SCS، المقارنة بين بديلين تكون:",
+    "opts": [
+     "بمعايير موحدة وجدول",
+     "بوصف منفصل",
+     "بلا أرقام",
+     "بالتفضيل"
+    ],
+    "a": 0,
+    "why": "معايير موحدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التوصية في SCS تكون:",
+    "opts": [
+     "واضحة مع شروط ومخاطرة",
+     "غامضة",
+     "محايدة",
+     "بلا سبب"
+    ],
+    "a": 0,
+    "why": "واضحة بشروط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة حصة السوق من ١٠٪ إلى ١٢٪ على سوق ٥٠ مليونًا تعني:",
+    "opts": [
+     "زيادة مليون",
+     "زيادة ٢ مليون",
+     "زيادة ٥ ملايين",
+     "لا زيادة"
+    ],
+    "a": 0,
+    "why": "٢٪ × ٥٠ مليونًا.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -745,6 +932,193 @@
      "Partial",
      "Correct",
      "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the SCS a sustainable advantage needs:",
+    "opts": [
+     "A rare capability hard to imitate",
+     "A low price",
+     "Heavy advertising",
+     "Volume only"
+    ],
+    "a": 0,
+    "why": "A rare capability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A new market entry is appraised by:",
+    "opts": [
+     "Return, risk and capability",
+     "Market size only",
+     "Price only",
+     "Management opinion"
+    ],
+    "a": 0,
+    "why": "Three dimensions.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "Valuing a target for acquisition relies on:",
+    "opts": [
+     "Discounted flows and a multiple",
+     "Asset value only",
+     "Current profit only",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Flows and multiple.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "The main strategic risk in the SCS is presented:",
+    "opts": [
+     "One, with a numeric effect",
+     "A long list",
+     "Without numbers",
+     "Generally"
+    ],
+    "a": 0,
+    "why": "One with a number.",
+    "whyopt": [
+     "Correct",
+     "Scattered",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An implementation plan needs:",
+    "opts": [
+     "Steps, resources, owner and timing",
+     "Intention only",
+     "A slogan",
+     "A budget with no steps"
+    ],
+    "a": 0,
+    "why": "Steps, resources, owner, timing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 2,000,000 investment returning 240,000 a year earns:",
+    "opts": [
+     "12%",
+     "10%",
+     "8%",
+     "24%"
+    ],
+    "a": 0,
+    "why": "240,000 / 2,000,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A leading indicator for a growth strategy is:",
+    "opts": [
+     "New customer count",
+     "Annual profit",
+     "Cash flow",
+     "Net assets"
+    ],
+    "a": 0,
+    "why": "New customers drive growth.",
+    "whyopt": [
+     "Correct",
+     "Lagging",
+     "Lagging",
+     "Lagging"
+    ]
+   },
+   {
+    "q": "An option with lower profit that builds future capability is:",
+    "opts": [
+     "Appraised for the capability effect, not current profit",
+     "Rejected at once",
+     "Accepted without analysis",
+     "Deferred"
+    ],
+    "a": 0,
+    "why": "Capability effect.",
+    "whyopt": [
+     "Correct",
+     "Hasty",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the SCS, comparing two options is done:",
+    "opts": [
+     "On consistent criteria in a table",
+     "By separate description",
+     "Without numbers",
+     "By preference"
+    ],
+    "a": 0,
+    "why": "Consistent criteria.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The SCS recommendation should be:",
+    "opts": [
+     "Clear with conditions and a risk",
+     "Vague",
+     "Neutral",
+     "Without reason"
+    ],
+    "a": 0,
+    "why": "Clear with conditions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Raising market share from 10% to 12% in a 50 million market means:",
+    "opts": [
+     "An increase of 1 million",
+     "2 million",
+     "5 million",
+     "No increase"
+    ],
+    "a": 0,
+    "why": "2% x 50 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
      "No"
     ]
    }

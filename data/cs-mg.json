@@ -534,6 +534,193 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في MCS، قرار استثمار يُقيَّم بـ:",
+    "opts": [
+     "صافي القيمة الحالية والاسترداد",
+     "الربح المحاسبي",
+     "عدد السنوات",
+     "رأي المالك"
+    ],
+    "a": 0,
+    "why": "تدفقات مخصومة.",
+    "whyopt": [
+     "صحيح",
+     "غير كافٍ",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انخفاض هامش الوحدة مع ثبات التكلفة الثابتة يعني:",
+    "opts": [
+     "ارتفاع نقطة التعادل",
+     "انخفاضها",
+     "لا تغيير",
+     "زيادة الربح"
+    ],
+    "a": 0,
+    "why": "التعادل يرتفع.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل معالجة لفجوة مهارة في MCS:",
+    "opts": [
+     "تدريب وخطة زمنية بميزانية",
+     "زيادة الهدف",
+     "خصم المكافأة",
+     "تجاهل"
+    ],
+    "a": 0,
+    "why": "تدريب بخطة وميزانية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروعان بنفس الصافي وأحدهما مخاطرة أعلى:",
+    "opts": [
+     "يُفضّل الأقل مخاطرة",
+     "يُفضّل الأعلى",
+     "لا فرق",
+     "يُرفض الاثنان"
+    ],
+    "a": 0,
+    "why": "الأقل مخاطرة بنفس العائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر أداء بلا مؤشر مضاد ينتج:",
+    "opts": [
+     "سلوكًا ضارًا في جانب آخر",
+     "توازنًا",
+     "شفافية",
+     "جودة أعلى"
+    ],
+    "a": 0,
+    "why": "سلوك ضار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة ٢٠٠٬٠٠٠ وتوفير ٥٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٢ سنوات",
+     "٥ سنوات",
+     "٣ سنوات"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ ÷ ٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل إجابة عن متطلب تقييم أداء فريق:",
+    "opts": [
+     "أرقام الفريق مقابل الهدف ثم سبب الفجوة ثم إجراء",
+     "وصف عام",
+     "نظرية تحفيز فقط",
+     "رأي"
+    ],
+    "a": 0,
+    "why": "أرقام ثم سبب ثم إجراء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزانية التدريب تُقيَّم بـ:",
+    "opts": [
+     "أثر متوقع على مؤشر الأداء",
+     "تكلفتها فقط",
+     "عدد المتدربين",
+     "مدة البرنامج"
+    ],
+    "a": 0,
+    "why": "الأثر على الأداء.",
+    "whyopt": [
+     "صحيح",
+     "غير كافٍ",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحسين الهامش ٢٪ على مبيعات ٥٬٠٠٠٬٠٠٠ يعطي:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٪ × ٥٬٠٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الافتراض في MCS يُكتب:",
+    "opts": [
+     "قبل التحليل وبوضوح",
+     "في النهاية",
+     "مخفيًا",
+     "بلا تبرير"
+    ],
+    "a": 0,
+    "why": "قبل التحليل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم ما يُفقد الدرجات في MCS:",
+    "opts": [
+     "عدم الإجابة عن المتطلب كاملًا",
+     "الإجابة الطويلة",
+     "الأرقام الكثيرة",
+     "الجدول"
+    ],
+    "a": 0,
+    "why": "ترك جزء من المتطلب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -752,6 +939,193 @@
     "whyopt": [
      "No",
      "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the MCS an investment decision is appraised by:",
+    "opts": [
+     "NPV and payback",
+     "Accounting profit",
+     "Number of years",
+     "The owner opinion"
+    ],
+    "a": 0,
+    "why": "Discounted cash flow.",
+    "whyopt": [
+     "Correct",
+     "Not enough",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A lower unit contribution with unchanged fixed cost means:",
+    "opts": [
+     "A higher break-even",
+     "A lower break-even",
+     "No change",
+     "Higher profit"
+    ],
+    "a": 0,
+    "why": "Break-even rises.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best treatment of a skill gap in the MCS is:",
+    "opts": [
+     "Training with a timeline and budget",
+     "Raising the target",
+     "Cutting the bonus",
+     "Ignoring it"
+    ],
+    "a": 0,
+    "why": "Training with plan and budget.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Two projects with the same NPV but different risk:",
+    "opts": [
+     "Prefer the lower risk",
+     "Prefer the higher risk",
+     "No difference",
+     "Reject both"
+    ],
+    "a": 0,
+    "why": "Lower risk for the same return.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A measure with no counter-measure produces:",
+    "opts": [
+     "Damaging behaviour elsewhere",
+     "Balance",
+     "Transparency",
+     "Higher quality"
+    ],
+    "a": 0,
+    "why": "Damaging behaviour.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 200,000 cost with a 50,000 annual saving has a payback of:",
+    "opts": [
+     "4 years",
+     "2 years",
+     "5 years",
+     "3 years"
+    ],
+    "a": 0,
+    "why": "200,000 / 50,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best answer to a team performance requirement is:",
+    "opts": [
+     "Team numbers against target, then the cause, then an action",
+     "A general description",
+     "Motivation theory only",
+     "Opinion"
+    ],
+    "a": 0,
+    "why": "Numbers, cause, action.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A training budget is judged by:",
+    "opts": [
+     "Its expected effect on a performance measure",
+     "Its cost only",
+     "Attendee count",
+     "Programme length"
+    ],
+    "a": 0,
+    "why": "The performance effect.",
+    "whyopt": [
+     "Correct",
+     "Not enough",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 2% margin improvement on sales of 5,000,000 gives:",
+    "opts": [
+     "100,000",
+     "50,000",
+     "250,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "2% x 5,000,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "An assumption in the MCS is written:",
+    "opts": [
+     "Before the analysis and clearly",
+     "At the end",
+     "Hidden",
+     "Without justification"
+    ],
+    "a": 0,
+    "why": "Before the analysis.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The biggest mark loser in the MCS is:",
+    "opts": [
+     "Not answering the whole requirement",
+     "A long answer",
+     "Many numbers",
+     "A table"
+    ],
+    "a": 0,
+    "why": "Leaving part unanswered.",
+    "whyopt": [
+     "Correct",
+     "No",
      "No",
      "No"
     ]

@@ -652,6 +652,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، الطلب الخاص يُقيَّم مقابل:",
+    "opts": [
+     "التكلفة الحدية والطاقة المتاحة",
+     "التكلفة الكاملة فقط",
+     "السعر السوقي فقط",
+     "رأي المدير"
+    ],
+    "a": 0,
+    "why": "حدية مع طاقة.",
+    "whyopt": [
+     "صحيح",
+     "غير كافٍ",
+     "غير كافٍ",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو السعر المطلوب أقل من التكلفة الحدية:",
+    "opts": [
+     "يُرفض عادة",
+     "يُقبل دائمًا",
+     "لا يهم",
+     "يُقبل إن كان العميل كبيرًا"
+    ],
+    "a": 0,
+    "why": "يرفض عادة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٥٠٠٬٠٠٠ وتكاليف متغيرة ٣٠٠٬٠٠٠ وثابتة ١٥٠٬٠٠٠، الربح:",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٣٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠٬٠٠٠ − ٤٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الهامش",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل عرض للأرقام في OCS:",
+    "opts": [
+     "جدول بسيط بعنوان ووحدة",
+     "نص طويل",
+     "أرقام بلا وحدة",
+     "رسم فقط"
+    ],
+    "a": 0,
+    "why": "جدول واضح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الوقت في OCS يُوزَّع حسب:",
+    "opts": [
+     "درجات المتطلب",
+     "طول الحالة",
+     "عدد الصفحات",
+     "الرغبة"
+    ],
+    "a": 0,
+    "why": "حسب الدرجات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -962,6 +1047,91 @@
     "whyopt": [
      "Correct",
      "Incomplete",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the OCS a special order is judged against:",
+    "opts": [
+     "Marginal cost and available capacity",
+     "Full cost only",
+     "Market price only",
+     "The manager opinion"
+    ],
+    "a": 0,
+    "why": "Marginal cost with capacity.",
+    "whyopt": [
+     "Correct",
+     "Not enough",
+     "Not enough",
+     "No"
+    ]
+   },
+   {
+    "q": "If the offered price is below marginal cost it is:",
+    "opts": [
+     "Usually rejected",
+     "Always accepted",
+     "Irrelevant",
+     "Accepted if the customer is large"
+    ],
+    "a": 0,
+    "why": "Usually rejected.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 500,000, variable costs 300,000 and fixed costs 150,000 give profit of:",
+    "opts": [
+     "50,000",
+     "200,000",
+     "150,000",
+     "350,000"
+    ],
+    "a": 0,
+    "why": "500,000 - 450,000.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best presentation of numbers in the OCS is:",
+    "opts": [
+     "A simple table with a title and unit",
+     "Long prose",
+     "Numbers without units",
+     "A chart only"
+    ],
+    "a": 0,
+    "why": "A clear table.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Time in the OCS is allocated by:",
+    "opts": [
+     "The marks of each requirement",
+     "Case length",
+     "Page count",
+     "Preference"
+    ],
+    "a": 0,
+    "why": "By marks.",
+    "whyopt": [
+     "Correct",
+     "No",
      "No",
      "No"
     ]

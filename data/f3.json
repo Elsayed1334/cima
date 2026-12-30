@@ -841,6 +841,91 @@
      "حساب خاطئ",
      "هذا الربح"
     ]
+   },
+   {
+    "q": "القيمة النهائية تمثل النسبة الأكبر من القيمة عندما:",
+    "opts": [
+     "النمو قريب من معدل الخصم",
+     "النمو صفر",
+     "الخصم مرتفع جدًا",
+     "التدفق سلبي"
+    ],
+    "a": 0,
+    "why": "فرق صغير بين النمو والخصم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "توزيعات نقدية عالية مع فرص استثمار ضعيفة:",
+    "opts": [
+     "منطقية",
+     "خاطئة",
+     "تزيد الدين",
+     "تلغي الملكية"
+    ],
+    "a": 0,
+    "why": "لا فرصة أفضل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ارتفاع الفائدة المتغيرة يؤثر على:",
+    "opts": [
+     "تكلفة الدين والتدفق",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "تكلفة الدين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التقييم بالمضاعف يفيد في:",
+    "opts": [
+     "تقدير سريع للسوق",
+     "تحديد السياسة",
+     "حساب الضريبة",
+     "إعداد الموازنة"
+    ],
+    "a": 0,
+    "why": "تقدير سريع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نمو أبدي ٥٪ وخصم ٩٪ وتدفق ٢٠٠٬٠٠٠، القيمة النهائية:",
+    "opts": [
+     "٥٬٢٥٠٬٠٠٠",
+     "٤٬٠٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ × ١٫٠٥ ÷ ٠٫٠٤.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1334,6 +1419,91 @@
      "Wrong",
      "Wrong",
      "That is the profit"
+    ]
+   },
+   {
+    "q": "Terminal value dominates the valuation when:",
+    "opts": [
+     "Growth is close to the discount rate",
+     "Growth is zero",
+     "The rate is very high",
+     "The flow is negative"
+    ],
+    "a": 0,
+    "why": "A small gap between growth and rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "High dividends with weak investment opportunities are:",
+    "opts": [
+     "Logical",
+     "Wrong",
+     "Raise debt",
+     "Cancel ownership"
+    ],
+    "a": 0,
+    "why": "No better use of funds.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A rise in floating rates affects:",
+    "opts": [
+     "Debt cost and cash flow",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Debt cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Multiple-based valuation is useful for:",
+    "opts": [
+     "A quick market estimate",
+     "Setting policy",
+     "Computing tax",
+     "Budgeting"
+    ],
+    "a": 0,
+    "why": "A quick estimate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Perpetual growth of 5%, a 9% discount rate and a flow of 200,000 give a terminal value of:",
+    "opts": [
+     "5,250,000",
+     "4,000,000",
+     "2,000,000",
+     "5,000,000"
+    ],
+    "a": 0,
+    "why": "200,000 x 1.05 / 0.04.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

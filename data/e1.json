@@ -915,6 +915,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الذكاء الاصطناعي في المحاسبة يناسب:",
+    "opts": [
+     "التنبؤ والتصنيف الآلي",
+     "إعداد الاستراتيجية",
+     "التفاوض مع البنك",
+     "توقيع القوائم"
+    ],
+    "a": 0,
+    "why": "تنبؤ وتصنيف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سلسلة الكتل (blockchain) تفيد في:",
+    "opts": [
+     "سجل معاملات موثوق",
+     "خفض الرواتب",
+     "تسعير المنتج",
+     "إعداد الموازنة"
+    ],
+    "a": 0,
+    "why": "سجل موثوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم سبب لفشل مشروع تقني:",
+    "opts": [
+     "عدم توافق مع العملية",
+     "التقنية القديمة",
+     "قلة الأجهزة",
+     "اسم المنتج"
+    ],
+    "a": 0,
+    "why": "عدم توافق مع العملية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو التبني ٤٠٪ فقط من المستخدمين:",
+    "opts": [
+     "القيمة المتوقعة لا تتحقق",
+     "لا مشكلة",
+     "تزيد الكفاءة",
+     "تقل التكلفة"
+    ],
+    "a": 0,
+    "why": "التبني المنخفض يلغي القيمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "البيانات المفقودة تؤثر على:",
+    "opts": [
+     "جودة القرار",
+     "سعر الأجهزة",
+     "اسم التقرير",
+     "لون اللوحة"
+    ],
+    "a": 0,
+    "why": "جودة القرار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1401,6 +1486,91 @@
     ],
     "a": 0,
     "why": "Financial fraud.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "AI in accounting fits:",
+    "opts": [
+     "Forecasting and automated classification",
+     "Setting strategy",
+     "Bank negotiation",
+     "Signing statements"
+    ],
+    "a": 0,
+    "why": "Forecasting and classification.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Blockchain helps with:",
+    "opts": [
+     "A trustworthy transaction record",
+     "Cutting salaries",
+     "Product pricing",
+     "Budgeting"
+    ],
+    "a": 0,
+    "why": "A trusted ledger.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main reason a technology project fails is:",
+    "opts": [
+     "Poor fit with the process",
+     "Old technology",
+     "Too few devices",
+     "The product name"
+    ],
+    "a": 0,
+    "why": "Process misfit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If only 40% of users adopt it:",
+    "opts": [
+     "The expected value is not realised",
+     "No problem",
+     "Efficiency rises",
+     "Cost falls"
+    ],
+    "a": 0,
+    "why": "Low adoption cancels the value.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Missing data affects:",
+    "opts": [
+     "Decision quality",
+     "Device price",
+     "Report name",
+     "Dashboard colour"
+    ],
+    "a": 0,
+    "why": "Decision quality.",
     "whyopt": [
      "Correct",
      "No",
