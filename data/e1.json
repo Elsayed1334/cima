@@ -1255,6 +1255,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أهم سبب لاختيار حل سحابي:",
+    "opts": [
+     "مرونة التوسع والتكلفة المتغيرة",
+     "الأمان المطلق",
+     "إلغاء الحاجة للمحاسب",
+     "سرعة الإنترنت"
+    ],
+    "a": 0,
+    "why": "مرونة وتكلفة متغيرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر صحة مشروع تقني:",
+    "opts": [
+     "نسبة الاستخدام الفعلي",
+     "حجم العقد",
+     "اسم المورد",
+     "سعر الترخيص"
+    ],
+    "a": 0,
+    "why": "الاستخدام الفعلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت مدة إغلاق الحسابات الشهرية بعد الأتمتة:",
+    "opts": [
+     "فشل في التطبيق",
+     "نجاح",
+     "كفاءة",
+     "توفير"
+    ],
+    "a": 0,
+    "why": "فشل تطبيق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حماية البيانات الشخصية تُصنف كـ:",
+    "opts": [
+     "التزام تنظيمي",
+     "اختيار",
+     "تكلفة",
+     "إيراد"
+    ],
+    "a": 0,
+    "why": "التزام تنظيمي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقمنة تفيد في تقليل:",
+    "opts": [
+     "الأخطاء اليدوية",
+     "المراجعة",
+     "الرقابة",
+     "الشفافية"
+    ],
+    "a": 0,
+    "why": "أخطاء يدوية أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2081,6 +2166,91 @@
     ],
     "a": 0,
     "why": "Wrong decisions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main reason to choose a cloud solution is:",
+    "opts": [
+     "Scalability and variable cost",
+     "Absolute security",
+     "Removing the accountant",
+     "Internet speed"
+    ],
+    "a": 0,
+    "why": "Scalability and variable cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A health indicator for a technology project is:",
+    "opts": [
+     "Actual usage rate",
+     "Contract size",
+     "Supplier name",
+     "Licence price"
+    ],
+    "a": 0,
+    "why": "Actual usage.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If monthly close time rises after automation:",
+    "opts": [
+     "The implementation failed",
+     "Success",
+     "Efficiency",
+     "Saving"
+    ],
+    "a": 0,
+    "why": "Implementation failure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Personal data protection is:",
+    "opts": [
+     "A regulatory obligation",
+     "Optional",
+     "A cost",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "A regulatory obligation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Digitisation helps reduce:",
+    "opts": [
+     "Manual errors",
+     "Audit",
+     "Control",
+     "Transparency"
+    ],
+    "a": 0,
+    "why": "Manual errors.",
     "whyopt": [
      "Correct",
      "No",

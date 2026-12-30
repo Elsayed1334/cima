@@ -1227,6 +1227,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تحليل البيئة يشمل:",
+    "opts": [
+     "السياسي والاقتصادي والاجتماعي والتقني",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "PESTEL.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار التوسع الجغرافي يحتاج:",
+    "opts": [
+     "فهم السوق والقدرة التشغيلية",
+     "سعر السهم",
+     "عدد الفروع",
+     "اسم العلامة"
+    ],
+    "a": 0,
+    "why": "سوق وقدرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو انخفضت حصة السوق مع ثبات الإيراد:",
+    "opts": [
+     "السوق ينمو أسرع منا",
+     "نحن ننمو أسرع",
+     "السوق ينكمش",
+     "لا معنى"
+    ],
+    "a": 0,
+    "why": "السوق ينمو أسرع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستراتيجية بلا موارد كافية:",
+    "opts": [
+     "خطة غير قابلة للتنفيذ",
+     "خطة قوية",
+     "توفير",
+     "كفاءة"
+    ],
+    "a": 0,
+    "why": "غير قابلة للتنفيذ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قيمة ٦ ملايين وعائد ٧٢٠٬٠٠٠ وتكلفة ١٢٪، خلق القيمة السنوي:",
+    "opts": [
+     "صفر تقريبًا",
+     "٢٠٠٬٠٠٠",
+     "٧٢٠٬٠٠٠",
+     "٦٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٢٠٬٠٠٠ = ١٢٪ تمامًا.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "هذا العائد",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2064,6 +2149,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Environment analysis covers:",
+    "opts": [
+     "Political, economic, social and technical",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "PESTEL factors.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Geographic expansion needs:",
+    "opts": [
+     "Market understanding and operating capability",
+     "Share price",
+     "Branch count",
+     "Brand name"
+    ],
+    "a": 0,
+    "why": "Market and capability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If share falls with flat revenue:",
+    "opts": [
+     "The market is growing faster than us",
+     "We grow faster",
+     "The market shrinks",
+     "It means nothing"
+    ],
+    "a": 0,
+    "why": "The market outgrows us.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A strategy without adequate resources is:",
+    "opts": [
+     "An unexecutable plan",
+     "A strong plan",
+     "A saving",
+     "Efficiency"
+    ],
+    "a": 0,
+    "why": "Not executable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Value of 6 million, a 720,000 return and a 12% cost create yearly value of:",
+    "opts": [
+     "About zero",
+     "200,000",
+     "720,000",
+     "600,000"
+    ],
+    "a": 0,
+    "why": "720,000 is exactly 12%.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "That is the return",
+     "Wrong"
     ]
    }
   ],

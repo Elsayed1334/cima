@@ -1148,6 +1148,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مراجعة الأداء يجب أن تربط المكافأة بـ:",
+    "opts": [
+     "سلوك وأثر",
+     "الحضور",
+     "الأقدمية",
+     "الصداقة"
+    ],
+    "a": 0,
+    "why": "سلوك وأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا خطة مخاطر:",
+    "opts": [
+     "يتعرض لتأخير وتكلفة إضافية",
+     "ينجح",
+     "لا يتأثر",
+     "يقل حجمه"
+    ],
+    "a": 0,
+    "why": "تأخير وتكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يعتمد على مورد واحد:",
+    "opts": [
+     "مخاطرة سلسلة إمداد",
+     "قوة",
+     "كفاءة",
+     "استقرار"
+    ],
+    "a": 0,
+    "why": "مخاطرة إمداد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مؤشر لأداء فريق خدمة:",
+    "opts": [
+     "زمن الاستجابة وحل أول مرة",
+     "عدد المكالمات",
+     "حجم المكتب",
+     "عدد الاجتماعات"
+    ],
+    "a": 0,
+    "why": "استجابة وحل أول مرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو تحسن مؤشر السرعة وساءت الجودة:",
+    "opts": [
+     "المؤشر ناقص",
+     "المؤشر كافٍ",
+     "لا مشكلة",
+     "السرعة تكفي"
+    ],
+    "a": 0,
+    "why": "مؤشر ناقص.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1959,6 +2044,91 @@
     ],
     "a": 0,
     "why": "Measurable and influenceable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Appraisal should link reward to:",
+    "opts": [
+     "Behaviour and impact",
+     "Attendance",
+     "Seniority",
+     "Friendship"
+    ],
+    "a": 0,
+    "why": "Behaviour and impact.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with no risk plan:",
+    "opts": [
+     "Faces delay and extra cost",
+     "Succeeds",
+     "Is unaffected",
+     "Shrinks"
+    ],
+    "a": 0,
+    "why": "Delay and cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A model relying on one supplier carries:",
+    "opts": [
+     "Supply chain risk",
+     "Strength",
+     "Efficiency",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Supply risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best measure for a service team is:",
+    "opts": [
+     "Response time and first-time fix",
+     "Call count",
+     "Office size",
+     "Meeting count"
+    ],
+    "a": 0,
+    "why": "Response and first-time fix.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If speed improves and quality worsens:",
+    "opts": [
+     "The measure is incomplete",
+     "It is sufficient",
+     "No problem",
+     "Speed is enough"
+    ],
+    "a": 0,
+    "why": "Incomplete measure.",
     "whyopt": [
      "Correct",
      "No",
