@@ -1417,6 +1417,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تعارض بين مصلحة شخصية والمنشأة يُعالج بـ:",
+    "opts": [
+     "الإفصاح والتنحي",
+     "الإخفاء",
+     "التأجيل",
+     "التبرير"
+    ],
+    "a": 0,
+    "why": "إفصاح وتنحٍ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الحوكمة الرشيدة تحتاج:",
+    "opts": [
+     "مجلس فعال ومراجعة مستقلة",
+     "إدارة فقط",
+     "موردين",
+     "عملاء"
+    ],
+    "a": 0,
+    "why": "مجلس ومراجعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقديم معلومة مضللة للمراجع:",
+    "opts": [
+     "إخلال مهني",
+     "مقبول",
+     "مطلوب",
+     "مفيد"
+    ],
+    "a": 0,
+    "why": "إخلال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخالفة قانون البيانات تُعرض على:",
+    "opts": [
+     "الجهة التنظيمية",
+     "الصحافة",
+     "المورد",
+     "العميل"
+    ],
+    "a": 0,
+    "why": "الجهة التنظيمية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "القانون الذي ينظم العمل يشمل:",
+    "opts": [
+     "حقوق العامل والسلامة",
+     "الأسعار",
+     "التقنية",
+     "الطقس"
+    ],
+    "a": 0,
+    "why": "حقوق العامل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2489,6 +2574,91 @@
     ],
     "a": 0,
     "why": "Continues.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A personal interest conflicting with the organisation is handled by:",
+    "opts": [
+     "Disclosure and recusal",
+     "Concealment",
+     "Delay",
+     "Justification"
+    ],
+    "a": 0,
+    "why": "Disclosure and recusal.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Good governance needs:",
+    "opts": [
+     "An effective board and independent audit",
+     "Management only",
+     "Suppliers",
+     "Customers"
+    ],
+    "a": 0,
+    "why": "Board and audit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Giving misleading information to the auditor is:",
+    "opts": [
+     "Professional misconduct",
+     "Acceptable",
+     "Required",
+     "Useful"
+    ],
+    "a": 0,
+    "why": "Misconduct.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A data law breach is reported to:",
+    "opts": [
+     "The regulator",
+     "The press",
+     "The supplier",
+     "The customer"
+    ],
+    "a": 0,
+    "why": "The regulator.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Employment law covers:",
+    "opts": [
+     "Worker rights and safety",
+     "Prices",
+     "Technology",
+     "Weather"
+    ],
+    "a": 0,
+    "why": "Worker rights.",
     "whyopt": [
      "Correct",
      "No",

@@ -1559,6 +1559,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٧٢٬٠٠٠ ومساهمة ١٨، التعادل:",
+    "opts": [
+     "٤٬٠٠٠ وحدة",
+     "٣٬٦٠٠",
+     "٧٬٢٠٠",
+     "٢٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٢ ÷ ١٨.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الموازنة الرأسمالية تُقيَّم بـ:",
+    "opts": [
+     "التدفقات المخصومة",
+     "الميزانية السنوية",
+     "التكلفة الفعلية",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تدفقات مخصومة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التكلفة المتغيرة للوحدة مع زيادة الحجم:",
+    "opts": [
+     "تبقى ثابتة لكل وحدة",
+     "تزيد",
+     "تنقص",
+     "تصبح صفرًا"
+    ],
+    "a": 0,
+    "why": "ثابتة للوحدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٧٢٠٬٠٠٠ ومساهمة ٢٨٨٬٠٠٠ وثابتة ٢٠٠٬٠٠٠، الربح:",
+    "opts": [
+     "٨٨٬٠٠٠",
+     "٢٨٨٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٨٨ − ٢٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار زيادة الإنتاج يحتاج:",
+    "opts": [
+     "طاقة وطلب ومساهمة",
+     "رأي الإنتاج",
+     "سعر المنافس",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "طاقة وطلب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2631,6 +2716,91 @@
     ],
     "a": 0,
     "why": "Concentration risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fixed cost 72,000 with a contribution of 18 gives break-even of:",
+    "opts": [
+     "4,000 units",
+     "3,600",
+     "7,200",
+     "2,000"
+    ],
+    "a": 0,
+    "why": "72 / 18.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Capital budgeting is appraised by:",
+    "opts": [
+     "Discounted cash flows",
+     "The annual budget",
+     "Actual cost",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Discounted flows.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Variable cost per unit as volume rises:",
+    "opts": [
+     "Stays constant per unit",
+     "Rises",
+     "Falls",
+     "Becomes zero"
+    ],
+    "a": 0,
+    "why": "Constant per unit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 720,000, contribution 288,000 and fixed 200,000 give profit of:",
+    "opts": [
+     "88,000",
+     "288,000",
+     "200,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "288 - 200.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Raising output needs:",
+    "opts": [
+     "Capacity, demand and contribution",
+     "The production view",
+     "Competitor price",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Capacity, demand, contribution.",
     "whyopt": [
      "Correct",
      "No",

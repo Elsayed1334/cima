@@ -1473,6 +1473,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيد دفع مصروف مستحق:",
+    "opts": [
+     "مدين مصروف مستحق / دائن نقد",
+     "مدين مصروف",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "نقص التزام ونقص نقد.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المخزون يُقاس بالأقل بين:",
+    "opts": [
+     "التكلفة وصافي القيمة البيعية",
+     "التكلفة والسوق",
+     "السعر والتكلفة",
+     "القيمة العادلة والتكلفة"
+    ],
+    "a": 0,
+    "why": "قاعدة الأقل.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إيراد ٦٠٠٬٠٠٠ وتكلفة ٣٦٠٬٠٠٠ ومصروف ١٥٠٬٠٠٠، الربح:",
+    "opts": [
+     "٩٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "١٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٤٠ − ١٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا إجمالي الربح",
+     "هذا المصروف",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الأصل المؤجل الضريبي ينشأ من:",
+    "opts": [
+     "فرق مؤقت قابل للخصم",
+     "فرق دائم",
+     "خسارة",
+     "إيراد"
+    ],
+    "a": 0,
+    "why": "فرق مؤقت.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تسوية البنك تشمل:",
+    "opts": [
+     "شيكات معلقة وودائع طريق",
+     "الضريبة",
+     "المخزون",
+     "الرواتب"
+    ],
+    "a": 0,
+    "why": "شيكات معلقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2547,6 +2632,91 @@
     ],
     "a": 0,
     "why": "Debits equal credits.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The entry for paying an accrued expense is:",
+    "opts": [
+     "Dr Accrual / Cr Cash",
+     "Dr Expense",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Liability down, cash down.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Inventory is measured at the lower of:",
+    "opts": [
+     "Cost and net realisable value",
+     "Cost and market",
+     "Price and cost",
+     "Fair value and cost"
+    ],
+    "a": 0,
+    "why": "The lower-of rule.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Revenue 600,000, cost 360,000 and expenses 150,000 give profit of:",
+    "opts": [
+     "90,000",
+     "240,000",
+     "150,000",
+     "120,000"
+    ],
+    "a": 0,
+    "why": "240 - 150.",
+    "whyopt": [
+     "Correct",
+     "That is gross profit",
+     "That is the expense",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A deferred tax asset arises from:",
+    "opts": [
+     "A deductible temporary difference",
+     "A permanent difference",
+     "A loss",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Temporary difference.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A bank reconciliation covers:",
+    "opts": [
+     "Outstanding cheques and deposits in transit",
+     "Tax",
+     "Inventory",
+     "Wages"
+    ],
+    "a": 0,
+    "why": "Outstanding items.",
     "whyopt": [
      "Correct",
      "No",

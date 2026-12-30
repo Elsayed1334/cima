@@ -1474,6 +1474,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "العرض والطلب يتقاربان عند:",
+    "opts": [
+     "سعر التوازن",
+     "أعلى سعر",
+     "أدنى سعر",
+     "سعر الصرف"
+    ],
+    "a": 0,
+    "why": "سعر التوازن.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستثمار الحكومي في البنية يفيد:",
+    "opts": [
+     "الإنتاجية طويلة الأجل",
+     "الاستهلاك فقط",
+     "الواردات",
+     "الأسعار"
+    ],
+    "a": 0,
+    "why": "إنتاجية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "معدل البطالة الطبيعي يعني:",
+    "opts": [
+     "بطالة احتكاكية وهيكلية دائمة",
+     "صفر بطالة",
+     "بطالة موسمية فقط",
+     "بطالة دورية"
+    ],
+    "a": 0,
+    "why": "احتكاكية وهيكلية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التجارة الحرة تزيد:",
+    "opts": [
+     "التخصص والكفاءة",
+     "الأسعار",
+     "الحواجز",
+     "الاحتكار"
+    ],
+    "a": 0,
+    "why": "تخصص وكفاءة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ارتفاع سعر الفائدة يؤثر على تكلفة:",
+    "opts": [
+     "الاقتراض والاستثمار",
+     "الأجور",
+     "المخزون",
+     "الصادرات"
+    ],
+    "a": 0,
+    "why": "الاقتراض.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2549,6 +2634,91 @@
     ],
     "a": 0,
     "why": "Exports.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Supply and demand meet at:",
+    "opts": [
+     "The equilibrium price",
+     "The highest price",
+     "The lowest price",
+     "The exchange rate"
+    ],
+    "a": 0,
+    "why": "Equilibrium.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Public infrastructure investment helps:",
+    "opts": [
+     "Long-term productivity",
+     "Consumption only",
+     "Imports",
+     "Prices"
+    ],
+    "a": 0,
+    "why": "Productivity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The natural unemployment rate means:",
+    "opts": [
+     "Persistent frictional and structural unemployment",
+     "Zero unemployment",
+     "Seasonal only",
+     "Cyclical"
+    ],
+    "a": 0,
+    "why": "Frictional and structural.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Free trade increases:",
+    "opts": [
+     "Specialisation and efficiency",
+     "Prices",
+     "Barriers",
+     "Monopoly"
+    ],
+    "a": 0,
+    "why": "Specialisation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher interest rates affect the cost of:",
+    "opts": [
+     "Borrowing and investment",
+     "Wages",
+     "Inventory",
+     "Exports"
+    ],
+    "a": 0,
+    "why": "Borrowing.",
     "whyopt": [
      "Correct",
      "No",
