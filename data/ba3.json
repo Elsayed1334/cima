@@ -1388,6 +1388,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيد شراء أصل نقدًا:",
+    "opts": [
+     "مدين أصل / دائن نقد",
+     "مدين مصروف",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "أصل يزيد ونقد يقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصروف الإهلاك يُغلق في:",
+    "opts": [
+     "قائمة الدخل",
+     "الميزانية",
+     "حقوق الملكية",
+     "التدفقات"
+    ],
+    "a": 0,
+    "why": "قائمة الدخل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المدينين مع ثبات المبيعات تعني:",
+    "opts": [
+     "تحصيل أبطأ",
+     "تحصيل أسرع",
+     "لا أثر",
+     "زيادة نقد"
+    ],
+    "a": 0,
+    "why": "تحصيل أبطأ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الأرباح المحتجزة تزيد بـ:",
+    "opts": [
+     "الربح بعد التوزيعات",
+     "الخسارة",
+     "التوزيعات",
+     "سداد القروض"
+    ],
+    "a": 0,
+    "why": "ربح بعد التوزيعات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزان المراجعة المتوازن يعني:",
+    "opts": [
+     "تساوي المدين والدائن",
+     "صحة كل القيود",
+     "صحة الربح",
+     "صحة المخزون"
+    ],
+    "a": 0,
+    "why": "تساوي الطرفين فقط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2377,6 +2462,91 @@
     ],
     "a": 0,
     "why": "Profit, dividends, issues.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The entry for buying an asset for cash is:",
+    "opts": [
+     "Dr Asset / Cr Cash",
+     "Dr Expense",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Asset up, cash down.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Depreciation expense is closed to:",
+    "opts": [
+     "Profit or loss",
+     "The position statement",
+     "Equity",
+     "Cash flow"
+    ],
+    "a": 0,
+    "why": "Profit or loss.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher receivables with flat sales mean:",
+    "opts": [
+     "Slower collection",
+     "Faster collection",
+     "No effect",
+     "More cash"
+    ],
+    "a": 0,
+    "why": "Slower collection.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Retained earnings rise with:",
+    "opts": [
+     "Profit after dividends",
+     "Losses",
+     "Dividends",
+     "Loan repayments"
+    ],
+    "a": 0,
+    "why": "Profit after dividends.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A balanced trial balance means:",
+    "opts": [
+     "Debits equal credits",
+     "All entries are correct",
+     "Profit is correct",
+     "Inventory is correct"
+    ],
+    "a": 0,
+    "why": "Debits equal credits.",
     "whyopt": [
      "Correct",
      "No",

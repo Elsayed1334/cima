@@ -1332,6 +1332,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الرشوة تضر بـ:",
+    "opts": [
+     "الثقة والاقتصاد",
+     "السعر",
+     "المخزون",
+     "الفروع"
+    ],
+    "a": 0,
+    "why": "الثقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لجنة المخاطر ترفع تقاريرها إلى:",
+    "opts": [
+     "المجلس",
+     "الإدارة الوسطى",
+     "الموردين",
+     "الموظفين"
+    ],
+    "a": 0,
+    "why": "المجلس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتيال المالي يُكتشف غالبًا بـ:",
+    "opts": [
+     "المطابقة والمراجعة",
+     "الثقة",
+     "الحظ",
+     "التقارير الذاتية"
+    ],
+    "a": 0,
+    "why": "مطابقة ومراجعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "عقد بشرط جزائي غير عادل:",
+    "opts": [
+     "قد يُعدّل قضائيًا",
+     "صحيح دائمًا",
+     "باطل دائمًا",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "قد يُعدّل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبدأ السرية ينتهي:",
+    "opts": [
+     "لا ينتهي بمجرد ترك العمل",
+     "بانتهاء العمل",
+     "بالتقاعد",
+     "بعد سنة"
+    ],
+    "a": 0,
+    "why": "يستمر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2319,6 +2404,91 @@
     ],
     "a": 0,
     "why": "Form and liability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Bribery harms:",
+    "opts": [
+     "Trust and the economy",
+     "Price",
+     "Inventory",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "Trust.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The risk committee reports to:",
+    "opts": [
+     "The board",
+     "Middle management",
+     "Suppliers",
+     "Employees"
+    ],
+    "a": 0,
+    "why": "The board.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Financial fraud is usually detected by:",
+    "opts": [
+     "Reconciliation and audit",
+     "Trust",
+     "Luck",
+     "Self-reporting"
+    ],
+    "a": 0,
+    "why": "Reconciliation and audit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A contract with an unfair penalty clause:",
+    "opts": [
+     "May be adjusted by a court",
+     "Is always valid",
+     "Is always void",
+     "Has no effect"
+    ],
+    "a": 0,
+    "why": "May be adjusted.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The confidentiality duty:",
+    "opts": [
+     "Continues after leaving the job",
+     "Ends with the job",
+     "Ends at retirement",
+     "Ends after a year"
+    ],
+    "a": 0,
+    "why": "Continues.",
     "whyopt": [
      "Correct",
      "No",

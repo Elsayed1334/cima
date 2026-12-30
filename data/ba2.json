@@ -1474,6 +1474,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٥٥٬٠٠٠ ومساهمة ١١، التعادل:",
+    "opts": [
+     "٥٬٠٠٠ وحدة",
+     "٥٬٥٠٠",
+     "١١٬٠٠٠",
+     "٢٬٥٠٠"
+    ],
+    "a": 0,
+    "why": "٥٥ ÷ ١١.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التكلفة المعيارية تُستخدم في:",
+    "opts": [
+     "قياس الانحرافات",
+     "تحديد السعر فقط",
+     "الضريبة",
+     "التمويل"
+    ],
+    "a": 0,
+    "why": "قياس الانحرافات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحميل الزائد يُسوَّى بـ:",
+    "opts": [
+     "تكلفة المبيعات",
+     "الإيراد",
+     "حقوق الملكية",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "يُسوَّى على التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٥٥٠٬٠٠٠ وتكلفة متغيرة ٣٣٠٬٠٠٠ وثابتة ١٨٠٬٠٠٠، الربح:",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٢٢٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٢٠ − ١٨٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار تقليل عدد الموردين يخفض:",
+    "opts": [
+     "تعقيد الإدارة لكن يزيد مخاطرة التركيز",
+     "التكلفة فقط",
+     "المخزون",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "تعقيد أقل مع مخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2461,6 +2546,91 @@
     ],
     "a": 0,
     "why": "Positive contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fixed cost 55,000 with a contribution of 11 gives break-even of:",
+    "opts": [
+     "5,000 units",
+     "5,500",
+     "11,000",
+     "2,500"
+    ],
+    "a": 0,
+    "why": "55 / 11.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Standard costing is used for:",
+    "opts": [
+     "Measuring variances",
+     "Pricing only",
+     "Tax",
+     "Financing"
+    ],
+    "a": 0,
+    "why": "Variance measurement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Over-absorption is adjusted against:",
+    "opts": [
+     "Cost of sales",
+     "Revenue",
+     "Equity",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Cost of sales.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 550,000, variable 330,000 and fixed 180,000 give profit of:",
+    "opts": [
+     "40,000",
+     "220,000",
+     "180,000",
+     "20,000"
+    ],
+    "a": 0,
+    "why": "220 - 180.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Fewer suppliers reduce admin complexity but raise:",
+    "opts": [
+     "Concentration risk",
+     "Cost only",
+     "Inventory",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Concentration risk.",
     "whyopt": [
      "Correct",
      "No",

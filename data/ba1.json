@@ -1389,6 +1389,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الاقتصاد المفتوح يعني:",
+    "opts": [
+     "تجارة دولية حرة نسبيًا",
+     "إغلاق الحدود",
+     "احتكار",
+     "تخطيط مركزي"
+    ],
+    "a": 0,
+    "why": "تجارة مفتوحة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الطلب الكلي يشمل:",
+    "opts": [
+     "الاستهلاك والاستثمار والإنفاق الحكومي والصادرات",
+     "الأجور فقط",
+     "الأسعار",
+     "الأسهم"
+    ],
+    "a": 0,
+    "why": "أربعة مكونات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سياسة انكماشية تهدف إلى:",
+    "opts": [
+     "خفض التضخم",
+     "زيادة الطلب",
+     "خفض البطالة",
+     "زيادة الإنفاق"
+    ],
+    "a": 0,
+    "why": "خفض التضخم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المنافسة الكاملة تؤدي إلى:",
+    "opts": [
+     "سعر يساوي التكلفة الحدية",
+     "سعر مرتفع",
+     "أرباح دائمة",
+     "حواجز دخول"
+    ],
+    "a": 0,
+    "why": "سعر = تكلفة حدية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انخفاض قيمة العملة يفيد:",
+    "opts": [
+     "الصادرات",
+     "الواردات",
+     "السفر للخارج",
+     "الاستيراد"
+    ],
+    "a": 0,
+    "why": "الصادرات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2379,6 +2464,91 @@
     ],
     "a": 0,
     "why": "Efficiency and choice.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An open economy means:",
+    "opts": [
+     "Relatively free international trade",
+     "Closed borders",
+     "Monopoly",
+     "Central planning"
+    ],
+    "a": 0,
+    "why": "Free trade.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Aggregate demand includes:",
+    "opts": [
+     "Consumption, investment, government spending and exports",
+     "Wages only",
+     "Prices",
+     "Shares"
+    ],
+    "a": 0,
+    "why": "Four components.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Contractionary policy aims to:",
+    "opts": [
+     "Reduce inflation",
+     "Raise demand",
+     "Cut unemployment",
+     "Raise spending"
+    ],
+    "a": 0,
+    "why": "Reduce inflation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Perfect competition leads to:",
+    "opts": [
+     "Price equal to marginal cost",
+     "A high price",
+     "Persistent profit",
+     "Entry barriers"
+    ],
+    "a": 0,
+    "why": "Price equals marginal cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A weaker currency helps:",
+    "opts": [
+     "Exports",
+     "Imports",
+     "Foreign travel",
+     "Importing"
+    ],
+    "a": 0,
+    "why": "Exports.",
     "whyopt": [
      "Correct",
      "No",
