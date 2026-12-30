@@ -1403,6 +1403,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مؤشر أداء فريق يجب أن يكون مرتبطًا بـ:",
+    "opts": [
+     "هدف المنشأة",
+     "عدد الأجهزة",
+     "حجم المكتب",
+     "اسم القسم"
+    ],
+    "a": 0,
+    "why": "هدف المنشأة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا ميزانية واضحة:",
+    "opts": [
+     "ينحرف تكلفته",
+     "ينجح",
+     "لا يتأثر",
+     "يقل خطره"
+    ],
+    "a": 0,
+    "why": "انحراف التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يعتمد على الاشتراك يحتاج:",
+    "opts": [
+     "خدمة مستمرة وثقة",
+     "سعرًا مرتفعًا",
+     "مخزونًا كبيرًا",
+     "فروعًا"
+    ],
+    "a": 0,
+    "why": "خدمة وثقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مراجعة الأداء يجب أن تُوثّق:",
+    "opts": [
+     "النتيجة والخطة التالية",
+     "الشعار",
+     "اللون",
+     "عدد الصفحات"
+    ],
+    "a": 0,
+    "why": "نتيجة وخطة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت مكافأة الفريق مع ثبات الأداء:",
+    "opts": [
+     "التكلفة ترتفع بلا مقابل",
+     "الأداء يزيد",
+     "الجودة تزيد",
+     "الكفاءة تزيد"
+    ],
+    "a": 0,
+    "why": "تكلفة بلا مقابل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2469,6 +2554,91 @@
     ],
     "a": 0,
     "why": "No improvement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A team measure must link to:",
+    "opts": [
+     "The organisation objective",
+     "Device count",
+     "Office size",
+     "Department name"
+    ],
+    "a": 0,
+    "why": "The objective.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with no clear budget:",
+    "opts": [
+     "Drifts on cost",
+     "Succeeds",
+     "Is unaffected",
+     "Carries less risk"
+    ],
+    "a": 0,
+    "why": "Cost drift.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A subscription model needs:",
+    "opts": [
+     "Continuous service and trust",
+     "A high price",
+     "Large inventory",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "Service and trust.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An appraisal should document:",
+    "opts": [
+     "The outcome and next steps",
+     "A logo",
+     "A colour",
+     "Page count"
+    ],
+    "a": 0,
+    "why": "Outcome and next steps.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If the bonus rises with performance unchanged:",
+    "opts": [
+     "Cost rises with no return",
+     "Performance rises",
+     "Quality rises",
+     "Efficiency rises"
+    ],
+    "a": 0,
+    "why": "Cost with no return.",
     "whyopt": [
      "Correct",
      "No",

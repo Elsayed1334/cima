@@ -1583,6 +1583,91 @@
      "هذه الثابتة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قرار تقليل المخزون يحتاج:",
+    "opts": [
+     "أثر على الخدمة والتكلفة",
+     "لا تحليل",
+     "رأي المورد",
+     "سعر البيع"
+    ],
+    "a": 0,
+    "why": "أثر على الخدمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف المواصفات في المواد يقيس:",
+    "opts": [
+     "فرق الكمية بسعر معياري",
+     "فرق السعر",
+     "فرق الإيراد",
+     "فرق الربح"
+    ],
+    "a": 0,
+    "why": "فرق كمية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة النقدية تُعد:",
+    "opts": [
+     "شهريًا غالبًا",
+     "سنويًا فقط",
+     "كل خمس سنوات",
+     "عند الحاجة فقط"
+    ],
+    "a": 0,
+    "why": "شهريًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار خفض سعر لزيادة الحجم يحتاج:",
+    "opts": [
+     "معرفة المساهمة الإضافية",
+     "رأي المبيعات",
+     "مقارنة بالمنافس",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "مساهمة إضافية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "٦٠٠٬٠٠٠ مبيعات و٣٦٠٬٠٠٠ متغيرة و١٩٠٬٠٠٠ ثابتة، الربح:",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "١٩٠٬٠٠٠",
+     "٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٤٠ − ١٩٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2671,6 +2756,91 @@
     ],
     "a": 0,
     "why": "320 - 250.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Cutting inventory needs:",
+    "opts": [
+     "The effect on service and cost",
+     "No analysis",
+     "Supplier view",
+     "Selling price"
+    ],
+    "a": 0,
+    "why": "Service and cost effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A material usage variance measures:",
+    "opts": [
+     "A quantity difference at standard price",
+     "A price difference",
+     "A revenue difference",
+     "A profit difference"
+    ],
+    "a": 0,
+    "why": "A quantity difference.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A cash budget is usually prepared:",
+    "opts": [
+     "Monthly",
+     "Annually only",
+     "Every five years",
+     "On request only"
+    ],
+    "a": 0,
+    "why": "Monthly.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cutting price to raise volume needs:",
+    "opts": [
+     "The extra contribution",
+     "The sales view",
+     "Competitor comparison",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Extra contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 600,000, variable 360,000 and fixed 190,000 give profit of:",
+    "opts": [
+     "50,000",
+     "240,000",
+     "190,000",
+     "40,000"
+    ],
+    "a": 0,
+    "why": "240 - 190.",
     "whyopt": [
      "Correct",
      "That is contribution",

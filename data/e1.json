@@ -1510,6 +1510,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "لوحة المعلومات المالية تفيد في:",
+    "opts": [
+     "متابعة مؤشرات دورية",
+     "إلغاء التقارير",
+     "زيادة الأجهزة",
+     "تعقيد العمل"
+    ],
+    "a": 0,
+    "why": "متابعة دورية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التكامل بين المبيعات والمحاسبة يمنع:",
+    "opts": [
+     "تأخر الاعتراف بالإيراد",
+     "التدريب",
+     "الاجتماعات",
+     "الترقية"
+    ],
+    "a": 0,
+    "why": "تأخر الاعتراف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مقياس لنجاح رقمنة التقارير:",
+    "opts": [
+     "دقة وسرعة الإعداد",
+     "عدد الشاشات",
+     "اسم النظام",
+     "سعر الترخيص"
+    ],
+    "a": 0,
+    "why": "دقة وسرعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر الاعتماد على برنامج واحد:",
+    "opts": [
+     "توقف العمل عند عطله",
+     "زيادة السرعة",
+     "خفض التكلفة",
+     "زيادة المرونة"
+    ],
+    "a": 0,
+    "why": "توقف العمل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٤٠٠٬٠٠٠ استثمار يوفر ١٠٠٬٠٠٠، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٢ سنوات"
+    ],
+    "a": 0,
+    "why": "٤٠٠ ÷ ١٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2591,6 +2676,91 @@
     ],
     "a": 0,
     "why": "800 / 200.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A finance dashboard helps with:",
+    "opts": [
+     "Monitoring periodic indicators",
+     "Removing reports",
+     "More devices",
+     "Complexity"
+    ],
+    "a": 0,
+    "why": "Periodic monitoring.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Integrating sales and accounting prevents:",
+    "opts": [
+     "Delayed revenue recognition",
+     "Training",
+     "Meetings",
+     "Promotion"
+    ],
+    "a": 0,
+    "why": "Delayed recognition.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key measure of reporting digitisation is:",
+    "opts": [
+     "Accuracy and preparation speed",
+     "Screen count",
+     "System name",
+     "Licence price"
+    ],
+    "a": 0,
+    "why": "Accuracy and speed.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Relying on one software package carries:",
+    "opts": [
+     "Work stoppage if it fails",
+     "More speed",
+     "Lower cost",
+     "More flexibility"
+    ],
+    "a": 0,
+    "why": "Stoppage risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 400,000 investment saving 100,000 has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "400 / 100.",
     "whyopt": [
      "Correct",
      "Wrong",

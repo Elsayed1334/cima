@@ -1482,6 +1482,91 @@
      "لا",
      "هذا العائد"
     ]
+   },
+   {
+    "q": "تحليل سلسلة القيمة يحدد:",
+    "opts": [
+     "أين تُضاف القيمة",
+     "سعر السهم",
+     "عدد الفروع",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "مواضع القيمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستعانة بمنصة خارجية يحتاج:",
+    "opts": [
+     "تقييم المخاطرة والاعتماد",
+     "السعر فقط",
+     "اسم المنصة",
+     "عمرها"
+    ],
+    "a": 0,
+    "why": "مخاطرة واعتماد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على الاستراتيجية تشمل:",
+    "opts": [
+     "مراجعة الفرضيات دوريًا",
+     "الميزانية فقط",
+     "الربح الشهري",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "مراجعة الفرضيات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة تنافسية بلا تمويل كافٍ:",
+    "opts": [
+     "تتلاشى تدريجيًا",
+     "تقوى",
+     "تستمر",
+     "تتضاعف"
+    ],
+    "a": 0,
+    "why": "تتلاشى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٥ ملايين قيمة و٤٥٠٬٠٠٠ عائد وتكلفة ١٠٪، خلق القيمة:",
+    "opts": [
+     "خسارة ٥٠٬٠٠٠",
+     "ربح ٥٠٬٠٠٠",
+     "صفر",
+     "٤٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٥٠ − ٥٠٠.",
+    "whyopt": [
+     "صحيح",
+     "إشارة خاطئة",
+     "لا",
+     "هذا العائد"
+    ]
    }
   ],
   "essay": [
@@ -2569,6 +2654,91 @@
     ],
     "a": 0,
     "why": "360 - 400.",
+    "whyopt": [
+     "Correct",
+     "Wrong sign",
+     "No",
+     "That is the return"
+    ]
+   },
+   {
+    "q": "Value chain analysis identifies:",
+    "opts": [
+     "Where value is added",
+     "Share price",
+     "Branch count",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Value points.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Using an external platform needs:",
+    "opts": [
+     "Risk and dependence assessment",
+     "Price only",
+     "Platform name",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Risk and dependence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Strategic control includes:",
+    "opts": [
+     "Reviewing assumptions periodically",
+     "The budget only",
+     "Monthly profit",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "Assumption review.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A competitive advantage without funding:",
+    "opts": [
+     "Erodes gradually",
+     "Strengthens",
+     "Persists",
+     "Doubles"
+    ],
+    "a": 0,
+    "why": "Erodes.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Value of 5 million, a 450,000 return and a 10% cost mean:",
+    "opts": [
+     "A 50,000 loss",
+     "A 50,000 gain",
+     "Zero",
+     "450,000"
+    ],
+    "a": 0,
+    "why": "450 - 500.",
     "whyopt": [
      "Correct",
      "Wrong sign",

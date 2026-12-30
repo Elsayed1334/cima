@@ -1425,6 +1425,91 @@
      "هذه القيمة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "مقياس الأداء يجب أن يكون:",
+    "opts": [
+     "قابلًا للتحكم من المدير",
+     "عامًا",
+     "خارجيًا",
+     "سنويًا"
+    ],
+    "a": 0,
+    "why": "قابلًا للتحكم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في التكنولوجيا يحتاج:",
+    "opts": [
+     "قيمة وتبني وتكلفة",
+     "سعر الترخيص",
+     "اسم المورد",
+     "عدد المستخدمين"
+    ],
+    "a": 0,
+    "why": "قيمة وتبني.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة العائد على رأس المال مع ثبات الربح تعني:",
+    "opts": [
+     "رأس مال أقل",
+     "ربحًا أعلى",
+     "مخاطرة أقل",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "رأس مال أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تمويل قصير الأجل يُقاس بـ:",
+    "opts": [
+     "تكلفته ومخاطر التجديد",
+     "عدد البنوك",
+     "اسم البنك",
+     "سعر السهم"
+    ],
+    "a": 0,
+    "why": "تكلفة ومخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٩٠٠٬٠٠٠ استثمار و١٬٠٨٠٬٠٠٠ قيمة حالية، الصافي:",
+    "opts": [
+     "١٨٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٬٠٨٠٬٠٠٠",
+     "٩٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٨٠ − ٩٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الاستثمار",
+     "هذه القيمة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2497,6 +2582,91 @@
     ],
     "a": 0,
     "why": "720 - 600.",
+    "whyopt": [
+     "Correct",
+     "That is the investment",
+     "That is the present value",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A performance measure should be:",
+    "opts": [
+     "Controllable by the manager",
+     "General",
+     "External",
+     "Annual"
+    ],
+    "a": 0,
+    "why": "Controllable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A technology investment needs:",
+    "opts": [
+     "Value, adoption and cost",
+     "Licence price",
+     "Supplier name",
+     "User count"
+    ],
+    "a": 0,
+    "why": "Value, adoption, cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher return on capital with unchanged profit means:",
+    "opts": [
+     "Less capital employed",
+     "Higher profit",
+     "Lower risk",
+     "More liquidity"
+    ],
+    "a": 0,
+    "why": "Less capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A short-term financing decision is judged by:",
+    "opts": [
+     "Its cost and renewal risk",
+     "Bank count",
+     "Bank name",
+     "Share price"
+    ],
+    "a": 0,
+    "why": "Cost and renewal risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 900,000 investment with a 1,080,000 present value gives an NPV of:",
+    "opts": [
+     "180,000",
+     "900,000",
+     "1,080,000",
+     "90,000"
+    ],
+    "a": 0,
+    "why": "1080 - 900.",
     "whyopt": [
      "Correct",
      "That is the investment",
