@@ -1543,6 +1543,125 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تجميع الابن يشمل:",
+    "opts": [
+     "كل الأصول والالتزامات",
+     "حصة الأم فقط",
+     "الأصول المتداولة فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "كل الأصول والالتزامات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مكاسب إعادة التقييم تُعرض في:",
+    "opts": [
+     "الدخل الشامل الآخر",
+     "الربح التشغيلي",
+     "الإيراد",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "الدخل الشامل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة نسبة السيولة مع ثبات الالتزامات تعني:",
+    "opts": [
+     "أصول متداولة أعلى",
+     "أقل",
+     "لا تغيير",
+     "دينًا أعلى"
+    ],
+    "a": 0,
+    "why": "أصول أعلى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن الأحداث اللاحقة يخدم:",
+    "opts": [
+     "مصداقية القوائم",
+     "خفض الضريبة",
+     "زيادة الإيراد",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "المصداقية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٨٠٠٬٠٠٠ دين و٢٠٠٬٠٠٠ حقوق، الرفع:",
+    "opts": [
+     "٤٠٠٪",
+     "٨٠٪",
+     "٢٠٪",
+     "١٥٠٪"
+    ],
+    "a": 0,
+    "why": "٨٠٠ ÷ ٢٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه حصة الدين",
+     "هذه حصة الحقوق",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "تكلفة الدين بعد الضريبة أقل لأن:",
+    "opts": [
+     "الفوائد تُخصم ضريبيًا",
+     "الدين مجاني",
+     "الضريبة تُلغى",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "خصم الفوائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قائمة الدخل تعرض:",
+    "opts": [
+     "الأداء خلال فترة",
+     "المركز في تاريخ",
+     "النقد",
+     "حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "أداء فترة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2714,6 +2833,125 @@
      "That is the equity share",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Consolidating a subsidiary includes:",
+    "opts": [
+     "All assets and liabilities",
+     "The parent share only",
+     "Current assets only",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "All assets and liabilities.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Revaluation gains are shown in:",
+    "opts": [
+     "Other comprehensive income",
+     "Operating profit",
+     "Revenue",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Other comprehensive income.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher current ratio with unchanged liabilities means:",
+    "opts": [
+     "More current assets",
+     "Fewer",
+     "No change",
+     "More debt"
+    ],
+    "a": 0,
+    "why": "More current assets.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Post-balance-sheet disclosure serves:",
+    "opts": [
+     "Statement reliability",
+     "Lower tax",
+     "Higher revenue",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Reliability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Debt of 800,000 and equity of 200,000 give gearing of:",
+    "opts": [
+     "400%",
+     "80%",
+     "20%",
+     "150%"
+    ],
+    "a": 0,
+    "why": "800 / 200.",
+    "whyopt": [
+     "Correct",
+     "That is the debt share",
+     "That is the equity share",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "After-tax debt cost is lower because:",
+    "opts": [
+     "Interest is tax deductible",
+     "Debt is free",
+     "Tax is cancelled",
+     "No difference"
+    ],
+    "a": 0,
+    "why": "Interest deduction.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The income statement shows:",
+    "opts": [
+     "Performance over a period",
+     "Position at a date",
+     "Cash",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "Period performance.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

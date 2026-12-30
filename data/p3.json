@@ -1520,6 +1520,125 @@
      "هذه التكلفة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تقييم المخاطر يعتمد على:",
+    "opts": [
+     "الاحتمال والأثر",
+     "الاسم",
+     "القسم",
+     "التاريخ"
+    ],
+    "a": 0,
+    "why": "احتمال وأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على الأصول الثابتة تشمل:",
+    "opts": [
+     "الجرد والوسم",
+     "البيع السريع",
+     "الإهمال",
+     "التأجير"
+    ],
+    "a": 0,
+    "why": "جرد ووسم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة الاحتيال في المصروفات تُدار بـ:",
+    "opts": [
+     "اعتماد ومراجعة العينات",
+     "الثقة",
+     "السرعة",
+     "التفويض الكامل"
+    ],
+    "a": 0,
+    "why": "اعتماد ومراجعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطة الاستجابة للحوادث تحتاج:",
+    "opts": [
+     "أدوار وتواصل محدد",
+     "إخفاء",
+     "تأجيل",
+     "انتظار المورد"
+    ],
+    "a": 0,
+    "why": "أدوار وتواصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٠٠٬٠٠٠ خسارة متوقعة و٤٠٬٠٠٠ ضابط يخفضها ٣٠٪، الوفر:",
+    "opts": [
+     "٢٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "١٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠ − ٤٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه التكلفة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مخاطرة السمعة تُدار بـ:",
+    "opts": [
+     "سلوك أخلاقي وتواصل",
+     "إعلان",
+     "خصم",
+     "تأجيل"
+    ],
+    "a": 0,
+    "why": "سلوك وتواصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "اختبار الضوابط يحدد:",
+    "opts": [
+     "فاعلية التشغيل",
+     "السعر",
+     "المخزون",
+     "الربح"
+    ],
+    "a": 0,
+    "why": "فاعلية التشغيل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2684,6 +2803,125 @@
      "Before cost",
      "That is the cost",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Risk assessment relies on:",
+    "opts": [
+     "Probability and impact",
+     "The name",
+     "The department",
+     "The date"
+    ],
+    "a": 0,
+    "why": "Probability and impact.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fixed asset control includes:",
+    "opts": [
+     "Counting and tagging",
+     "Quick sale",
+     "Neglect",
+     "Leasing"
+    ],
+    "a": 0,
+    "why": "Counting and tagging.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Expense fraud risk is managed with:",
+    "opts": [
+     "Approval and sample review",
+     "Trust",
+     "Speed",
+     "Full delegation"
+    ],
+    "a": 0,
+    "why": "Approval and review.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An incident response plan needs:",
+    "opts": [
+     "Roles and defined communication",
+     "Concealment",
+     "Delay",
+     "Waiting for the supplier"
+    ],
+    "a": 0,
+    "why": "Roles and communication.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 200,000 and a 40,000 control cutting it 30% give a net saving of:",
+    "opts": [
+     "20,000",
+     "60,000",
+     "40,000",
+     "140,000"
+    ],
+    "a": 0,
+    "why": "60 - 40.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Reputation risk is managed with:",
+    "opts": [
+     "Ethical conduct and communication",
+     "Advertising",
+     "Discount",
+     "Delay"
+    ],
+    "a": 0,
+    "why": "Conduct and communication.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Control testing determines:",
+    "opts": [
+     "Operating effectiveness",
+     "Price",
+     "Inventory",
+     "Profit"
+    ],
+    "a": 0,
+    "why": "Effectiveness.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

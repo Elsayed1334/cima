@@ -1644,6 +1644,125 @@
      "هذا تشغيلي",
      "هذا استثماري"
     ]
+   },
+   {
+    "q": "الأصل غير الملموس يُطفأ على:",
+    "opts": [
+     "العمر الإنتاجي",
+     "سنة واحدة",
+     "لا يُطفأ",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "العمر الإنتاجي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الالتزام المحتمل القابل للقياس والاحتمال:",
+    "opts": [
+     "يُعترف به",
+     "يُفصح فقط",
+     "يُهمل",
+     "يُضاف للأصول"
+    ],
+    "a": 0,
+    "why": "يُعترف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصروف مُقدم يُعد:",
+    "opts": [
+     "أصلًا",
+     "التزامًا",
+     "مصروفًا",
+     "إيرادًا"
+    ],
+    "a": 0,
+    "why": "أصلًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٣٦٥٬٠٠٠ ومخزون ٣٦٬٥٠٠، أيام المخزون:",
+    "opts": [
+     "٣٦٫٥ يومًا",
+     "٣٠ يومًا",
+     "٤٥ يومًا",
+     "١٠ أيام"
+    ],
+    "a": 0,
+    "why": "٣٦٬٥٠٠ ÷ ١٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التدفق التشغيلي الموجب مع ربح سالب يعني:",
+    "opts": [
+     "تحصيل جيد أو بنود غير نقدية",
+     "خسارة نقدية",
+     "توقف",
+     "لا معنى"
+    ],
+    "a": 0,
+    "why": "تحصيل أو بنود غير نقدية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن السياسات يساعد في:",
+    "opts": [
+     "المقارنة بين الشركات",
+     "خفض الضريبة",
+     "زيادة الإيراد",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "المقارنة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة مخصص المخزون البطيء تؤثر على:",
+    "opts": [
+     "الربح والأصول",
+     "النقد",
+     "الالتزامات",
+     "حقوق الملكية فقط"
+    ],
+    "a": 0,
+    "why": "ربح وأصول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2802,6 +2921,125 @@
      "That is operating",
      "That is operating",
      "That is investing"
+    ]
+   },
+   {
+    "q": "An intangible asset is amortised over:",
+    "opts": [
+     "Its useful life",
+     "One year",
+     "Never",
+     "Market price"
+    ],
+    "a": 0,
+    "why": "Useful life.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A probable and measurable contingent liability is:",
+    "opts": [
+     "Recognised",
+     "Disclosed only",
+     "Ignored",
+     "Added to assets"
+    ],
+    "a": 0,
+    "why": "Recognised.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A prepayment is:",
+    "opts": [
+     "An asset",
+     "A liability",
+     "An expense",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "An asset.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 365,000 with inventory of 36,500 give inventory days of:",
+    "opts": [
+     "36.5",
+     "30",
+     "45",
+     "10"
+    ],
+    "a": 0,
+    "why": "36,500 / 1,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Positive operating flow with a loss means:",
+    "opts": [
+     "Good collection or non-cash items",
+     "A cash loss",
+     "Stoppage",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Collection or non-cash items.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Policy disclosure helps with:",
+    "opts": [
+     "Comparison between companies",
+     "Lower tax",
+     "Higher revenue",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Comparison.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher slow-moving inventory provision affects:",
+    "opts": [
+     "Profit and assets",
+     "Cash",
+     "Liabilities",
+     "Equity only"
+    ],
+    "a": 0,
+    "why": "Profit and assets.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

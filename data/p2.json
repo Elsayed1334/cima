@@ -1510,6 +1510,125 @@
      "هذه القيمة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قرار شراء آلة بدل الاستعانة بمصدر خارجي يحتاج:",
+    "opts": [
+     "مقارنة التكلفة الكلية والمخاطرة",
+     "سعر الآلة",
+     "رأي المورد",
+     "عمر الآلة"
+    ],
+    "a": 0,
+    "why": "تكلفة كلية ومخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة رأس المال العامل بلا تمويل طويل:",
+    "opts": [
+     "تضغط السيولة",
+     "تحسنها",
+     "لا أثر",
+     "تخفض الدين"
+    ],
+    "a": 0,
+    "why": "ضغط سيولة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مقياس الأداء يجب أن يرتبط بـ:",
+    "opts": [
+     "ما يتحكم فيه المدير",
+     "حجم الشركة",
+     "سعر السهم",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "ما يتحكم فيه.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بقيمة حالية ٢ مليون واستثمار ١٫٦ مليون، مؤشر الربحية:",
+    "opts": [
+     "١٫٢٥",
+     "٠٫٨",
+     "١٫٦",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢ ÷ ١٫٦.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "حساب خاطئ",
+     "هذا الصافي"
+    ]
+   },
+   {
+    "q": "قرار تحوط بلا غرض محدد يصبح:",
+    "opts": [
+     "مضاربة",
+     "تحوطًا",
+     "تأمينًا",
+     "استثمارًا آمنًا"
+    ],
+    "a": 0,
+    "why": "مضاربة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الفرصة البديلة في القرار الرأسمالي:",
+    "opts": [
+     "تدخل في التحليل",
+     "تُهمل",
+     "تُضاف مرتين",
+     "لا تُقاس"
+    ],
+    "a": 0,
+    "why": "تدخل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة أيام المخزون مع ثبات المبيعات:",
+    "opts": [
+     "تزيد رأس المال المستخدم",
+     "تخفضه",
+     "لا أثر",
+     "تزيد النقد"
+    ],
+    "a": 0,
+    "why": "تزيد رأس المال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2672,6 +2791,125 @@
      "That is the investment",
      "That is the present value",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Buying a machine instead of outsourcing needs:",
+    "opts": [
+     "A comparison of total cost and risk",
+     "Machine price",
+     "Supplier view",
+     "Machine age"
+    ],
+    "a": 0,
+    "why": "Total cost and risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Rising working capital without long funding:",
+    "opts": [
+     "Strains liquidity",
+     "Improves it",
+     "No effect",
+     "Lowers debt"
+    ],
+    "a": 0,
+    "why": "Strains liquidity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A measure should relate to:",
+    "opts": [
+     "What the manager controls",
+     "Company size",
+     "Share price",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Controllable factors.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 2 million present value on a 1.6 million investment gives an index of:",
+    "opts": [
+     "1.25",
+     "0.8",
+     "1.6",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "2 / 1.6.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "Wrong",
+     "That is the NPV"
+    ]
+   },
+   {
+    "q": "A hedge with no stated purpose becomes:",
+    "opts": [
+     "Speculation",
+     "Hedging",
+     "Insurance",
+     "A safe investment"
+    ],
+    "a": 0,
+    "why": "Speculation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Opportunity cost in a capital decision is:",
+    "opts": [
+     "Included in the analysis",
+     "Ignored",
+     "Double counted",
+     "Not measurable"
+    ],
+    "a": 0,
+    "why": "Included.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher inventory days with flat sales:",
+    "opts": [
+     "Increase capital employed",
+     "Reduce it",
+     "No effect",
+     "Increase cash"
+    ],
+    "a": 0,
+    "why": "More capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
