@@ -1304,6 +1304,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٨٠٬٠٠٠ ومساهمة ٢٠ للوحدة، التعادل:",
+    "opts": [
+     "٤٬٠٠٠ وحدة",
+     "٨٬٠٠٠",
+     "٢٬٠٠٠",
+     "١٦٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٠٬٠٠٠ ÷ ٢٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التحميل المسبق يعتمد على:",
+    "opts": [
+     "مستوى نشاط مخطط",
+     "النشاط الفعلي",
+     "الربح",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "نشاط مخطط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التكاليف غير المباشرة تُحمَّل على:",
+    "opts": [
+     "أساس مناسب",
+     "المنتج الأكبر",
+     "العميل الأول",
+     "الإدارة"
+    ],
+    "a": 0,
+    "why": "أساس مناسب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف الكمية غير الملائم يعني:",
+    "opts": [
+     "استخدام كمية أكبر من المعيار",
+     "أقل",
+     "تعادل",
+     "زيادة إيراد"
+    ],
+    "a": 0,
+    "why": "كمية أكبر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٧٥٠٬٠٠٠ وتكلفة متغيرة ٤٥٠٬٠٠٠ وثابتة ٢٠٠٬٠٠٠، الربح:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ − ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2125,6 +2210,91 @@
      "Correct",
      "That is the cost share",
      "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Fixed cost 80,000 with a contribution of 20 per unit gives break-even of:",
+    "opts": [
+     "4,000 units",
+     "8,000",
+     "2,000",
+     "16,000"
+    ],
+    "a": 0,
+    "why": "80,000 / 20.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Predetermined absorption uses:",
+    "opts": [
+     "Budgeted activity level",
+     "Actual activity",
+     "Profit",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Budgeted activity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Overheads are absorbed on:",
+    "opts": [
+     "A suitable base",
+     "The largest product",
+     "The first customer",
+     "Administration"
+    ],
+    "a": 0,
+    "why": "A suitable base.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An adverse quantity variance means:",
+    "opts": [
+     "Using more than the standard quantity",
+     "Less",
+     "Break-even",
+     "Higher revenue"
+    ],
+    "a": 0,
+    "why": "More than standard.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 750,000, variable 450,000 and fixed 200,000 give profit of:",
+    "opts": [
+     "100,000",
+     "300,000",
+     "200,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "300,000 - 200,000.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
      "Wrong"
     ]
    }

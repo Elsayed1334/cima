@@ -1162,6 +1162,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تضارب المصالح يجب أن:",
+    "opts": [
+     "يُفصح عنه ويُدار",
+     "يُخفى",
+     "يُتجاهل",
+     "يُبرر"
+    ],
+    "a": 0,
+    "why": "إفصاح وإدارة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "النزاهة تعني:",
+    "opts": [
+     "الصدق والاستقامة",
+     "السرعة",
+     "الربح",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "صدق واستقامة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المحاسب يجب أن يحافظ على:",
+    "opts": [
+     "الكفاءة المهنية",
+     "العمولة",
+     "السمعة فقط",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "كفاءة مهنية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتيال في التقارير يضر بـ:",
+    "opts": [
+     "ثقة المستثمرين",
+     "التكلفة",
+     "المخزون",
+     "الفروع"
+    ],
+    "a": 0,
+    "why": "ثقة المستثمرين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "القانون الذي يحمي البيانات:",
+    "opts": [
+     "يفرض ضوابط على المعالجة",
+     "يمنع التقنية",
+     "يزيد الأرباح",
+     "يلغي السرية"
+    ],
+    "a": 0,
+    "why": "ضوابط معالجة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1979,6 +2064,91 @@
     ],
     "a": 0,
     "why": "Refuse and report.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A conflict of interest must be:",
+    "opts": [
+     "Disclosed and managed",
+     "Hidden",
+     "Ignored",
+     "Justified"
+    ],
+    "a": 0,
+    "why": "Disclosed and managed.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Integrity means:",
+    "opts": [
+     "Honesty and uprightness",
+     "Speed",
+     "Profit",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Honesty.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An accountant must maintain:",
+    "opts": [
+     "Professional competence",
+     "Commission",
+     "Reputation only",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Competence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fraudulent reporting harms:",
+    "opts": [
+     "Investor trust",
+     "Cost",
+     "Inventory",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "Investor trust.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Data protection law:",
+    "opts": [
+     "Imposes processing controls",
+     "Bans technology",
+     "Raises profit",
+     "Removes confidentiality"
+    ],
+    "a": 0,
+    "why": "Processing controls.",
     "whyopt": [
      "Correct",
      "No",

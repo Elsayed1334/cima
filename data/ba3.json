@@ -1218,6 +1218,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيد بيع نقدي:",
+    "opts": [
+     "مدين نقد / دائن مبيعات",
+     "مدين مبيعات",
+     "دائن نقد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "نقد يزيد ومبيعات دائنة.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخزون آخر المدة يُطرح من:",
+    "opts": [
+     "تكلفة المشتريات",
+     "الإيراد",
+     "المصروف",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "من التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المصروف المستحق يزيد:",
+    "opts": [
+     "الالتزامات",
+     "الأصول",
+     "الإيراد",
+     "حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "التزامات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الخطأ في الجرد يؤثر على:",
+    "opts": [
+     "الربح والمخزون",
+     "النقد",
+     "حقوق الملكية فقط",
+     "الضريبة فقط"
+    ],
+    "a": 0,
+    "why": "ربح ومخزون.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إجمالي الأصول ٦٠٠٬٠٠٠ وحقوق الملكية ٢٥٠٬٠٠٠، الالتزامات:",
+    "opts": [
+     "٣٥٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٨٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠٠ − ٢٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الحقوق",
+     "هذه الأصول",
+     "جمع خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2042,6 +2127,91 @@
      "That is the income statement",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "The entry for a cash sale is:",
+    "opts": [
+     "Dr Cash / Cr Sales",
+     "Dr Sales",
+     "Cr Cash",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Cash up, sales credited.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Closing inventory is deducted from:",
+    "opts": [
+     "The cost of purchases",
+     "Revenue",
+     "Expense",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "From cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An accrued expense increases:",
+    "opts": [
+     "Liabilities",
+     "Assets",
+     "Revenue",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "Liabilities.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A stock count error affects:",
+    "opts": [
+     "Profit and inventory",
+     "Cash",
+     "Equity only",
+     "Tax only"
+    ],
+    "a": 0,
+    "why": "Profit and inventory.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Total assets 600,000 and equity 250,000 give liabilities of:",
+    "opts": [
+     "350,000",
+     "250,000",
+     "600,000",
+     "850,000"
+    ],
+    "a": 0,
+    "why": "600 - 250.",
+    "whyopt": [
+     "Correct",
+     "That is equity",
+     "That is assets",
+     "Wrong sum"
     ]
    }
   ],

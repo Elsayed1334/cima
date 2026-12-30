@@ -1219,6 +1219,91 @@
      "لا",
      "جزئي"
     ]
+   },
+   {
+    "q": "التضخم المرتفع يضر بـ:",
+    "opts": [
+     "القوة الشرائية والادخار",
+     "الإنتاج",
+     "الصادرات",
+     "التوظيف"
+    ],
+    "a": 0,
+    "why": "قوة شرائية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المنافسة تفيد المستهلك بـ:",
+    "opts": [
+     "سعر أقل وجودة أعلى",
+     "سعر أعلى",
+     "جودة أقل",
+     "اختيارات أقل"
+    ],
+    "a": 0,
+    "why": "سعر أقل وجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الطلب المشتق يعني الطلب على:",
+    "opts": [
+     "مدخلات إنتاج سلعة أخرى",
+     "السلعة النهائية",
+     "النقد",
+     "الأسهم"
+    ],
+    "a": 0,
+    "why": "مدخلات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زاد عرض النقد بسرعة:",
+    "opts": [
+     "ضغط تضخمي",
+     "انكماش",
+     "ثبات",
+     "انخفاض الأسعار"
+    ],
+    "a": 0,
+    "why": "تضخم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الدولة تستخدم السياسة المالية بـ:",
+    "opts": [
+     "الإنفاق والضرائب",
+     "سعر الفائدة",
+     "الاحتياطي",
+     "سعر الصرف"
+    ],
+    "a": 0,
+    "why": "إنفاق وضرائب.",
+    "whyopt": [
+     "صحيح",
+     "هذه نقدية",
+     "هذه نقدية",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2044,6 +2129,91 @@
      "No",
      "No",
      "Partial"
+    ]
+   },
+   {
+    "q": "High inflation harms:",
+    "opts": [
+     "Purchasing power and saving",
+     "Output",
+     "Exports",
+     "Employment"
+    ],
+    "a": 0,
+    "why": "Purchasing power.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Competition benefits the consumer through:",
+    "opts": [
+     "Lower price and better quality",
+     "A higher price",
+     "Lower quality",
+     "Fewer choices"
+    ],
+    "a": 0,
+    "why": "Lower price and quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Derived demand is demand for:",
+    "opts": [
+     "Inputs used to produce another good",
+     "The final good",
+     "Cash",
+     "Shares"
+    ],
+    "a": 0,
+    "why": "Inputs.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If money supply grows quickly:",
+    "opts": [
+     "Inflationary pressure",
+     "Deflation",
+     "Stability",
+     "Falling prices"
+    ],
+    "a": 0,
+    "why": "Inflation pressure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fiscal policy uses:",
+    "opts": [
+     "Spending and taxes",
+     "Interest rates",
+     "Reserves",
+     "Exchange rate"
+    ],
+    "a": 0,
+    "why": "Spending and taxes.",
+    "whyopt": [
+     "Correct",
+     "That is monetary",
+     "That is monetary",
+     "No"
     ]
    }
   ],
