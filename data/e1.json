@@ -1714,6 +1714,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "البيانات الموحدة بين الأنظمة تفيد في:",
+    "opts": [
+     "مصدر واحد للحقيقة",
+     "تعقيد العمل",
+     "زيادة الأجهزة",
+     "إلغاء التقارير"
+    ],
+    "a": 0,
+    "why": "مصدر واحد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مخرج من أتمتة التسويات:",
+    "opts": [
+     "دقة وسرعة الإقفال",
+     "زيادة الموظفين",
+     "إلغاء المراجعة",
+     "تأجيل القيود"
+    ],
+    "a": 0,
+    "why": "دقة وسرعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر الاعتماد على مزود سحابي واحد:",
+    "opts": [
+     "انقطاع واحتجاز البيانات",
+     "زيادة السرعة",
+     "خفض التكلفة",
+     "زيادة المرونة"
+    ],
+    "a": 0,
+    "why": "انقطاع واحتجاز.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٩٠٠٬٠٠٠ استثمار يوفر ١٨٠٬٠٠٠، الاسترداد:",
+    "opts": [
+     "٥ سنوات",
+     "٤ سنوات",
+     "٣ سنوات",
+     "٦ سنوات"
+    ],
+    "a": 0,
+    "why": "٩٠٠ ÷ ١٨٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التقارير الآلية تحتاج ضابطًا على:",
+    "opts": [
+     "صحة قواعد الحساب",
+     "سعر النظام",
+     "اسم المورد",
+     "عدد الشاشات"
+    ],
+    "a": 0,
+    "why": "صحة القواعد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2999,6 +3084,91 @@
     ],
     "a": 0,
     "why": "Daily usage.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Unified data across systems gives:",
+    "opts": [
+     "A single source of truth",
+     "Complexity",
+     "More devices",
+     "No reports"
+    ],
+    "a": 0,
+    "why": "Single source of truth.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main output of automated reconciliations is:",
+    "opts": [
+     "Accuracy and faster close",
+     "More staff",
+     "No review",
+     "Deferred entries"
+    ],
+    "a": 0,
+    "why": "Accuracy and speed.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Relying on one cloud provider carries:",
+    "opts": [
+     "Outage and data lock-in risk",
+     "More speed",
+     "Lower cost",
+     "More flexibility"
+    ],
+    "a": 0,
+    "why": "Outage and lock-in.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 900,000 investment saving 180,000 has a payback of:",
+    "opts": [
+     "5 years",
+     "4 years",
+     "3 years",
+     "6 years"
+    ],
+    "a": 0,
+    "why": "900 / 180.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Automated reports need a control over:",
+    "opts": [
+     "The correctness of calculation rules",
+     "System price",
+     "Supplier name",
+     "Screen count"
+    ],
+    "a": 0,
+    "why": "Calculation rules.",
     "whyopt": [
      "Correct",
      "No",

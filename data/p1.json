@@ -1787,6 +1787,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قرار تخفيض التكلفة الثابتة يحتاج:",
+    "opts": [
+     "أثر على القدرة والجودة",
+     "لا تحليل",
+     "رأي الإدارة",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "أثر على القدرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف السعر الملائم يعني:",
+    "opts": [
+     "سعر أقل من المعيار",
+     "أعلى",
+     "تعادل",
+     "زيادة كمية"
+    ],
+    "a": 0,
+    "why": "سعر أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة الصفرية تحتاج:",
+    "opts": [
+     "تبرير كل بند",
+     "زيادة سنوية",
+     "الحدس",
+     "المبيعات فقط"
+    ],
+    "a": 0,
+    "why": "تبرير كل بند.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٧٢٠٬٠٠٠ مبيعات و٤٣٢٬٠٠٠ متغيرة و٢٤٠٬٠٠٠ ثابتة، الربح:",
+    "opts": [
+     "٤٨٬٠٠٠",
+     "٢٨٨٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٨٨ − ٢٤٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار زيادة الطاقة يحتاج:",
+    "opts": [
+     "طلب مؤكد وعائد",
+     "رأي الإنتاج",
+     "سعر المنافس",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "طلب وعائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -3082,6 +3167,91 @@
     "whyopt": [
      "Correct",
      "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cutting fixed cost needs:",
+    "opts": [
+     "The effect on capacity and quality",
+     "No analysis",
+     "Management view",
+     "Market price"
+    ],
+    "a": 0,
+    "why": "Capacity and quality effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A favourable price variance means:",
+    "opts": [
+     "A price below standard",
+     "Above",
+     "Break-even",
+     "More quantity"
+    ],
+    "a": 0,
+    "why": "Below standard.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Zero-based budgeting needs:",
+    "opts": [
+     "Justifying every item",
+     "An annual increase",
+     "Intuition",
+     "Sales only"
+    ],
+    "a": 0,
+    "why": "Justify each item.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 720,000, variable 432,000 and fixed 240,000 give profit of:",
+    "opts": [
+     "48,000",
+     "288,000",
+     "240,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "288 - 240.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Adding capacity needs:",
+    "opts": [
+     "Confirmed demand and return",
+     "The production view",
+     "Competitor price",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Demand and return.",
+    "whyopt": [
+     "Correct",
+     "No",
      "No",
      "No"
     ]

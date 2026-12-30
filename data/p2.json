@@ -1629,6 +1629,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قرار الاستثمار في أصل بعمر ٥ سنوات يحتاج:",
+    "opts": [
+     "تدفق كل سنة",
+     "سعر الأصل",
+     "رأي الفني",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "تدفق كل سنة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة نسبة الرفع مع ثبات الربح:",
+    "opts": [
+     "تزيد مخاطرة حقوق الملكية",
+     "تخفضها",
+     "لا أثر",
+     "تزيد السيولة"
+    ],
+    "a": 0,
+    "why": "تزيد المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار ترشيد الاستثمار يُرتَّب بـ:",
+    "opts": [
+     "مؤشر الربحية",
+     "حجم المشروع",
+     "القسم",
+     "عمر الأصل"
+    ],
+    "a": 0,
+    "why": "مؤشر الربحية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٫٥ مليون قيمة حالية و١٫٢ مليون استثمار، الصافي:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "١٫٢ مليون",
+     "١٫٥ مليون",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٥٠٠ − ١٢٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الاستثمار",
+     "هذه القيمة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مقياس الدخل المتبقي يستخدم:",
+    "opts": [
+     "تكلفة رأس مال المنشأة",
+     "سعر الفائدة البنكية",
+     "الهامش",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "تكلفة رأس المال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2905,6 +2990,91 @@
     ],
     "a": 0,
     "why": "More capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A five-year asset investment needs:",
+    "opts": [
+     "The cash flow for each year",
+     "Asset price",
+     "The engineer view",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Annual flows.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher gearing with unchanged profit:",
+    "opts": [
+     "Raises equity risk",
+     "Lowers it",
+     "No effect",
+     "Raises liquidity"
+    ],
+    "a": 0,
+    "why": "Raises risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Rationing investment ranks by:",
+    "opts": [
+     "The profitability index",
+     "Project size",
+     "Department",
+     "Asset age"
+    ],
+    "a": 0,
+    "why": "Profitability index.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 1.5 million present value on a 1.2 million investment gives an NPV of:",
+    "opts": [
+     "300,000",
+     "1.2 million",
+     "1.5 million",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "1500 - 1200.",
+    "whyopt": [
+     "Correct",
+     "That is the investment",
+     "That is the present value",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Residual income uses:",
+    "opts": [
+     "The organisation cost of capital",
+     "The bank rate",
+     "The margin",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "Cost of capital.",
     "whyopt": [
      "Correct",
      "No",

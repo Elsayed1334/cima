@@ -1607,6 +1607,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أفضل مراجعة أداء تكون:",
+    "opts": [
+     "دورية بمؤشرات موثقة",
+     "سنوية فقط",
+     "بلا مؤشرات",
+     "سرية"
+    ],
+    "a": 0,
+    "why": "دورية وموثقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا خطة اتصال:",
+    "opts": [
+     "تتضارب المعلومات",
+     "ينجح",
+     "لا يتأثر",
+     "يقل خطره"
+    ],
+    "a": 0,
+    "why": "تضارب معلومات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يعتمد على السرعة يحتاج:",
+    "opts": [
+     "عمليات مرنة وقرارًا سريعًا",
+     "بيروقراطية",
+     "تعدد الموافقات",
+     "مركزية كاملة"
+    ],
+    "a": 0,
+    "why": "مرونة وسرعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر أداء بلا مالك:",
+    "opts": [
+     "لا يُتابع",
+     "يُحسن تلقائيًا",
+     "لا يحتاج متابعة",
+     "يزيد"
+    ],
+    "a": 0,
+    "why": "لا يُتابع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت شكاوى العملاء مع ثبات الإيراد:",
+    "opts": [
+     "مشكلة جودة كامنة",
+     "نجاح",
+     "كفاءة",
+     "استقرار"
+    ],
+    "a": 0,
+    "why": "مشكلة جودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2877,6 +2962,91 @@
     ],
     "a": 0,
     "why": "Risky acquisition.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best appraisal is:",
+    "opts": [
+     "Periodic with documented measures",
+     "Annual only",
+     "Without measures",
+     "Secret"
+    ],
+    "a": 0,
+    "why": "Periodic and documented.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with no communication plan:",
+    "opts": [
+     "Has conflicting information",
+     "Succeeds",
+     "Is unaffected",
+     "Carries less risk"
+    ],
+    "a": 0,
+    "why": "Conflicting information.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A speed-based model needs:",
+    "opts": [
+     "Flexible operations and fast decisions",
+     "Bureaucracy",
+     "Multiple approvals",
+     "Full centralisation"
+    ],
+    "a": 0,
+    "why": "Flexibility and speed.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A measure with no owner:",
+    "opts": [
+     "Is not followed up",
+     "Improves itself",
+     "Needs no follow-up",
+     "Rises"
+    ],
+    "a": 0,
+    "why": "Not followed up.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If complaints rise with flat revenue:",
+    "opts": [
+     "A latent quality problem",
+     "Success",
+     "Efficiency",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Quality problem.",
     "whyopt": [
      "Correct",
      "No",

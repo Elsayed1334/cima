@@ -1686,6 +1686,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "التحليل الخارجي يبدأ بـ:",
+    "opts": [
+     "البيئة والصناعة",
+     "الموارد",
+     "الثقافة",
+     "الهيكل"
+    ],
+    "a": 0,
+    "why": "بيئة وصناعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار التوسع يحتاج قدرة:",
+    "opts": [
+     "تشغيلية ومالية",
+     "إعلانية فقط",
+     "قانونية فقط",
+     "تقنية فقط"
+    ],
+    "a": 0,
+    "why": "تشغيلية ومالية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر رقابة مبكر على فشل منتج:",
+    "opts": [
+     "انخفاض تكرار الشراء",
+     "الربح السنوي",
+     "التدفق",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "تكرار الشراء.",
+    "whyopt": [
+     "صحيح",
+     "متأخر",
+     "متأخر",
+     "متأخر"
+    ]
+   },
+   {
+    "q": "قيمة ١٢ مليون وعائد ٩٦٠٬٠٠٠ وتكلفة ١٠٪، خلق القيمة:",
+    "opts": [
+     "خسارة ٢٤٠٬٠٠٠",
+     "ربح ٢٤٠٬٠٠٠",
+     "صفر",
+     "٩٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٦٠ − ١٢٠٠.",
+    "whyopt": [
+     "صحيح",
+     "إشارة خاطئة",
+     "لا",
+     "هذا العائد"
+    ]
+   },
+   {
+    "q": "أفضل اختيار بين بديلين استراتيجيين:",
+    "opts": [
+     "الذي يبني ميزة مستدامة",
+     "الأرخص",
+     "الأسرع",
+     "الأكثر إعلانًا"
+    ],
+    "a": 0,
+    "why": "ميزة مستدامة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2977,6 +3062,91 @@
     ],
     "a": 0,
     "why": "Consistent.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "External analysis starts with:",
+    "opts": [
+     "The environment and industry",
+     "Resources",
+     "Culture",
+     "Structure"
+    ],
+    "a": 0,
+    "why": "Environment and industry.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Expansion needs capability:",
+    "opts": [
+     "Operational and financial",
+     "Advertising only",
+     "Legal only",
+     "Technical only"
+    ],
+    "a": 0,
+    "why": "Operational and financial.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An early indicator of product failure is:",
+    "opts": [
+     "Falling repeat purchase",
+     "Annual profit",
+     "Cash flow",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Repeat purchase.",
+    "whyopt": [
+     "Correct",
+     "Lagging",
+     "Lagging",
+     "Lagging"
+    ]
+   },
+   {
+    "q": "Value of 12 million, a 960,000 return and a 10% cost mean:",
+    "opts": [
+     "A 240,000 loss",
+     "A 240,000 gain",
+     "Zero",
+     "960,000"
+    ],
+    "a": 0,
+    "why": "960 - 1200.",
+    "whyopt": [
+     "Correct",
+     "Wrong sign",
+     "No",
+     "That is the return"
+    ]
+   },
+   {
+    "q": "The better of two strategic options is the one that:",
+    "opts": [
+     "Builds a sustainable advantage",
+     "Is cheapest",
+     "Is fastest",
+     "Is most advertised"
+    ],
+    "a": 0,
+    "why": "Sustainable advantage.",
     "whyopt": [
      "Correct",
      "No",
