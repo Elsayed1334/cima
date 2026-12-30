@@ -1247,6 +1247,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، قرار تحسين التحصيل يُبرر بـ:",
+    "opts": [
+     "النقد المحرر مقابل التكلفة",
+     "عدد العملاء",
+     "رأي المبيعات",
+     "سعر المنتج"
+    ],
+    "a": 0,
+    "why": "نقد مقابل تكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٥ أيام تحصيل أسرع على مبيعات ٩١٢٬٥٠٠ تحرر:",
+    "opts": [
+     "١٢٬٥٠٠",
+     "٥٬٠٠٠",
+     "٢٥٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩١٢٬٥٠٠ ÷ ٣٦٥ × ٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل عرض لتحليل حساسية في OCS:",
+    "opts": [
+     "جدول بسيناريوهات",
+     "نص طويل",
+     "رأي",
+     "رقم واحد"
+    ],
+    "a": 0,
+    "why": "جدول سيناريوهات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تخفيض المخزون ٢٠٪ يحتاج:",
+    "opts": [
+     "أثر على الخدمة والتكلفة",
+     "لا تحليل",
+     "رأي المورد",
+     "سعر البيع"
+    ],
+    "a": 0,
+    "why": "أثر على الخدمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٠٠٬٠٠٠ تكلفة و٨٠٬٠٠٠ توفير، الاسترداد:",
+    "opts": [
+     "٢٫٥ سنة",
+     "٣ سنوات",
+     "٤ سنوات",
+     "٥ سنوات"
+    ],
+    "a": 0,
+    "why": "٢٠٠ ÷ ٨٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2154,6 +2239,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "In the OCS a collection improvement is justified by:",
+    "opts": [
+     "Cash released against the cost",
+     "Customer count",
+     "The sales view",
+     "Product price"
+    ],
+    "a": 0,
+    "why": "Cash against cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Five days faster collection on sales of 912,500 releases:",
+    "opts": [
+     "12,500",
+     "5,000",
+     "25,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "912,500 / 365 x 5.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best presentation of sensitivity in the OCS is:",
+    "opts": [
+     "A table of scenarios",
+     "Long prose",
+     "Opinion",
+     "One number"
+    ],
+    "a": 0,
+    "why": "A scenario table.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cutting inventory 20% needs:",
+    "opts": [
+     "The effect on service and cost",
+     "No analysis",
+     "The supplier view",
+     "Selling price"
+    ],
+    "a": 0,
+    "why": "Service and cost effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 200,000 cost with an 80,000 annual saving has a payback of:",
+    "opts": [
+     "2.5 years",
+     "3 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "200 / 80.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

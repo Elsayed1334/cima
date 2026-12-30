@@ -1206,6 +1206,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في SCS، قرار إعادة تمويل يحتاج:",
+    "opts": [
+     "أثر على التكلفة والمخاطرة",
+     "سعر السهم",
+     "عدد الفروع",
+     "اسم البنك"
+    ],
+    "a": 0,
+    "why": "تكلفة ومخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم شركة هدف يحتاج:",
+    "opts": [
+     "قيمة وتآزر ومخاطرة",
+     "سعرها فقط",
+     "اسمها",
+     "عمرها"
+    ],
+    "a": 0,
+    "why": "قيمة وتآزر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة تنافسية بلا تمويل كافٍ:",
+    "opts": [
+     "تتلاشى",
+     "تستمر",
+     "تقوى",
+     "تتضاعف"
+    ],
+    "a": 0,
+    "why": "تتلاشى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مؤشر لنجاح تحالف:",
+    "opts": [
+     "تحقيق القيمة المتوقعة",
+     "عدد الاجتماعات",
+     "حجم الشريك",
+     "اسم العقد"
+    ],
+    "a": 0,
+    "why": "القيمة المتوقعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٠٪ خفض في التكلفة على ٨ ملايين يوفر:",
+    "opts": [
+     "٨٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "١٫٦ مليون"
+    ],
+    "a": 0,
+    "why": "١٠٪ × ٨ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2101,6 +2186,91 @@
     ],
     "a": 0,
     "why": "5% x 4 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the SCS a refinancing decision needs:",
+    "opts": [
+     "The effect on cost and risk",
+     "Share price",
+     "Branch count",
+     "Bank name"
+    ],
+    "a": 0,
+    "why": "Cost and risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Valuing a target needs:",
+    "opts": [
+     "Value, synergy and risk",
+     "Its price only",
+     "Its name",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Value, synergy, risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A competitive advantage without funding:",
+    "opts": [
+     "Erodes",
+     "Persists",
+     "Strengthens",
+     "Doubles"
+    ],
+    "a": 0,
+    "why": "Erodes.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key measure of an alliance is:",
+    "opts": [
+     "Delivering the expected value",
+     "Meeting count",
+     "Partner size",
+     "Contract name"
+    ],
+    "a": 0,
+    "why": "Expected value.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 10% cost cut on 8 million saves:",
+    "opts": [
+     "800,000",
+     "400,000",
+     "80,000",
+     "1.6 million"
+    ],
+    "a": 0,
+    "why": "10% x 8 million.",
     "whyopt": [
      "Correct",
      "Wrong",

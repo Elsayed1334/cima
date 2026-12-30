@@ -1214,6 +1214,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في MCS، قرار شراء أصل يحتاج:",
+    "opts": [
+     "تدفق وصافي قيمة",
+     "سعر الأصل فقط",
+     "رأي الفني",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "تدفق وصافي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحسين هامش ٣٪ على مبيعات ٤ ملايين يعني:",
+    "opts": [
+     "١٢٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٪ × ٤ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار زيادة الأسعار يحتاج:",
+    "opts": [
+     "معرفة مرونة الطلب",
+     "رأي المبيعات",
+     "مقارنة بالمنافس",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "مرونة الطلب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر رضا الفريق يفيد في:",
+    "opts": [
+     "توقع الاستقالات",
+     "حساب الإهلاك",
+     "تقييم المخزون",
+     "تحديد السعر"
+    ],
+    "a": 0,
+    "why": "توقع الاستقالات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستعانة بمصدر خارجي يفشل بسبب:",
+    "opts": [
+     "إهمال الجودة والتكاليف المخفية",
+     "ارتفاع السعر",
+     "قلة الموردين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "جودة وتكاليف مخفية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2114,6 +2199,91 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "In the MCS an asset purchase needs:",
+    "opts": [
+     "Cash flow and NPV",
+     "Asset price only",
+     "The engineer view",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Flow and NPV.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 3% margin gain on sales of 4 million means:",
+    "opts": [
+     "120,000",
+     "60,000",
+     "240,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "3% x 4 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A price increase needs:",
+    "opts": [
+     "Demand elasticity",
+     "The sales view",
+     "Competitor comparison",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Elasticity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "A team satisfaction measure helps predict:",
+    "opts": [
+     "Resignations",
+     "Depreciation",
+     "Inventory value",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Resignations.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Outsourcing fails because of:",
+    "opts": [
+     "Ignoring quality and hidden costs",
+     "High price",
+     "Few suppliers",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Quality and hidden costs.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
