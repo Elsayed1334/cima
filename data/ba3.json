@@ -1048,6 +1048,91 @@
      "هذه الأصول",
      "جمع خاطئ"
     ]
+   },
+   {
+    "q": "قيد إهلاك أصل:",
+    "opts": [
+     "مدين مصروف الإهلاك / دائن الإهلاك المتراكم",
+     "مدين نقد",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "مصروف مقابل حساب مقابل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخزون أول المدة ٤٠٬٠٠٠ ومشتريات ١٠٠٬٠٠٠ ومخزون آخر ٣٠٬٠٠٠، تكلفة المبيعات:",
+    "opts": [
+     "١١٠٬٠٠٠",
+     "١٤٠٬٠٠٠",
+     "٧٠٬٠٠٠",
+     "١٧٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٠ + ١٠٠ − ٣٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الرصيد المدين في حساب الدائن:",
+    "opts": [
+     "يُظهر خطأً أو دفعة مقدمة",
+     "لا معنى له",
+     "طبيعي",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "خطأ أو مقدمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "السجل الذي يُسجل فيه كل قيد أول مرة:",
+    "opts": [
+     "دفتر اليومية",
+     "دفتر الأستاذ",
+     "ميزان المراجعة",
+     "الميزانية"
+    ],
+    "a": 0,
+    "why": "اليومية.",
+    "whyopt": [
+     "صحيح",
+     "هذا تجميع",
+     "هذا ملخص",
+     "هذا تقرير"
+    ]
+   },
+   {
+    "q": "مصروف مدفوع مقدمًا يُصنف كـ:",
+    "opts": [
+     "أصل",
+     "التزام",
+     "مصروف",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "أصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1702,6 +1787,91 @@
      "That is liabilities",
      "That is assets",
      "Wrong sum"
+    ]
+   },
+   {
+    "q": "The depreciation entry is:",
+    "opts": [
+     "Dr Depreciation expense / Cr Accumulated depreciation",
+     "Dr Cash",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Expense against a contra account.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Opening inventory 40,000, purchases 100,000 and closing inventory 30,000 give cost of sales of:",
+    "opts": [
+     "110,000",
+     "140,000",
+     "70,000",
+     "170,000"
+    ],
+    "a": 0,
+    "why": "40 + 100 - 30.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A debit balance in a payable account shows:",
+    "opts": [
+     "An error or a prepayment",
+     "Nothing",
+     "A normal state",
+     "A reversal"
+    ],
+    "a": 0,
+    "why": "An error or prepayment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The record where each entry is first written is:",
+    "opts": [
+     "The journal",
+     "The ledger",
+     "The trial balance",
+     "The statement"
+    ],
+    "a": 0,
+    "why": "The journal.",
+    "whyopt": [
+     "Correct",
+     "That is aggregation",
+     "That is a summary",
+     "That is a report"
+    ]
+   },
+   {
+    "q": "A prepaid expense is classified as:",
+    "opts": [
+     "An asset",
+     "A liability",
+     "An expense",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "An asset.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

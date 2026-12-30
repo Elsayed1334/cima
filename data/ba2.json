@@ -1134,6 +1134,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٤٥٬٠٠٠ وهامش مساهمة ٩ للوحدة، التعادل:",
+    "opts": [
+     "٥٬٠٠٠ وحدة",
+     "٤٬٥٠٠",
+     "٩٬٠٠٠",
+     "٥٠٠"
+    ],
+    "a": 0,
+    "why": "٤٥٬٠٠٠ ÷ ٩.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التكاليف المختلطة تحتوي:",
+    "opts": [
+     "جزءًا ثابتًا وجزءًا متغيرًا",
+     "ثابتًا فقط",
+     "متغيرًا فقط",
+     "لا تكلفة"
+    ],
+    "a": 0,
+    "why": "مختلطة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف الإنفاق على التكاليف الثابتة يقارن:",
+    "opts": [
+     "الفعلي بالموازن",
+     "الكمية بالسعر",
+     "الإيراد بالتكلفة",
+     "الربح بالخسارة"
+    ],
+    "a": 0,
+    "why": "فعلي مقابل موازنة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الفرصة البديلة تُقاس بـ:",
+    "opts": [
+     "قيمة أفضل بديل متاح",
+     "التكلفة الفعلية",
+     "السعر السوقي",
+     "التكلفة الثابتة"
+    ],
+    "a": 0,
+    "why": "أفضل بديل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٩٠٠٬٠٠٠ ومساهمة ٣٦٠٬٠٠٠ وثابتة ٣٠٠٬٠٠٠، هامش الأمان:",
+    "opts": [
+     "١٥٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٣٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٠٬٠٠٠ − ٧٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "هذه الثابتة",
+     "هذه المساهمة"
+    ]
    }
   ],
   "essay": [
@@ -1786,6 +1871,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Fixed cost 45,000 with a contribution of 9 per unit gives break-even of:",
+    "opts": [
+     "5,000 units",
+     "4,500",
+     "9,000",
+     "500"
+    ],
+    "a": 0,
+    "why": "45,000 / 9.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Mixed costs contain:",
+    "opts": [
+     "A fixed and a variable element",
+     "Fixed only",
+     "Variable only",
+     "No cost"
+    ],
+    "a": 0,
+    "why": "Both elements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A fixed overhead expenditure variance compares:",
+    "opts": [
+     "Actual with budget",
+     "Quantity with price",
+     "Revenue with cost",
+     "Profit with loss"
+    ],
+    "a": 0,
+    "why": "Actual against budget.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Opportunity cost is measured by:",
+    "opts": [
+     "The value of the best alternative",
+     "The actual cost",
+     "The market price",
+     "The fixed cost"
+    ],
+    "a": 0,
+    "why": "The best alternative.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 900,000, contribution 360,000 and fixed costs 300,000 give a margin of safety of:",
+    "opts": [
+     "150,000",
+     "60,000",
+     "300,000",
+     "360,000"
+    ],
+    "a": 0,
+    "why": "900,000 - 750,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "That is fixed cost",
+     "That is contribution"
     ]
    }
   ],

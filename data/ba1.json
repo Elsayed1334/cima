@@ -1049,6 +1049,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الطلب على السلع الضرورية يكون:",
+    "opts": [
+     "قليل المرونة",
+     "كثير المرونة",
+     "عديم الطلب",
+     "مرن جدًا"
+    ],
+    "a": 0,
+    "why": "ضروري = قليل المرونة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الإنتاجية تؤدي إلى:",
+    "opts": [
+     "خفض التكلفة للوحدة",
+     "رفع السعر",
+     "خفض الجودة",
+     "زيادة البطالة دائمًا"
+    ],
+    "a": 0,
+    "why": "تكلفة أقل للوحدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الدعم الحكومي للسلعة يؤدي إلى:",
+    "opts": [
+     "خفض السعر وزيادة الكمية",
+     "رفع السعر",
+     "نقص العرض",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "سعر أقل وكمية أكبر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المنافسة الكاملة تحتاج:",
+    "opts": [
+     "معلومات كاملة ومنتجات متجانسة",
+     "منتج واحد",
+     "قيود دخول",
+     "علامات قوية"
+    ],
+    "a": 0,
+    "why": "معلومات كاملة وتجانس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سعر الفائدة المرتفع يقلل:",
+    "opts": [
+     "الاستثمار",
+     "الادخار",
+     "التضخم دائمًا",
+     "الصادرات"
+    ],
+    "a": 0,
+    "why": "الاستثمار يقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
    }
   ],
   "essay": [
@@ -1704,6 +1789,91 @@
      "The opposite",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Demand for necessities is:",
+    "opts": [
+     "Inelastic",
+     "Elastic",
+     "Non-existent",
+     "Highly elastic"
+    ],
+    "a": 0,
+    "why": "Necessities are inelastic.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher productivity leads to:",
+    "opts": [
+     "Lower unit cost",
+     "A higher price",
+     "Lower quality",
+     "Always more unemployment"
+    ],
+    "a": 0,
+    "why": "Lower unit cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A government subsidy leads to:",
+    "opts": [
+     "A lower price and higher quantity",
+     "A higher price",
+     "Less supply",
+     "No effect"
+    ],
+    "a": 0,
+    "why": "Lower price, more quantity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Perfect competition needs:",
+    "opts": [
+     "Full information and homogeneous products",
+     "One product",
+     "Entry barriers",
+     "Strong brands"
+    ],
+    "a": 0,
+    "why": "Full information and homogeneity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A high interest rate reduces:",
+    "opts": [
+     "Investment",
+     "Saving",
+     "Inflation always",
+     "Exports"
+    ],
+    "a": 0,
+    "why": "Investment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
     ]
    }
   ],

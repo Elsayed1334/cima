@@ -992,6 +992,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "المحاسبة الإبداعية تعني:",
+    "opts": [
+     "تضليلًا داخل حدود الشكل القانوني",
+     "إبداعًا مفيدًا",
+     "تحسين الجودة",
+     "تدريبًا"
+    ],
+    "a": 0,
+    "why": "تضليل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "استقلال المراجع الخارجي يمنع:",
+    "opts": [
+     "تضارب المصالح",
+     "المراجعة",
+     "التقرير",
+     "الأتعاب"
+    ],
+    "a": 0,
+    "why": "تضارب المصالح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سياسة الإبلاغ عن المخالفات تحتاج:",
+    "opts": [
+     "حماية المبلغ",
+     "عقوبته",
+     "إعلانه",
+     "تجاهله"
+    ],
+    "a": 0,
+    "why": "حماية المبلغ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "العقد غير القانوني:",
+    "opts": [
+     "باطل",
+     "نافذ",
+     "صحيح",
+     "ملزم"
+    ],
+    "a": 0,
+    "why": "باطل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "توقيع عقد بلا تفويض:",
+    "opts": [
+     "قد يُلزم المنشأة أو يُبطل",
+     "صحيح دائمًا",
+     "لا أثر",
+     "ممنوع دائمًا"
+    ],
+    "a": 0,
+    "why": "حسب التفويض.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1639,6 +1724,91 @@
     ],
     "a": 0,
     "why": "Official reporting.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Creative accounting means:",
+    "opts": [
+     "Misleading within the legal form",
+     "Useful creativity",
+     "Quality improvement",
+     "Training"
+    ],
+    "a": 0,
+    "why": "Misleading.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "External auditor independence prevents:",
+    "opts": [
+     "A conflict of interest",
+     "The audit",
+     "The report",
+     "The fee"
+    ],
+    "a": 0,
+    "why": "Conflict of interest.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A whistleblowing policy needs:",
+    "opts": [
+     "Protection for the reporter",
+     "Punishment of the reporter",
+     "Publicising them",
+     "Ignoring them"
+    ],
+    "a": 0,
+    "why": "Protection.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An illegal contract is:",
+    "opts": [
+     "Void",
+     "Valid",
+     "Correct",
+     "Binding"
+    ],
+    "a": 0,
+    "why": "Void.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Signing a contract without authority:",
+    "opts": [
+     "May bind or void it",
+     "Is always valid",
+     "Has no effect",
+     "Is always prohibited"
+    ],
+    "a": 0,
+    "why": "Depends on authority.",
     "whyopt": [
      "Correct",
      "No",
