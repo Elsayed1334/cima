@@ -441,9 +441,111 @@
      "ليس مقياسًا.",
      "جزئي."
     ]
+   },
+   {
+    "q": "في SCS، القرار الاستراتيجي يُبرر بـ:",
+    "opts": [
+     "الرأي",
+     "التوافق مع القدرات والبيئة",
+     "عدد الكلمات",
+     "الشكل"
+    ],
+    "a": 1,
+    "why": "الاتساق مع القدرات والبيئة.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم البديل يشمل:",
+    "opts": [
+     "العائد فقط",
+     "العائد والمخاطرة والملاءمة",
+     "التكلفة فقط",
+     "السرعة فقط"
+    ],
+    "a": 1,
+    "why": "ثلاثة أبعاد.",
+    "whyopt": [
+     "جزئي",
+     "صحيح",
+     "جزئي",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "الميزة التي يصعب تقليدها تُبنى على:",
+    "opts": [
+     "السعر",
+     "قدرة نادرة يصعب نقلها",
+     "الإعلان",
+     "الخصم"
+    ],
+    "a": 1,
+    "why": "قدرة نادرة.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطة التنفيذ في SCS يجب أن تذكر:",
+    "opts": [
+     "النية فقط",
+     "الخطوات والموارد والمسؤول والوقت",
+     "الشعار",
+     "التاريخ"
+    ],
+    "a": 1,
+    "why": "خطوات وموارد ومسؤول ووقت.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قياس نجاح القرار الاستراتيجي يتم بـ:",
+    "opts": [
+     "الربح الشهري فقط",
+     "مؤشرات تقود النتيجة ومؤشرات تتبعها",
+     "عدد الاجتماعات",
+     "حجم الفريق"
+    ],
+    "a": 1,
+    "why": "رائد وتابع معًا.",
+    "whyopt": [
+     "جزئي",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "كيف تبني إجابة SCS عن نموذج عمل مهدد بمنافس رقمي؟",
+    "a": [
+     "حلّل التهديد: أي جزء من النموذج يتآكل (القناة، الهامش، ولاء العميل) وبأي سرعة، بأرقام الحالة.",
+     "ولّد بديلين على الأقل بمقايضة واضحة: مواجهة رقمية مباشرة، أو شراكة، أو التركيز على شريحة لا يخدمها المنافس.",
+     "اختر بديلًا متسقًا مع القدرات، واكتب خطة تنفيذ بخطوات وموارد ومسؤول ووقت، ومؤشرًا رائدًا واحدًا يكشف فشل الفرضية مبكرًا."
+    ]
+   },
+   {
+    "q": "لماذا تُقيَّم البدائل الاستراتيجية بمعيار القدرات لا بالعائد وحده؟",
+    "a": [
+     "لأن العائد المتوقع بلا قدرة على التنفيذ يبقى ورقًا؛ القدرة تشمل الفريق والقناة والنظام والسمعة.",
+     "ولأن الميزة التي لا تُبنى على قدرة نادرة تُقلَّد سريعًا، فيتلاشى العائد بعد دخول المنافس.",
+     "ولذلك تُختبر كل بديل بسؤالين: هل نملك القدرة؟ وهل تبني ميزة يصعب تقليدها؟ ثم يُقاس العائد على أساس واقعي."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "Strategic Case Study",
@@ -560,8 +662,110 @@
      "Not a measure.",
      "Partial."
     ]
+   },
+   {
+    "q": "In the SCS a strategic decision is justified by:",
+    "opts": [
+     "Opinion",
+     "Fit with capabilities and the environment",
+     "Word count",
+     "Format"
+    ],
+    "a": 1,
+    "why": "Fit with capability and environment.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Appraising an option covers:",
+    "opts": [
+     "Return only",
+     "Return, risk and fit",
+     "Cost only",
+     "Speed only"
+    ],
+    "a": 1,
+    "why": "Three dimensions.",
+    "whyopt": [
+     "Partial",
+     "Correct",
+     "Partial",
+     "Partial"
+    ]
+   },
+   {
+    "q": "An advantage that is hard to imitate is built on:",
+    "opts": [
+     "Price",
+     "A rare capability that is hard to transfer",
+     "Advertising",
+     "Discount"
+    ],
+    "a": 1,
+    "why": "A rare capability.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An implementation plan in the SCS must state:",
+    "opts": [
+     "Intention only",
+     "Steps, resources, owner and timing",
+     "A slogan",
+     "A date"
+    ],
+    "a": 1,
+    "why": "Steps, resources, owner and timing.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Strategic success is measured by:",
+    "opts": [
+     "Monthly profit only",
+     "Leading indicators and lagging results",
+     "Meeting count",
+     "Team size"
+    ],
+    "a": 1,
+    "why": "Both leading and lagging.",
+    "whyopt": [
+     "Partial",
+     "Correct",
+     "No",
+     "No"
+    ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "How do you build an SCS answer on a business model threatened by a digital entrant?",
+    "a": [
+     "Analyse the threat: which part of the model is eroding, channel, margin or customer loyalty, and how fast, using the case numbers.",
+     "Generate at least two options with explicit trade-offs: a direct digital response, a partnership, or focusing on a segment the entrant does not serve.",
+     "Choose the option consistent with capabilities, and write an implementation plan with steps, resources, owner and timing, plus one leading indicator that reveals a broken assumption early."
+    ]
+   },
+   {
+    "q": "Why are strategic options judged on capability and not return alone?",
+    "a": [
+     "Because an expected return without the capability to deliver stays on paper, and capability covers the team, the channel, the system and reputation.",
+     "And because an advantage not built on a rare capability is imitated quickly, so the return fades once a competitor enters.",
+     "So every option is tested with two questions, do we hold the capability, and does it build an advantage hard to imitate, and only then is the return measured on a realistic basis."
+    ]
+   }
+  ]
  }
 }

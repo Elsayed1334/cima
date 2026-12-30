@@ -695,7 +695,24 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "لماذا قد تعطي قائمتان لنفس الأداء أرقامًا مختلفة؟",
+    "a": [
+     "لاختلاف السياسات: طريقة الإهلاك، وتقييم المخزون، والاعتراف بالإيراد، ورسملة التكاليف أو تحميلها.",
+     "ولاختلاف التقديرات: العمر الإنتاجي، ومخصص الديون المشكوك فيها، والالتزامات المحتملة.",
+     "ولذلك يُعدَّل الرقم قبل المقارنة، ويُقرأ مع الإفصاح عن السياسة لا منفردًا."
+    ]
+   },
+   {
+    "q": "اشرح خطوات تجميع قوائم مجموعة وبنود الاستبعاد.",
+    "a": [
+     "تُجمع أصول الابن والتزاماته كاملة مع الأم، ويُستبعد الاستثمار في الابن من أصول الأم.",
+     "تُحسب الشهرة = المقابل + حصة الأقلية − صافي أصول الابن العادلة، وتُعرض حصة الأقلية داخل حقوق الملكية.",
+     "تُستبعد المعاملات والأرصدة البينية والأرباح غير المحققة، وتُوحَّد السياسات المحاسبية قبل التجميع."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "F2 — Advanced Reporting",
@@ -1000,6 +1017,23 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "Why can two statements show different numbers for the same performance?",
+    "a": [
+     "Because of policy differences: depreciation method, inventory valuation, revenue recognition, and whether costs are capitalised or expensed.",
+     "And because of estimate differences: useful life, doubtful debt allowance and contingent liabilities.",
+     "So the number is adjusted before comparison and read together with the policy disclosure rather than on its own."
+    ]
+   },
+   {
+    "q": "Explain the steps of consolidating a group and the elimination entries.",
+    "a": [
+     "Add the subsidiary assets and liabilities in full to the parent, and eliminate the investment in the subsidiary from the parent assets.",
+     "Compute goodwill as consideration plus the non-controlling interest less the fair value of net assets, and present the minority inside equity.",
+     "Eliminate intragroup transactions, balances and unrealised profit, and align accounting policies before consolidating."
+    ]
+   }
+  ]
  }
 }

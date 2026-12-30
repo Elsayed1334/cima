@@ -449,9 +449,111 @@
      "حساب خاطئ.",
      "حساب خاطئ."
     ]
+   },
+   {
+    "q": "في MCS، الأوزان تُعطى حسب:",
+    "opts": [
+     "عدد الكلمات",
+     "متطلبات الحالة",
+     "رأي الممتحن",
+     "ترتيب الصفحات"
+    ],
+    "a": 1,
+    "why": "الأوزان مرتبطة بالمتطلبات.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقم في الإجابة يُقارن بـ:",
+    "opts": [
+     "لا شيء",
+     "معيار: ميزانية أو قطاع أو سنة سابقة",
+     "رأي الكاتب",
+     "الحد الأقصى"
+    ],
+    "a": 1,
+    "why": "الرقم بلا مقارنة لا يعني شيئًا.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل استخدام للوقت في القراءة الأولى:",
+    "opts": [
+     "حفظ الأرقام",
+     "فهم المطلوب والمتطلبات",
+     "كتابة المقدمة",
+     "رسم الجداول"
+    ],
+    "a": 1,
+    "why": "افهم المطلوب أولًا.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإجابة الجيدة تربط التوصية بـ:",
+    "opts": [
+     "رأي عام",
+     "الأرقام والمعايير في الحالة",
+     "مثال خارجي",
+     "تعريف مصطلح"
+    ],
+    "a": 1,
+    "why": "التوصية تُبنى على أرقام الحالة.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الافتراض يجب أن يكون:",
+    "opts": [
+     "مخفيًا",
+     "معلنًا ومبررًا",
+     "كثيرًا",
+     "بلا أثر"
+    ],
+    "a": 1,
+    "why": "أعلن الافتراض وبرره.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "كيف تتعامل مع متطلب يطلب تقييم قرار إداري بأرقام؟",
+    "a": [
+     "ابدأ بالمطلوب: ما القرار وما البديل؟ ثم اعرض الأرقام ذات الصلة في جدول واضح مع الوحدة والزمن.",
+     "قارن بمعيار من الحالة (ميزانية، سنة سابقة، قطاع)، واذكر الأثر على النقد والربح والعائد.",
+     "اختم بتوصية صريحة مع مخاطرة رئيسية وحساسية رقمية واحدة، ولا تترك الممتحن يستنتج التوصية بنفسه."
+    ]
+   },
+   {
+    "q": "ما الفرق بين تحليل جيد وتحليل يبدو جيدًا في MCS؟",
+    "a": [
+     "الجيد يستخدم أرقام الحالة ويعالج المتطلب كاملًا، ويصل إلى قرار يمكن تنفيذه بموارد الحالة.",
+     "الذي يبدو جيدًا يعرض مصطلحات ونظريات بلا أرقام، ويجيب عن سؤال آخر غير المطلوب.",
+     "والفرق يُقاس بالربط: كل رقم يخدم استنتاجًا، وكل استنتاج يخدم التوصية."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "Management Case Study",
@@ -568,8 +670,110 @@
      "Wrong.",
      "Wrong."
     ]
+   },
+   {
+    "q": "In the MCS the marks are weighted by:",
+    "opts": [
+     "Word count",
+     "The case requirements",
+     "The marker preference",
+     "Page order"
+    ],
+    "a": 1,
+    "why": "Marks follow the requirements.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A number in the answer is compared with:",
+    "opts": [
+     "Nothing",
+     "A benchmark: budget, sector or prior year",
+     "The writer opinion",
+     "The maximum"
+    ],
+    "a": 1,
+    "why": "A number without comparison says nothing.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best use of the first read is:",
+    "opts": [
+     "Memorising numbers",
+     "Understanding the requirements",
+     "Writing the introduction",
+     "Drawing tables"
+    ],
+    "a": 1,
+    "why": "Understand what is asked first.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A good answer links the recommendation to:",
+    "opts": [
+     "General opinion",
+     "The numbers and benchmarks in the case",
+     "An outside example",
+     "A definition"
+    ],
+    "a": 1,
+    "why": "The recommendation rests on the case numbers.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An assumption must be:",
+    "opts": [
+     "Hidden",
+     "Stated and justified",
+     "Numerous",
+     "Without effect"
+    ],
+    "a": 1,
+    "why": "State and justify it.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "How do you handle a requirement asking you to appraise a management decision with numbers?",
+    "a": [
+     "Start from the requirement: what is the decision and what is the alternative, then present the relevant numbers in a clear table with unit and period.",
+     "Compare with a benchmark from the case, budget, prior year or sector, and state the effect on cash, profit and return.",
+     "End with an explicit recommendation, one main risk and one numeric sensitivity, never leaving the marker to infer the recommendation."
+    ]
+   },
+   {
+    "q": "What separates a good analysis from one that only looks good in the MCS?",
+    "a": [
+     "A good one uses the case numbers, covers the requirement fully and reaches a decision executable with the case resources.",
+     "One that only looks good displays terms and theory with no numbers, and answers a different question.",
+     "The difference is linkage: every number serves a conclusion and every conclusion serves the recommendation."
+    ]
+   }
+  ]
  }
 }

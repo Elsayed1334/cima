@@ -796,7 +796,16 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "اشرح دورة التحويل النقدي وكيف تُقصَّر.",
+    "a": [
+     "الدورة = أيام المخزون + أيام المدينين − أيام الدائنين، وتقيس المدة بين الدفع للمورد والتحصيل من العميل.",
+     "تُقصَّر بتحسين التحصيل (سياسة ائتمان وخصم نقدي ومتابعة)، وتخفيض المخزون (تخطيط وطلبات أصغر)، وتفاوض على سداد أطول بلا إضرار بالسمعة.",
+     "الأثر يُقاس: كل يوم تقصير يحرر مبيعات ÷ ٣٦٥ من النقد، وهو رقم قابل للعرض على الإدارة."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "F1 — Financial Reporting",
@@ -1096,6 +1105,15 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "Explain the cash conversion cycle and how to shorten it.",
+    "a": [
+     "The cycle is inventory days plus receivable days less payable days, measuring the gap between paying a supplier and collecting from a customer.",
+     "It is shortened by better collection (credit policy, cash discount, follow-up), lower inventory (planning, smaller orders) and negotiated longer payment terms without damaging reputation.",
+     "The effect is measurable: each day removed releases sales / 365 of cash, a number that can be put to management."
+    ]
+   }
+  ]
  }
 }

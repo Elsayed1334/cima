@@ -719,7 +719,24 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "كيف تعرف أن الاستراتيجية ما زالت صحيحة قبل أن تظهر في الأرقام؟",
+    "a": [
+     "تراقب الفرضيات التي بُنيت عليها: سلوك العميل، وحركة المنافس، والتقنية، والتنظيم.",
+     "تستخدم مؤشرات رائدة: معدل تبني، وحصة محاولات، ودورة بيع، وشكاوى، وانخفاض استخدام.",
+     "وتضع نقاط قرار مسبقة: إذا حدث كذا نغيّر المسار أو نوقف الاستثمار، بدل انتظار نهاية السنة."
+    ]
+   },
+   {
+    "q": "قارن بين قيادة التكلفة والتمييز من حيث المخاطرة.",
+    "a": [
+     "قيادة التكلفة تحتاج حجمًا واستثمارًا في الكفاءة، ومخاطرتها أن ينافس منافس بتكلفة أقل أو أن تُستهلك الميزة تقنيًا.",
+     "التمييز يحتاج قدرة على الإبداع وعلامة وسعرًا أعلى، ومخاطرته أن يقلد المنافس أو ألا يرى العميل قيمة تستحق الفرق.",
+     "الخطر الأكبر في الحالتين هو الاختيار غير المتسق: تمييز بلا قدرة أو تكلفة بلا حجم، وهو أسوأ من أي منهما منفردًا."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "E3 — Strategic Management",
@@ -1030,6 +1047,23 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "How do you know a strategy is still right before it shows in the numbers?",
+    "a": [
+     "Monitor the assumptions it was built on: customer behaviour, competitor moves, technology and regulation.",
+     "Use leading indicators: adoption rate, win rate, sales cycle, complaints and falling usage.",
+     "Set decision points in advance: if a trigger occurs, change course or stop the investment, rather than waiting for year end."
+    ]
+   },
+   {
+    "q": "Compare cost leadership and differentiation in terms of risk.",
+    "a": [
+     "Cost leadership needs volume and investment in efficiency, and its risk is a lower-cost rival or the advantage being eroded by technology.",
+     "Differentiation needs innovation capability, brand and a premium price, and its risk is imitation or a customer who does not see value worth the premium.",
+     "The greatest risk in either is an incoherent choice, differentiation with no capability or cost leadership with no volume, which is worse than either alone."
+    ]
+   }
+  ]
  }
 }

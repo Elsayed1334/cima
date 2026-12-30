@@ -662,7 +662,24 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "اشرح كيف يفسد مقياس العائد على الاستثمار قرار المدير، وما البديل.",
+    "a": [
+     "المدير يُقاس بمتوسط عائد الوحدة، فأي مشروع عائده أقل من المتوسط يخفض المقياس ولو كان صافي قيمته موجبًا، فيُرفض مشروع جيد.",
+     "البديل الدخل المتبقي: يُخصم من الربح تكلفة رأس المال المستخدم، فأي مشروع عائده فوق التكلفة يزيد الدخل المتبقي ويُقبل.",
+     "ويُضاف مؤشر الربحية للمقارنة بين المشروعات عند وجود قيد رأسمالي، مع مراجعة أثر القرار على القيمة الكلية لا على متوسط الوحدة."
+    ]
+   },
+   {
+    "q": "كيف تُقيّم قرار شراء آلة بأرقام؟ اذكر الخطوات.",
+    "a": [
+     "تُحدد التدفقات ذات الصلة فقط: تكلفة الآن، وتوفير نقدي لاحق، وأثر ضريبي للإهلاك، وتصفية في النهاية؛ وتُستبعد التكلفة الغارقة والتكاليف المخصصة.",
+     "تُخصم بمعدل يعكس المخاطرة (تكلفة رأس المال المرجحة)، ويُحسب الصافي ومؤشر الربحية وفترة الاسترداد.",
+     "تُختبر الحساسية عند تدفق أقل وعمر أقصر ومعدل خصم أعلى، ويُكتب القرار بشرط: اقبل إذا بقي الصافي موجبًا في السيناريو الأسوأ المقبول."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "P2 — Advanced Decision Making",
@@ -958,6 +975,23 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "Explain how return on investment distorts a manager decision, and the alternative.",
+    "a": [
+     "The manager is judged on the unit average return, so any project below that average lowers the measure even with a positive NPV, and a good project is rejected.",
+     "The alternative is residual income: capital times its cost is charged against profit, so any project above the cost raises residual income and is accepted.",
+     "Add the profitability index for ranking under capital rationing, and judge the decision on total value rather than the unit average."
+    ]
+   },
+   {
+    "q": "How do you appraise a machine purchase with numbers? State the steps.",
+    "a": [
+     "Identify only relevant cash flows: the cost now, the cash saving later, the tax effect of depreciation and any terminal disposal, excluding sunk and apportioned costs.",
+     "Discount at a risk-reflecting rate, the weighted average cost of capital, and compute NPV, the profitability index and payback.",
+     "Test sensitivity to a lower flow, a shorter life and a higher discount rate, and state the decision rule: accept if NPV stays positive in the acceptable worst case."
+    ]
+   }
+  ]
  }
 }

@@ -673,7 +673,24 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "لماذا تختلف طرق التقييم؟ وكيف تقدم نتيجة موثوقة؟",
+    "a": [
+     "كل طريقة تقيس مصدر قيمة مختلفًا: التدفق المخصوم يقيس المستقبل، والمضاعف يقيس ما دفعه السوق لمشابه، وصافي الأصول يقيس الأساس المادي.",
+     "والفروق تعكس النمو والمخاطرة وجودة الأرباح، لا خطأً في الحساب.",
+     "النتيجة الموثوقة نطاق مع سبب الفارق، وفحص جودة الأرباح، وتحليل حساسية للنمو ومعدل الخصم."
+    ]
+   },
+   {
+    "q": "كيف تدير مخاطر العملة والفوائد في منشأة مقترضة؟",
+    "a": [
+     "تُحدد المخاطرة أولًا: حجم التعرّض ومدة الالتزام، وهل هو تدفق مؤكد أم متوقع.",
+     "يُختار الأداة: مطابقة الإيراد بالمصروف بنفس العملة، أو عقد آجل لتثبيت سعر، أو خيار للحماية مع الاحتفاظ بالمنفعة، أو اتفاقية سعر فائدة.",
+     "يُوثَّق الغرض والمبلغ والمدة، وتُقاس الفاعلية دوريًا، ويُفصح عن الأدوات وأثرها؛ فالتحوط ينقل المخاطرة ولا يخلق ربحًا."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "F3 — Financial Strategy and Valuation",
@@ -972,6 +989,23 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "Why do valuation methods disagree, and how do you present a reliable result?",
+    "a": [
+     "Each method measures a different source of value: discounted cash flow measures the future, a multiple measures what the market paid for peers, and net assets measure the physical base.",
+     "The gaps reflect growth, risk and earnings quality rather than an arithmetic error.",
+     "A reliable result is a range with the reason for the gap, an earnings quality check, and sensitivity to growth and the discount rate."
+    ]
+   },
+   {
+    "q": "How do you manage currency and interest risk in a borrowing organisation?",
+    "a": [
+     "Define the exposure first: its size and duration, and whether the flow is certain or expected.",
+     "Choose the instrument: matching revenue and cost in the same currency, a forward to fix a rate, an option that keeps the upside, or an interest rate agreement.",
+     "Document the purpose, amount and duration, measure effectiveness periodically and disclose the instruments and their effect; hedging transfers risk and creates no profit."
+    ]
+   }
+  ]
  }
 }

@@ -640,7 +640,24 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "كيف تمنع أن يتحسن مؤشر الأداء ويسوء السلوك؟",
+    "a": [
+     "تُقرن كل مؤشر بمؤشر مضاد: الحجم مع الجودة، والإيراد مع هامش التحصيل، والتكلفة مع مستوى الخدمة.",
+     "تُراجع الحوافز دوريًا: هل تدفع المكافأة سلوكًا نريده فعلًا أم تسمح بتحقيق الرقم بطرق ضارة؟",
+     "يُضاف تقييم نوعي من العميل الداخلي أو الخارجي، وتُعالج الانحرافات بالتدريب لا بالعقاب وحده."
+    ]
+   },
+   {
+    "q": "مشروع صافي قيمته الحالية موجب لكن فترة استرداده طويلة: كيف تقرر؟",
+    "a": [
+     "تُفحص الحساسية: ماذا يحدث للصافي لو انخفض التدفق ١٠٪ أو ٢٠٪ أو تأخر سنة؟",
+     "تُفحص السيولة: هل تستطيع المنشأة تمويل الفترة الطويلة دون ضغط نقدي؟",
+     "تُقارن البدائل بمؤشر الربحية، ويُختار المشروع الذي يعطي أفضل قيمة لكل وحدة مخاطرة لا أعلى صافي مطلق."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "E2 — Managing Performance",
@@ -930,6 +947,23 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "How do you stop a performance measure improving while behaviour worsens?",
+    "a": [
+     "Pair every measure with a counter-measure: volume with quality, revenue with collection margin, cost with service level.",
+     "Review incentives periodically: does the bonus reward the behaviour we want, or allow the number to be hit in a damaging way?",
+     "Add qualitative feedback from internal or external customers, and fix deviations with training rather than punishment alone."
+    ]
+   },
+   {
+    "q": "A project has positive NPV but a long payback: how do you decide?",
+    "a": [
+     "Test sensitivity: what happens to NPV if the flow falls 10% or 20% or arrives a year late?",
+     "Test liquidity: can the organisation fund the long period without cash pressure?",
+     "Compare alternatives on the profitability index, and choose the project giving the best value per unit of risk rather than the highest absolute NPV."
+    ]
+   }
+  ]
  }
 }

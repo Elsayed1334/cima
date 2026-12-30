@@ -672,7 +672,24 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "كيف تحوّل سجل مخاطر من قائمة وصفية إلى أداة قرار؟",
+    "a": [
+     "كل خطر له مالك، واحتمال رقمي، وأثر مالي، وخسارة متوقعة، ومؤشر إنذار مبكر.",
+     "تُرتَّب المخاطر بالخسارة المتوقعة لا بالإحساس، وتُقارن بشهية المخاطرة المعلنة.",
+     "كل معالجة تُقيَّم بجدوى: تكلفة الضابط مقابل الوفر في الخسارة المتوقعة، والقرار يُكتب ويُراجع دوريًا."
+    ]
+   },
+   {
+    "q": "ما الضوابط التي تقلل خطر الاحتيال في المدفوعات؟",
+    "a": [
+     "فصل بين المهام: من يعتمد الدفع لا يدخله ولا يسجل القيد ولا يطابق البنك.",
+     "حدود صلاحيات وتوقيعان فوق مبلغ محدد، ومطابقة بنكية مستقلة، وتأكيد شفهي لقوائم الموردين عند أي تغيير في بيانات الحساب.",
+     "مصادقة متعددة على نظام الدفع، وتنبيهات على أي مستفيد جديد، ومراجعة سريعة للانحرافات مع اختبار عينة دوري."
+    ]
+   }
+  ]
  },
  "en": {
   "title": "P3 — Risk Management",
@@ -970,6 +987,23 @@
     ]
    }
   ],
-  "essay": []
+  "essay": [
+   {
+    "q": "How do you turn a risk register from a descriptive list into a decision tool?",
+    "a": [
+     "Every risk has an owner, a numeric probability, a financial impact, an expected loss and an early warning indicator.",
+     "Risks are ranked by expected loss rather than by feeling, and compared with the stated risk appetite.",
+     "Each treatment is tested for value: control cost against the reduction in expected loss, and the decision is written and reviewed periodically."
+    ]
+   },
+   {
+    "q": "Which controls reduce payment fraud risk?",
+    "a": [
+     "Segregation of duties: whoever approves a payment does not enter it, record it or reconcile the bank.",
+     "Authority limits with dual sign-off above a threshold, an independent bank reconciliation, and verbal confirmation of supplier details on any change of account.",
+     "Multi-factor authentication on the payment system, alerts on any new payee, and prompt review of exceptions with periodic sample testing."
+    ]
+   }
+  ]
  }
 }
