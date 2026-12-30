@@ -1,0 +1,1049 @@
+{
+ "slug": "ba1",
+ "crumb_ar": "إتقان CIMA · شهادة الأعمال · BA1",
+ "crumb_en": "Itqan CIMA · Certificate · BA1",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA1 هي المادة الأولى في شهادة الأعمال، وهي الاقتصاد الذي يفسر بيئة العمل: لماذا ترتفع الأسعار، ولماذا يتغير الطلب على منتجك، وكيف تؤثر قرارات الحكومة والبنك المركزي في شركتك. والامتحان لا يطلب حفظ نظريات بل تطبيقها على موقف: تغيّر سعر، تغيّر دخل، تغيّر سعر صرف."
+    },
+    {
+     "type": "p",
+     "t": "والمنهج مقسم رسميًا بأربعة أوزان: اقتصاد كلي ٢٥٪، اقتصاد جزئي ٣٠٪، السياق المعلوماتي ٢٠٪، والسياق المالي ٢٥٪. والاقتصاد الجزئي هو الأكبر وزنًا لأنه الأقرب لقرار الشركة: الطلب والعرض والمرونة والتكلفة وهيكل السوق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA1 is the first subject of the Certificate in Business Accounting, and it is the economics that explains the business environment: why prices rise, why demand for your product shifts, and how government and central bank decisions reach your company. The exam does not ask you to recite theory but to apply it to a situation: a price change, an income change, an exchange rate change."
+    },
+    {
+     "type": "p",
+     "t": "The syllabus is weighted officially into four parts: macroeconomics 25%, microeconomics 30%, the informational context of business 20% and the financial context 25%. Microeconomics carries the largest weight because it sits closest to the firm decision: demand, supply, elasticity, cost and market structure."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) الاقتصاد الكلي (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الناتج المحلي الإجمالي يقيس قيمة ما أُنتج داخل البلد في فترة، ويُقاس بالإنفاق (استهلاك + استثمار + إنفاق حكومي + صافي الصادرات). والنمو والتضخم والبطالة ثلاثة مؤشرات تتحرك معًا في دورة اقتصادية: توسع ثم ذروة ثم انكماش ثم انتعاش. والسياسة المالية أداة الحكومة (إنفاق وضرائب)، والسياسة النقدية أداة البنك المركزي (سعر الفائدة وعرض النقد). ورفع سعر الفائدة يخفض الاستثمار والاستهلاك ويُبطئ التضخم ويقوّي العملة عادةً."
+    },
+    {
+     "type": "h",
+     "t": "ب) الاقتصاد الجزئي (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الطلب علاقة عكسية بين السعر والكمية، والعرض علاقة طردية، والتوازن عند تقاطعهما. والمرونة تقيس حساسية الكمية للسعر: طلب مرن (أكبر من ١) يعني أن رفع السعر يخفض الإيراد، وطلب غير مرن (أقل من ١) يعني أن رفعه يزيده. والمنافسة الكاملة كثيرة البائعين بمنتج متماثل وسعر واحد، والاحتكار بائع واحد وقدرة على التسعير، والمنافسة الاحتكارية تمييز بالمنتج، والقلة القليلة من البائعين تعتمد على سلوك بعضها."
+    },
+    {
+     "type": "h",
+     "t": "ج) السياق المعلوماتي للأعمال (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "القرار يحتاج بيانات: مصادر داخلية (محاسبة، تشغيل) وخارجية (إحصاءات رسمية، تقارير قطاع، أسعار سوق). والمعلومات الجيدة تُحكم بثلاثة معايير: الملاءمة للقرار، والموثوقية، والتوقيت. وتحليل الاتجاه يفرق بين الاتجاه طويل الأجل والتقلب الموسمي والحركة العشوائية، والخلط بينها ينتج تنبؤًا خاطئًا."
+    },
+    {
+     "type": "h",
+     "t": "د) السياق المالي للأعمال (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الشركة تحتاج تمويلًا قصير الأجل (رأس مال عامل) وطويل الأجل (استثمار)، ومصادره: أرباح محتجزة، قروض بنكية، سندات، إصدار أسهم. وتكلفة التمويل تُقاس بالعائد المطلوب من كل مصدر، وأسعار الفائدة وسعر الصرف يحددان تكلفة الاقتراض المحلي والأجنبي. وارتفاع سعر الصرف المحلي يخفض تكلفة الاستيراد ويرفع صعوبة التصدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Macroeconomics (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Gross domestic product measures the value produced inside a country in a period, computed by expenditure (consumption plus investment plus government spending plus net exports). Growth, inflation and unemployment move together through a business cycle: expansion, peak, contraction, recovery. Fiscal policy is the government tool (spending and taxes) and monetary policy the central bank tool (interest rate and money supply). Raising the interest rate lowers investment and consumption, slows inflation and usually strengthens the currency."
+    },
+    {
+     "type": "h",
+     "t": "B) Microeconomics (30%)"
+    },
+    {
+     "type": "p",
+     "t": "Demand is an inverse relation between price and quantity, supply is direct, and equilibrium sits at their crossing. Elasticity measures how quantity responds to price: elastic demand (above 1) means a price rise lowers revenue, while inelastic demand (below 1) means a rise increases it. Perfect competition has many sellers of an identical product at one price, monopoly has one seller with pricing power, monopolistic competition differentiates the product, and oligopoly has a few sellers watching each other."
+    },
+    {
+     "type": "h",
+     "t": "C) The informational context of business (20%)"
+    },
+    {
+     "type": "p",
+     "t": "A decision needs data: internal sources such as accounting and operations, and external ones such as official statistics, sector reports and market prices. Good information is judged by three tests: relevance to the decision, reliability and timeliness. Trend analysis separates the long-term trend from seasonal movement and random noise, and confusing them produces a wrong forecast."
+    },
+    {
+     "type": "h",
+     "t": "D) The financial context of business (25%)"
+    },
+    {
+     "type": "p",
+     "t": "A company needs short-term finance for working capital and long-term finance for investment, from retained earnings, bank loans, bonds and share issues. The cost of finance is the return each source demands, and interest rates and exchange rates set the cost of local and foreign borrowing. A stronger domestic currency lowers import cost and makes exporting harder."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، هذه المادة تظهر في قرارات يومية: هل نرفع السعر؟ هل نستورد الآن أم بعد انخفاض العملة؟ هل نتمول بأصل أم بقرض؟ والأداة المشتركة هي السؤال «ما الذي يتغير في الطلب والتكلفة والتمويل؟» قبل أي رقم."
+    },
+    {
+     "type": "p",
+     "t": "والجانب المعلوماتي هو الأكثر إهمالًا: قرار مبني على بيانات غير موثوقة أو متأخرة أسوأ من قرار مبني على تقدير واضح الفروض. ولذلك يُسأل الطالب عن مصدر البيانات ومدى ملاءمتها لا عن حفظ رقم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice this subject shows up in daily decisions: do we raise the price, do we import now or after the currency falls, do we fund with an asset or a loan? The shared tool is asking what changes in demand, cost and finance before any number."
+    },
+    {
+     "type": "p",
+     "t": "The informational side is the most neglected: a decision on unreliable or late data is worse than one built on clearly stated assumptions, which is why the exam asks about the source and relevance of data rather than the recall of a figure."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "منتج سعره ٢٠ والكمية المطلوبة ١٬٠٠٠ وحدة شهريًا. خُفّض السعر إلى ١٨ فزادت الكمية إلى ١٬١٥٠."
+    },
+    {
+     "type": "calc",
+     "title": "المرونة وأثرها على الإيراد",
+     "lines": [
+      [
+       "نسبة تغير الكمية = (١٬١٥٠ − ١٬٠٠٠) ÷ ١٬٠٠٠",
+       "١٥٪"
+      ],
+      [
+       "نسبة تغير السعر = (١٨ − ٢٠) ÷ ٢٠",
+       "(١٠٪)"
+      ],
+      [
+       "المرونة = ١٥٪ ÷ ١٠٪",
+       "١٫٥ (طلب مرن)"
+      ],
+      [
+       "الإيراد قبل = ١٬٠٠٠ × ٢٠",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "الإيراد بعد = ١٬١٥٠ × ١٨",
+       "٢٠٬٧٠٠"
+      ],
+      [
+       "الزيادة في الإيراد",
+       "٧٠٠ (٣٫٥٪)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المضاعف والسياسة المالية",
+     "lines": [
+      [
+       "الميل الحدي للاستهلاك ٠٫٨",
+       "المضاعف = ١ ÷ (١ − ٠٫٨) = ٥"
+      ],
+      [
+       "إنفاق حكومي إضافي ١٠٠٬٠٠٠",
+       "أثر متوقع على الناتج = ٥٠٠٬٠٠٠"
+      ],
+      [
+       "لو ارتفع الميل إلى ٠٫٩",
+       "المضاعف = ١٠ والأثر ١٬٠٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: لأن الطلب مرن، خفض السعر رفع الإيراد — وهذا قرار تسعير يمكن اتخاذه بالأرقام لا بالإحساس. والمضاعف يفسر لماذا يكون أثر الإنفاق الحكومي أكبر من المبلغ نفسه، ولماذا يكون الأثر أكبر كلما زاد الميل للاستهلاك. والتحذير: المرونة تُقاس على مدى زمني؛ في المدى القصير قد يكون الطلب غير مرن لأن العملاء لا يجدون بديلًا سريعًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A product priced 20 sells 1,000 units a month. The price was cut to 18 and quantity rose to 1,150."
+    },
+    {
+     "type": "calc",
+     "title": "Elasticity and its effect on revenue",
+     "lines": [
+      [
+       "Quantity change = (1,150 - 1,000) / 1,000",
+       "15%"
+      ],
+      [
+       "Price change = (18 - 20) / 20",
+       "(10%)"
+      ],
+      [
+       "Elasticity = 15% / 10%",
+       "1.5 (elastic demand)"
+      ],
+      [
+       "Revenue before = 1,000 x 20",
+       "20,000"
+      ],
+      [
+       "Revenue after = 1,150 x 18",
+       "20,700"
+      ],
+      [
+       "Increase in revenue",
+       "700 (3.5%)"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The multiplier and fiscal policy",
+     "lines": [
+      [
+       "Marginal propensity to consume 0.8",
+       "Multiplier = 1 / (1 - 0.8) = 5"
+      ],
+      [
+       "Extra government spending 100,000",
+       "Expected effect on output = 500,000"
+      ],
+      [
+       "If the propensity rose to 0.9",
+       "Multiplier 10 and effect 1,000,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: because demand is elastic, cutting the price raised revenue, which makes pricing a decision for numbers rather than instinct. The multiplier explains why the effect of government spending exceeds the amount itself, and why the effect grows with the propensity to consume. The warning: elasticity is measured over a time span, and in the short run demand may be inelastic because customers cannot switch quickly."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "المرونة = نسبة تغير الكمية ÷ نسبة تغير السعر؛ أكبر من ١ مرن، وأقل من ١ غير مرن.",
+      "الطلب المرن: خفض السعر يرفع الإيراد. غير المرن: رفع السعر يرفع الإيراد.",
+      "المضاعف = ١ ÷ (١ − الميل الحدي للاستهلاك).",
+      "رفع سعر الفائدة يخفض الاستثمار ويبطئ التضخم ويقوّي العملة عادةً.",
+      "الدورة الاقتصادية: توسع ← ذروة ← انكماش ← انتعاش، ولكل مرحلة أثر مختلف على الطلب.",
+      "خطأ شائع: خلط التضخم بارتفاع سعر منتج واحد؛ التضخم ارتفاع مستمر في المستوى العام.",
+      "خطأ شائع: قراءة زيادة المبيعات دليلًا على نجاح السعر دون حساب المرونة والإيراد.",
+      "خطأ شائع: استخدام بيانات متأخرة أو غير موثوقة كأنها حقائق."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Elasticity = percentage change in quantity / percentage change in price; above 1 is elastic, below 1 inelastic.",
+      "Elastic demand: a price cut raises revenue. Inelastic: a price rise raises it.",
+      "Multiplier = 1 / (1 - marginal propensity to consume).",
+      "Raising the interest rate lowers investment, slows inflation and usually strengthens the currency.",
+      "The business cycle runs expansion, peak, contraction, recovery, and each stage hits demand differently.",
+      "Common error: confusing inflation with a single product price rise; inflation is a sustained rise in the general level.",
+      "Common error: reading higher sales as proof the price worked without computing elasticity and revenue.",
+      "Common error: treating late or unreliable data as fact."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "BA1 تعطي عدسة الاقتصاد للقرار: الاقتصاد الكلي يفسر البيئة، والجزئي يفسر الطلب والتكلفة والسوق، والسياق المعلوماتي يحكم جودة البيانات، والسياق المالي يحدد تكلفة التمويل. والقاعدة الجامعة: كل رقم اقتصادي يُستخدم بقيده الزمني وفروضه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "BA1 gives the economic lens for decisions: macroeconomics explains the environment, microeconomics explains demand, cost and market, the informational context judges data quality, and the financial context sets the cost of finance. The governing rule: every economic number is used with its time frame and its assumptions."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "الناتج المحلي بالإنفاق",
+       "الاستهلاك + الاستثمار + الإنفاق الحكومي + صافي الصادرات",
+       "قياس النشاط"
+      ],
+      [
+       "مرونة الطلب السعرية",
+       "(Δ الكمية ÷ الكمية) ÷ (Δ السعر ÷ السعر)",
+       "قرار التسعير"
+      ],
+      [
+       "الإيراد الكلي",
+       "السعر × الكمية",
+       "أثر تغير السعر"
+      ],
+      [
+       "المضاعف",
+       "١ ÷ (١ − الميل الحدي للاستهلاك)",
+       "أثر الإنفاق"
+      ],
+      [
+       "معدل البطالة",
+       "العاطلون ÷ قوة العمل",
+       "سوق العمل"
+      ],
+      [
+       "سعر الصرف الحقيقي",
+       "الاسمي × (أسعار الخارج ÷ أسعار الداخل)",
+       "تنافسية الصادرات"
+      ]
+     ],
+     "title": "معادلات BA1"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "GDP by expenditure",
+       "Consumption + investment + government spending + net exports",
+       "Activity measure"
+      ],
+      [
+       "Price elasticity of demand",
+       "(% change in quantity) / (% change in price)",
+       "Pricing decisions"
+      ],
+      [
+       "Total revenue",
+       "Price x quantity",
+       "Effect of a price change"
+      ],
+      [
+       "Multiplier",
+       "1 / (1 - marginal propensity to consume)",
+       "Spending effect"
+      ],
+      [
+       "Unemployment rate",
+       "Unemployed / labour force",
+       "Labour market"
+      ],
+      [
+       "Real exchange rate",
+       "Nominal x (foreign prices / domestic prices)",
+       "Export competitiveness"
+      ]
+     ],
+     "title": "BA1 equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "BA1 — أساسيات اقتصاد الأعمال",
+  "sub": "المادة الأولى في شهادة الأعمال بوزن المنهج الرسمي: اقتصاد كلي ٢٥٪، جزئي ٣٠٪، السياق المعلوماتي ٢٠٪، والسياق المالي ٢٥٪ — بشرح عربي وأمثلة محلولة وأسئلة مشروحة.",
+  "tree": [
+   {
+    "t": "اقتصاد كلي",
+    "kids": [
+     "الناتج المحلي",
+     "التضخم والبطالة",
+     "السياسة المالية",
+     "السياسة النقدية",
+     "الدورة الاقتصادية"
+    ]
+   },
+   {
+    "t": "اقتصاد جزئي",
+    "kids": [
+     "الطلب والعرض",
+     "المرونة",
+     "التكلفة",
+     "هياكل السوق"
+    ]
+   },
+   {
+    "t": "السياق المعلوماتي",
+    "kids": [
+     "مصادر البيانات",
+     "تحليل الاتجاه",
+     "التنبؤ"
+    ]
+   },
+   {
+    "t": "السياق المالي",
+    "kids": [
+     "التمويل قصير وطويل الأجل",
+     "أسعار الفائدة",
+     "سعر الصرف"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سعر ٥٠ والكمية ٤٠٠، ثم سعر ٤٥ والكمية ٤٦٠. المرونة (بالقيمة المطلقة):",
+    "opts": [
+     "١٫٥",
+     "٠٫٦٧",
+     "٢",
+     "١"
+    ],
+    "a": 0,
+    "why": "تغير الكمية ١٥٪ وتغير السعر ١٠٪، فالمرونة ١٫٥.",
+    "whyopt": [
+     "صحيح.",
+     "مقلوب النسبة.",
+     "حساب خاطئ.",
+     "ليست ١."
+    ]
+   },
+   {
+    "q": "طلب غير مرن ورفعت الشركة السعر. الإيراد:",
+    "opts": [
+     "يزيد",
+     "يقل",
+     "لا يتغير",
+     "يصبح صفرًا"
+    ],
+    "a": 0,
+    "why": "غير المرن يعني أن الكمية تنخفض بنسبة أقل من رفع السعر فيزيد الإيراد.",
+    "whyopt": [
+     "صحيح.",
+     "هذا حال المرن.",
+     "لا يتغير إلا إذا كانت المرونة ١.",
+     "غير واقعي."
+    ]
+   },
+   {
+    "q": "الميل الحدي للاستهلاك ٠٫٧٥. المضاعف:",
+    "opts": [
+     "٤",
+     "٣",
+     "١٫٣٣",
+     "٧٫٥"
+    ],
+    "a": 0,
+    "why": "١ ÷ (١ − ٠٫٧٥) = ٤.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "مقلوب.",
+     "خطأ."
+    ]
+   },
+   {
+    "q": "رفع البنك المركزي سعر الفائدة يؤدي عادة إلى:",
+    "opts": [
+     "زيادة الاستثمار",
+     "خفض الاستثمار",
+     "زيادة التضخم",
+     "إضعاف العملة"
+    ],
+    "a": 1,
+    "why": "الاقتراض يصبح أغلى فيقل الاستثمار والاستهلاك.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "يُستخدم لكبح التضخم.",
+     "يقوّي العملة عادة."
+    ]
+   },
+   {
+    "q": "السياسة المالية هي أداة:",
+    "opts": [
+     "البنك المركزي في عرض النقد",
+     "الحكومة في الإنفاق والضرائب",
+     "الشركات في التسعير",
+     "البنوك في الفائدة"
+    ],
+    "a": 1,
+    "why": "المالية للحكومة، والنقدية للبنك المركزي.",
+    "whyopt": [
+     "هذه النقدية.",
+     "صحيح.",
+     "ليست سياسة عامة.",
+     "هذه النقدية."
+    ]
+   },
+   {
+    "q": "أي سوق يتميز ببائع واحد وقدرة على التسعير؟",
+    "opts": [
+     "المنافسة الكاملة",
+     "الاحتكار",
+     "المنافسة الاحتكارية",
+     "القلة"
+    ],
+    "a": 1,
+    "why": "الاحتكار بائع واحد بمنتج بلا بديل قريب.",
+    "whyopt": [
+     "بائعون كثر.",
+     "صحيح.",
+     "تمييز منتج وبائعون كثر.",
+     "بائعون قلائل."
+    ]
+   },
+   {
+    "q": "التضخم يعني:",
+    "opts": [
+     "ارتفاع سعر سلعة واحدة",
+     "ارتفاعًا مستمرًا في المستوى العام للأسعار",
+     "انخفاض الطلب",
+     "ارتفاع البطالة"
+    ],
+    "a": 1,
+    "why": "التعريف هو الارتفاع المستمر في المستوى العام لا في سلعة.",
+    "whyopt": [
+     "حالة جزئية.",
+     "صحيح.",
+     "أثر لا تعريف.",
+     "مؤشر آخر."
+    ]
+   },
+   {
+    "q": "أي معيار لا يُستخدم للحكم على جودة المعلومة؟",
+    "opts": [
+     "الملاءمة",
+     "الموثوقية",
+     "التوقيت",
+     "طول التقرير"
+    ],
+    "a": 3,
+    "why": "الطول ليس معيار جودة؛ المعايير الملاءمة والموثوقية والتوقيت.",
+    "whyopt": [
+     "معيار أساسي.",
+     "معيار أساسي.",
+     "معيار أساسي.",
+     "صحيح: ليس معيارًا."
+    ]
+   },
+   {
+    "q": "ارتفاع سعر صرف العملة المحلية يؤثر على المصدّر بـ:",
+    "opts": [
+     "زيادة تنافسية",
+     "انخفاض تنافسية",
+     "لا أثر",
+     "زيادة الطلب الخارجي"
+    ],
+    "a": 1,
+    "why": "المنتج المحلي يصبح أغلى على المشتري الأجنبي.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "يوجد أثر.",
+     "يقل الطلب."
+    ]
+   },
+   {
+    "q": "الحركة الموسمية في البيانات تُفصل عن الاتجاه لـ:",
+    "opts": [
+     "تقليل حجم البيانات",
+     "الحصول على تنبؤ أدق",
+     "إخفاء التقلب",
+     "زيادة التكلفة"
+    ],
+    "a": 1,
+    "why": "الخلط بين الموسمية والاتجاه يعطي تنبؤًا خاطئًا.",
+    "whyopt": [
+     "ليست الهدف.",
+     "صحيح.",
+     "العكس.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "إيراد ٢٠٬٠٠٠ بسعر ٢٠. لو خُفض السعر ١٠٪ والطلب مرن:",
+    "opts": [
+     "يقل الإيراد",
+     "يزيد الإيراد",
+     "يثبت",
+     "يقل الطلب"
+    ],
+    "a": 1,
+    "why": "المرونة تعني أن الكمية تزيد بأكثر من ١٠٪ فيزيد الإيراد.",
+    "whyopt": [
+     "هذا حال غير المرن.",
+     "صحيح.",
+     "لا يثبت مع المرونة.",
+     "الكمية تزيد."
+    ]
+   },
+   {
+    "q": "الانكماش في الدورة الاقتصادية يعني:",
+    "opts": [
+     "نمو متسارع",
+     "تراجع النشاط",
+     "ذروة الطلب",
+     "انتعاشًا"
+    ],
+    "a": 1,
+    "why": "الانكماش تراجع في النشاط والطلب والتوظيف.",
+    "whyopt": [
+     "هذا التوسع.",
+     "صحيح.",
+     "الذروة قبل الانكماش.",
+     "الانتعاش بعده."
+    ]
+   },
+   {
+    "q": "أي مصدر تمويل طويل الأجل؟",
+    "opts": [
+     "السحب على المكشوف",
+     "إصدار سندات",
+     "خصم أوراق",
+     "ائتمان الموردين"
+    ],
+    "a": 1,
+    "why": "السندات تمويل طويل الأجل، والباقي قصير.",
+    "whyopt": [
+     "قصير الأجل.",
+     "صحيح.",
+     "قصير الأجل.",
+     "قصير الأجل."
+    ]
+   },
+   {
+    "q": "في المنافسة الكاملة، السعر يتحدد بـ:",
+    "opts": [
+     "قرار البائع",
+     "تقاطع العرض والطلب في السوق",
+     "الحكومة",
+     "تكلفة أكبر منتج"
+    ],
+    "a": 1,
+    "why": "البائع متلقي للسعر ويحدده السوق.",
+    "whyopt": [
+     "البائع لا يحدد السعر.",
+     "صحيح.",
+     "ليس في المنافسة الكاملة.",
+     "السعر السوقي لا تكلفة فرد."
+    ]
+   },
+   {
+    "q": "بيانات متأخرة ثلاثة أشهر لقرار تسعير سريع:",
+    "opts": [
+     "مناسبة لأنها موثوقة",
+     "غير ملائمة لتوقيتها",
+     "الأفضل المتاح",
+     "لا تُستخدم أبدًا"
+    ],
+    "a": 1,
+    "why": "الموثوقية وحدها لا تكفي؛ الملاءمة الزمنية شرط للقرار السريع.",
+    "whyopt": [
+     "الموثوقية ليست كافية.",
+     "صحيح.",
+     "الأفضل هو الأحدث الملائم.",
+     "تُستخدم مع الحذر."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح كيف تؤثر المرونة السعرية في قرار رفع السعر، مع مثال رقمي.",
+    "a": [
+     "المرونة = نسبة تغير الكمية ÷ نسبة تغير السعر. إذا كانت أكبر من ١ فالطلب مرن وخفض السعر يرفع الإيراد ورفعه يخفضه.",
+     "مثال: سعر ٢٠ وكمية ١٬٠٠٠، خفض إلى ١٨ رفع الكمية إلى ١٬١٥٠، فالمرونة ١٫٥ والإيراد ارتفع من ٢٠٬٠٠٠ إلى ٢٠٬٧٠٠.",
+     "لكن القرار لا يقف عند الإيراد: تُطرح التكلفة المتغيرة للوحدات الإضافية والطاقة المتاحة، وتُراعى المرونة على المدى الأطول."
+    ]
+   },
+   {
+    "q": "اشرح أدوات السياسة المالية والنقدية وأثرها على شركة صناعية.",
+    "a": [
+     "السياسة المالية: إنفاق حكومي وضرائب، وأثرها مباشر على الطلب الكلي وعلى تكلفة الشركة عبر الضرائب.",
+     "السياسة النقدية: سعر الفائدة وعرض النقد، وأثرها على تكلفة الاقتراض وقرارات الاستثمار وسعر الصرف.",
+     "شركة صناعية تخطط لاستثمار: رفع الفائدة يرفع تكلفة التمويل ويؤجل المشروع؛ وتخفيض الضرائب يرفع صافي التدفق ويقدمه."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "BA1 — Fundamentals of Business Economics",
+  "sub": "The first Certificate subject in the official weighting: macroeconomics 25%, microeconomics 30%, the informational context 20% and the financial context 25%, with worked examples and explained questions.",
+  "tree": [
+   {
+    "t": "Macroeconomics",
+    "kids": [
+     "GDP",
+     "Inflation and unemployment",
+     "Fiscal policy",
+     "Monetary policy",
+     "Business cycle"
+    ]
+   },
+   {
+    "t": "Microeconomics",
+    "kids": [
+     "Demand and supply",
+     "Elasticity",
+     "Cost",
+     "Market structures"
+    ]
+   },
+   {
+    "t": "Informational context",
+    "kids": [
+     "Data sources",
+     "Trend analysis",
+     "Forecasting"
+    ]
+   },
+   {
+    "t": "Financial context",
+    "kids": [
+     "Short and long-term finance",
+     "Interest rates",
+     "Exchange rates"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Price 50 with quantity 400, then price 45 with quantity 460. Elasticity (absolute):",
+    "opts": [
+     "1.5",
+     "0.67",
+     "2",
+     "1"
+    ],
+    "a": 0,
+    "why": "Quantity changed 15% and price 10%, so elasticity is 1.5.",
+    "whyopt": [
+     "Correct.",
+     "Inverted.",
+     "Wrong calculation.",
+     "Not 1."
+    ]
+   },
+   {
+    "q": "Demand is inelastic and the company raises the price. Revenue:",
+    "opts": [
+     "Rises",
+     "Falls",
+     "Unchanged",
+     "Becomes zero"
+    ],
+    "a": 0,
+    "why": "Inelastic means quantity falls proportionally less than the price rise, so revenue rises.",
+    "whyopt": [
+     "Correct.",
+     "That is elastic demand.",
+     "Unchanged only at unit elasticity.",
+     "Unrealistic."
+    ]
+   },
+   {
+    "q": "The marginal propensity to consume is 0.75. The multiplier is:",
+    "opts": [
+     "4",
+     "3",
+     "1.33",
+     "7.5"
+    ],
+    "a": 0,
+    "why": "1 / (1 - 0.75) = 4.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Inverted.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "A central bank rate rise usually leads to:",
+    "opts": [
+     "Higher investment",
+     "Lower investment",
+     "Higher inflation",
+     "A weaker currency"
+    ],
+    "a": 1,
+    "why": "Borrowing becomes dearer, so investment and consumption fall.",
+    "whyopt": [
+     "The reverse.",
+     "Correct.",
+     "It is used to curb inflation.",
+     "It usually strengthens the currency."
+    ]
+   },
+   {
+    "q": "Fiscal policy is the tool of:",
+    "opts": [
+     "The central bank over money supply",
+     "The government over spending and taxes",
+     "Companies over pricing",
+     "Banks over interest"
+    ],
+    "a": 1,
+    "why": "Fiscal belongs to government, monetary to the central bank.",
+    "whyopt": [
+     "That is monetary.",
+     "Correct.",
+     "Not public policy.",
+     "That is monetary."
+    ]
+   },
+   {
+    "q": "Which market has one seller with pricing power?",
+    "opts": [
+     "Perfect competition",
+     "Monopoly",
+     "Monopolistic competition",
+     "Oligopoly"
+    ],
+    "a": 1,
+    "why": "A monopoly is a single seller with no close substitute.",
+    "whyopt": [
+     "Many sellers.",
+     "Correct.",
+     "Differentiated products, many sellers.",
+     "A few sellers."
+    ]
+   },
+   {
+    "q": "Inflation means:",
+    "opts": [
+     "One product price rising",
+     "A sustained rise in the general price level",
+     "Falling demand",
+     "Rising unemployment"
+    ],
+    "a": 1,
+    "why": "The definition is a sustained rise in the general level, not in one product.",
+    "whyopt": [
+     "A partial case.",
+     "Correct.",
+     "A consequence, not the definition.",
+     "Another indicator."
+    ]
+   },
+   {
+    "q": "Which is not a test of information quality?",
+    "opts": [
+     "Relevance",
+     "Reliability",
+     "Timeliness",
+     "Report length"
+    ],
+    "a": 3,
+    "why": "Length is not a quality test; the tests are relevance, reliability and timeliness.",
+    "whyopt": [
+     "A core test.",
+     "A core test.",
+     "A core test.",
+     "Correct: not a test."
+    ]
+   },
+   {
+    "q": "A stronger domestic currency affects an exporter by:",
+    "opts": [
+     "Raising competitiveness",
+     "Lowering competitiveness",
+     "No effect",
+     "Raising foreign demand"
+    ],
+    "a": 1,
+    "why": "The domestic product becomes dearer to the foreign buyer.",
+    "whyopt": [
+     "The reverse.",
+     "Correct.",
+     "There is an effect.",
+     "Demand falls."
+    ]
+   },
+   {
+    "q": "Seasonal movement is separated from trend in order to:",
+    "opts": [
+     "Reduce data volume",
+     "Get a more accurate forecast",
+     "Hide volatility",
+     "Increase cost"
+    ],
+    "a": 1,
+    "why": "Confusing seasonality with trend produces a wrong forecast.",
+    "whyopt": [
+     "Not the aim.",
+     "Correct.",
+     "The opposite.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "Revenue is 20,000 at a price of 20. If price falls 10% with elastic demand:",
+    "opts": [
+     "Revenue falls",
+     "Revenue rises",
+     "Revenue is fixed",
+     "Demand falls"
+    ],
+    "a": 1,
+    "why": "Elasticity means quantity rises by more than 10%, so revenue rises.",
+    "whyopt": [
+     "That is inelastic demand.",
+     "Correct.",
+     "It does not stay fixed when elastic.",
+     "Quantity rises."
+    ]
+   },
+   {
+    "q": "Contraction in the business cycle means:",
+    "opts": [
+     "Accelerating growth",
+     "Falling activity",
+     "A demand peak",
+     "A recovery"
+    ],
+    "a": 1,
+    "why": "Contraction is a decline in activity, demand and employment.",
+    "whyopt": [
+     "That is expansion.",
+     "Correct.",
+     "The peak precedes contraction.",
+     "Recovery follows it."
+    ]
+   },
+   {
+    "q": "Which is long-term finance?",
+    "opts": [
+     "Overdraft",
+     "Bond issue",
+     "Bill discounting",
+     "Supplier credit"
+    ],
+    "a": 1,
+    "why": "Bonds are long-term while the others are short-term.",
+    "whyopt": [
+     "Short-term.",
+     "Correct.",
+     "Short-term.",
+     "Short-term."
+    ]
+   },
+   {
+    "q": "In perfect competition the price is set by:",
+    "opts": [
+     "The seller decision",
+     "The crossing of market supply and demand",
+     "The government",
+     "The highest-cost producer cost"
+    ],
+    "a": 1,
+    "why": "The seller is a price taker and the market sets the price.",
+    "whyopt": [
+     "The seller does not set it.",
+     "Correct.",
+     "Not under perfect competition.",
+     "The market price, not an individual cost."
+    ]
+   },
+   {
+    "q": "Data three months old for a fast pricing decision is:",
+    "opts": [
+     "Suitable because it is reliable",
+     "Unsuitable because of its timing",
+     "The best available",
+     "Never used"
+    ],
+    "a": 1,
+    "why": "Reliability alone is not enough; timeliness is required for a fast decision.",
+    "whyopt": [
+     "Reliability is not sufficient.",
+     "Correct.",
+     "The best is the most relevant current data.",
+     "It is used with caution."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain how price elasticity shapes a decision to raise the price, with a numeric example.",
+    "a": [
+     "Elasticity is the percentage change in quantity divided by the percentage change in price. Above 1, demand is elastic: a price cut raises revenue and a rise lowers it.",
+     "Example: price 20 with quantity 1,000, cut to 18 lifting quantity to 1,150, gives elasticity 1.5 and revenue rising from 20,000 to 20,700.",
+     "The decision does not stop at revenue: the variable cost of the extra units and available capacity are deducted, and elasticity over a longer horizon is considered."
+    ]
+   },
+   {
+    "q": "Explain fiscal and monetary policy tools and their effect on a manufacturing company.",
+    "a": [
+     "Fiscal policy means government spending and taxes, affecting aggregate demand directly and company cost through taxes.",
+     "Monetary policy means the interest rate and money supply, affecting borrowing cost, investment decisions and the exchange rate.",
+     "A manufacturer planning an investment sees a rate rise raise the funding cost and delay the project, while a tax cut raises net cash flow and brings it forward."
+    ]
+   }
+  ]
+ }
+}
