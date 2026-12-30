@@ -1170,6 +1170,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "مشروع بقيمة حالية ٨٠٠٬٠٠٠ واستثمار ٦٤٠٬٠٠٠، مؤشر الربحية:",
+    "opts": [
+     "١٫٢٥",
+     "٠٫٨",
+     "١٫٦",
+     "٢٥٪"
+    ],
+    "a": 0,
+    "why": "٨٠٠ ÷ ٦٤٠.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "حساب خاطئ",
+     "ليس المؤشر"
+    ]
+   },
+   {
+    "q": "قرار ترشيد رأس المال يستبعد:",
+    "opts": [
+     "المشروعات ذات المؤشر الأدنى",
+     "الأعلى",
+     "كل المشروعات",
+     "الطويلة فقط"
+    ],
+    "a": 0,
+    "why": "الأدنى أولًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مقياس الوحدة يجب أن يمنع:",
+    "opts": [
+     "التحايل على الرقم",
+     "الربح",
+     "النمو",
+     "الاستثمار"
+    ],
+    "a": 0,
+    "why": "يمنع التحايل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة التكاليف الثابتة مع ثبات المساهمة:",
+    "opts": [
+     "ترفع التعادل",
+     "تخفضه",
+     "لا أثر",
+     "تزيد الربح"
+    ],
+    "a": 0,
+    "why": "تعادل أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بعائد ١٦٪ وتكلفة ١٣٪:",
+    "opts": [
+     "مقبول",
+     "مرفوض",
+     "تعادل",
+     "لا حكم"
+    ],
+    "a": 0,
+    "why": "فوق التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1992,6 +2077,91 @@
      "Inverted",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "A present value of 800,000 on a 640,000 investment gives an index of:",
+    "opts": [
+     "1.25",
+     "0.8",
+     "1.6",
+     "25%"
+    ],
+    "a": 0,
+    "why": "800 / 640.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "Wrong",
+     "Not the index"
+    ]
+   },
+   {
+    "q": "Capital rationing excludes:",
+    "opts": [
+     "The lowest-index projects",
+     "The highest",
+     "All projects",
+     "Long ones only"
+    ],
+    "a": 0,
+    "why": "Lowest index first.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A unit measure should prevent:",
+    "opts": [
+     "Gaming the number",
+     "Profit",
+     "Growth",
+     "Investment"
+    ],
+    "a": 0,
+    "why": "Gaming.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher fixed costs with unchanged contribution:",
+    "opts": [
+     "Raise break-even",
+     "Lower it",
+     "No effect",
+     "Raise profit"
+    ],
+    "a": 0,
+    "why": "Higher break-even.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project returning 16% against a 13% cost is:",
+    "opts": [
+     "Accepted",
+     "Rejected",
+     "Break-even",
+     "No judgement"
+    ],
+    "a": 0,
+    "why": "Above the cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

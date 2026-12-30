@@ -1180,6 +1180,91 @@
      "هذه الخسارة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "إطار المخاطر يُربط بـ:",
+    "opts": [
+     "استراتيجية المنشأة وشهيتها",
+     "المخزون",
+     "الأجور",
+     "الفروع"
+    ],
+    "a": 0,
+    "why": "استراتيجية وشهية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطر سيبراني عالي الأثر:",
+    "opts": [
+     "اختراق نظام الدفع",
+     "تأخر اجتماع",
+     "نقص قرطاسية",
+     "تغير مندوب"
+    ],
+    "a": 0,
+    "why": "اختراق الدفع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على التغييرات في النظام المالي تمنع:",
+    "opts": [
+     "تعديلات غير مصرح بها",
+     "التدريب",
+     "الاجتماعات",
+     "الترقية"
+    ],
+    "a": 0,
+    "why": "تعديلات غير مصرح بها.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة عالية الاحتمال منخفضة الأثر تُدار بـ:",
+    "opts": [
+     "إجراءات تشغيلية روتينية",
+     "خطة استمرارية",
+     "نقل كامل",
+     "تجاهل"
+    ],
+    "a": 0,
+    "why": "إجراءات روتينية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خسارة متوقعة ٤٠٠٬٠٠٠ وضابط بـ٥٠٬٠٠٠ يخفضها للنصف، الوفر الصافي:",
+    "opts": [
+     "١٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٣٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ − ٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه التكلفة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2003,6 +2088,91 @@
      "Correct",
      "Before cost",
      "That is the loss",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The risk framework is tied to:",
+    "opts": [
+     "The strategy and risk appetite",
+     "Inventory",
+     "Wages",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "Strategy and appetite.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A high-impact cyber risk is:",
+    "opts": [
+     "A payment system breach",
+     "A delayed meeting",
+     "Missing stationery",
+     "A new sales rep"
+    ],
+    "a": 0,
+    "why": "Payment breach.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Change control over the finance system prevents:",
+    "opts": [
+     "Unauthorised changes",
+     "Training",
+     "Meetings",
+     "Promotion"
+    ],
+    "a": 0,
+    "why": "Unauthorised changes.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A high-probability low-impact risk is managed with:",
+    "opts": [
+     "Routine operational procedures",
+     "A continuity plan",
+     "Full transfer",
+     "Neglect"
+    ],
+    "a": 0,
+    "why": "Routine procedures.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 400,000 and a 50,000 control halving it give a net saving of:",
+    "opts": [
+     "150,000",
+     "200,000",
+     "50,000",
+     "350,000"
+    ],
+    "a": 0,
+    "why": "200,000 - 50,000.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the cost",
      "Wrong"
     ]
    }

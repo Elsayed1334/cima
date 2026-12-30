@@ -1328,6 +1328,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قرار الاستعانة بمصدر خارجي يفشل غالبًا بسبب:",
+    "opts": [
+     "إهمال التكاليف المخفية والجودة",
+     "ارتفاع السعر فقط",
+     "قلة الموردين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "تكاليف مخفية وجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة المرنة تُعدّل:",
+    "opts": [
+     "التكاليف المتغيرة والإيراد بالحجم الفعلي",
+     "التكاليف الثابتة",
+     "الأسعار التاريخية",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "تُعدّل بالحجم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الفرصة البديلة تُهمل خطأً في:",
+    "opts": [
+     "قرارات استخدام الطاقة",
+     "الموازنة",
+     "التقارير الخارجية",
+     "الجرد"
+    ],
+    "a": 0,
+    "why": "تُهمل في القرارات خطأ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف إجمالي سالب في المواد يعني:",
+    "opts": [
+     "تكلفة أعلى من المعيار",
+     "أقل",
+     "تعادل",
+     "زيادة إيراد"
+    ],
+    "a": 0,
+    "why": "تكلفة أعلى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٤٥٠٬٠٠٠ وتكلفة متغيرة ٢٧٠٬٠٠٠ وثابتة ١٥٠٬٠٠٠، الربح:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٨٠٬٠٠٠ − ١٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2165,6 +2250,91 @@
      "Correct",
      "Wrong",
      "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Outsourcing usually fails because of:",
+    "opts": [
+     "Ignoring hidden costs and quality",
+     "Price alone",
+     "Few suppliers",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Hidden costs and quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A flexible budget adjusts:",
+    "opts": [
+     "Variable costs and revenue to actual volume",
+     "Fixed costs",
+     "Historical prices",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Adjusts to actual volume.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Opportunity cost is wrongly ignored in:",
+    "opts": [
+     "Capacity use decisions",
+     "Budgeting",
+     "External reports",
+     "Stock counts"
+    ],
+    "a": 0,
+    "why": "Capacity decisions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An adverse total material variance means:",
+    "opts": [
+     "Cost above standard",
+     "Below",
+     "Break-even",
+     "Higher revenue"
+    ],
+    "a": 0,
+    "why": "Above standard.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 450,000, variable cost 270,000 and fixed cost 150,000 give profit of:",
+    "opts": [
+     "30,000",
+     "180,000",
+     "150,000",
+     "60,000"
+    ],
+    "a": 0,
+    "why": "180,000 - 150,000.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed cost",
      "Wrong"
     ]
    }
