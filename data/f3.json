@@ -1011,6 +1011,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قيمة نهائية تعتمد على نمو دائم تفوق معدل الخصم:",
+    "opts": [
+     "غير صحيحة رياضيًا",
+     "صحيحة",
+     "متحفظة",
+     "مطلوبة"
+    ],
+    "a": 0,
+    "why": "النمو يجب أن يقل عن الخصم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "توزيع أرباح كبير مع دين مرتفع:",
+    "opts": [
+     "يزيد المخاطرة",
+     "يخفضها",
+     "لا أثر",
+     "يزيد النقد"
+    ],
+    "a": 0,
+    "why": "يزيد المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصدر تمويل يحفظ الملكية:",
+    "opts": [
+     "الدين",
+     "إصدار أسهم",
+     "بيع حصة",
+     "اكتتاب"
+    ],
+    "a": 0,
+    "why": "الدين لا يميع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مضاعف مرتفع مقارنة بالقطاع قد يعني:",
+    "opts": [
+     "تقييمًا مبالغًا فيه",
+     "قيمة مضافة",
+     "كفاءة",
+     "سيولة"
+    ],
+    "a": 0,
+    "why": "مبالغة في التقييم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٠٠٬٠٠٠ تدفق و١٠٪ خصم ونمو صفر، القيمة النهائية:",
+    "opts": [
+     "٢٬٠٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠",
+     "٢٬٢٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ ÷ ٠٫١.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1669,6 +1754,91 @@
     ],
     "a": 0,
     "why": "6 / 0.5.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A terminal value assuming perpetual growth above the discount rate is:",
+    "opts": [
+     "Mathematically invalid",
+     "Valid",
+     "Conservative",
+     "Required"
+    ],
+    "a": 0,
+    "why": "Growth must be below the rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A large dividend with high debt:",
+    "opts": [
+     "Raises risk",
+     "Lowers it",
+     "No effect",
+     "Raises cash"
+    ],
+    "a": 0,
+    "why": "Raises risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A funding source that preserves ownership is:",
+    "opts": [
+     "Debt",
+     "A share issue",
+     "Selling a stake",
+     "A rights issue"
+    ],
+    "a": 0,
+    "why": "Debt does not dilute.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A multiple above the sector may indicate:",
+    "opts": [
+     "Overvaluation",
+     "Added value",
+     "Efficiency",
+     "Liquidity"
+    ],
+    "a": 0,
+    "why": "Overvaluation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 200,000 flow, a 10% rate and zero growth give a terminal value of:",
+    "opts": [
+     "2,000,000",
+     "1,800,000",
+     "2,200,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "200,000 / 0.1.",
     "whyopt": [
      "Correct",
      "Wrong",

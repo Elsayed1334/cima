@@ -1134,6 +1134,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "مخصص الديون المشكوك فيها يُعرض كـ:",
+    "opts": [
+     "خصم من المدينين",
+     "التزام",
+     "إيراد",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "خصم من الأصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "شراء أصل بالتقسيط طويل الأجل يُظهر:",
+    "opts": [
+     "أصلًا والتزامًا",
+     "مصروفًا فقط",
+     "إيرادًا",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "أصل والتزام.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة رأس المال النقدي تؤثر على:",
+    "opts": [
+     "النقد وحقوق الملكية",
+     "الإيراد",
+     "المصروف",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "نقد وحقوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن الأحداث اللاحقة للميزانية يخدم:",
+    "opts": [
+     "مصداقية القوائم",
+     "خفض الضريبة",
+     "زيادة الإيراد",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "مصداقية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تدفق تشغيلي سالب مع ربح موجب يعني:",
+    "opts": [
+     "مشكلة في التحصيل أو المخزون",
+     "نجاحًا",
+     "خطأً محاسبيًا دائمًا",
+     "زيادة نقد"
+    ],
+    "a": 0,
+    "why": "تحصيل أو مخزون.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1782,6 +1867,91 @@
      "That is the cost share",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "The doubtful debt allowance is shown as:",
+    "opts": [
+     "A deduction from receivables",
+     "A liability",
+     "Revenue",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "A deduction from the asset.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Buying an asset on long-term credit shows:",
+    "opts": [
+     "An asset and a liability",
+     "An expense only",
+     "Revenue",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Asset and liability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A cash share issue affects:",
+    "opts": [
+     "Cash and equity",
+     "Revenue",
+     "Expense",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Cash and equity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Disclosing post-balance-sheet events serves:",
+    "opts": [
+     "Statement reliability",
+     "Lower tax",
+     "Higher revenue",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Reliability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Negative operating cash flow with positive profit means:",
+    "opts": [
+     "A collection or inventory problem",
+     "Success",
+     "Always an accounting error",
+     "More cash"
+    ],
+    "a": 0,
+    "why": "Collection or inventory.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

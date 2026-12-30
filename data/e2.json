@@ -978,6 +978,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تقييم الفريق يجب أن يكون:",
+    "opts": [
+     "دوري وموثق",
+     "سنويًا فقط",
+     "شفهيًا",
+     "سريًا"
+    ],
+    "a": 0,
+    "why": "دوري وموثق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا راعي إداري:",
+    "opts": [
+     "يفقد الدعم والقرار",
+     "ينجح أسرع",
+     "لا يتأثر",
+     "يقل خطره"
+    ],
+    "a": 0,
+    "why": "يفقد الدعم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج العمل الذي يعتمد على عميل واحد:",
+    "opts": [
+     "مخاطرة تركيز",
+     "قوة",
+     "استقرار",
+     "كفاءة"
+    ],
+    "a": 0,
+    "why": "مخاطرة تركيز.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت ساعات التدريب بلا تحسن أداء:",
+    "opts": [
+     "لا قيمة مضافة",
+     "قيمة عالية",
+     "كفاءة",
+     "جودة"
+    ],
+    "a": 0,
+    "why": "تدريب بلا أثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل طريقة لإدارة مقاومة التغيير:",
+    "opts": [
+     "إشراك المتأثرين مبكرًا",
+     "فرض القرار",
+     "تجاهل المقاومة",
+     "تأجيل"
+    ],
+    "a": 0,
+    "why": "إشراك مبكر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1619,6 +1704,91 @@
     ],
     "a": 0,
     "why": "High retention.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Team appraisal should be:",
+    "opts": [
+     "Periodic and documented",
+     "Annual only",
+     "Verbal",
+     "Secret"
+    ],
+    "a": 0,
+    "why": "Periodic and documented.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with no executive sponsor:",
+    "opts": [
+     "Loses support and decisions",
+     "Succeeds faster",
+     "Is unaffected",
+     "Carries less risk"
+    ],
+    "a": 0,
+    "why": "Loses support.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A business model dependent on one customer carries:",
+    "opts": [
+     "Concentration risk",
+     "Strength",
+     "Stability",
+     "Efficiency"
+    ],
+    "a": 0,
+    "why": "Concentration risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If training hours rise with no performance gain:",
+    "opts": [
+     "There is no added value",
+     "High value",
+     "Efficiency",
+     "Quality"
+    ],
+    "a": 0,
+    "why": "Training with no effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best way to manage resistance to change is:",
+    "opts": [
+     "Involving those affected early",
+     "Imposing the decision",
+     "Ignoring resistance",
+     "Delay"
+    ],
+    "a": 0,
+    "why": "Early involvement.",
     "whyopt": [
      "Correct",
      "No",

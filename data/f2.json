@@ -1033,6 +1033,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "توحيد السياسات قبل التجميع يمنع:",
+    "opts": [
+     "تضليل المقارنة",
+     "الشهرة",
+     "الأقلية",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "يمنع التضليل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة حقوق الملكية مع ثبات الدين تخفض:",
+    "opts": [
+     "الرفع",
+     "السيولة",
+     "الربح",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "رفع أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاعتراف بالشهرة السلبية يكون كـ:",
+    "opts": [
+     "ربح في قائمة الدخل",
+     "أصل",
+     "التزام",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "ربح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر الائتمان تُدار بـ:",
+    "opts": [
+     "حدود وتقييم عملاء",
+     "زيادة المخزون",
+     "خفض السعر",
+     "زيادة الدين"
+    ],
+    "a": 0,
+    "why": "حدود وتقييم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة المبيعات ٤٥٠٬٠٠٠ ومخزون ٩٠٬٠٠٠، دوران المخزون:",
+    "opts": [
+     "٥ مرات",
+     "٤ مرات",
+     "٦ مرات",
+     "٣ مرات"
+    ],
+    "a": 0,
+    "why": "٤٥٠٬٠٠٠ ÷ ٩٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1692,6 +1777,91 @@
     "whyopt": [
      "Correct",
      "Inverted",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Aligning policies before consolidation prevents:",
+    "opts": [
+     "Misleading comparability",
+     "Goodwill",
+     "Minority",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Misleading comparison.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher equity with unchanged debt lowers:",
+    "opts": [
+     "Gearing",
+     "Liquidity",
+     "Profit",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Lower gearing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Negative goodwill is recognised as:",
+    "opts": [
+     "A gain in profit or loss",
+     "An asset",
+     "A liability",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "A gain.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Credit risk is managed with:",
+    "opts": [
+     "Limits and customer assessment",
+     "More inventory",
+     "A price cut",
+     "More debt"
+    ],
+    "a": 0,
+    "why": "Limits and assessment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cost of sales 450,000 with inventory 90,000 gives inventory turnover of:",
+    "opts": [
+     "5 times",
+     "4 times",
+     "6 times",
+     "3 times"
+    ],
+    "a": 0,
+    "why": "450,000 / 90,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
      "Wrong",
      "Wrong"
     ]

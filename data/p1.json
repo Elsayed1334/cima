@@ -1158,6 +1158,91 @@
      "هذه الثابتة",
      "هذا الهامش"
     ]
+   },
+   {
+    "q": "قرار الاستمرار في منتج خاسر يعتمد على:",
+    "opts": [
+     "مساهمته في التكاليف الثابتة",
+     "الخسارة المحاسبية",
+     "سعر المنافس",
+     "عمر المنتج"
+    ],
+    "a": 0,
+    "why": "مساهمته.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف السعر غير الملائم يُحسب بـ:",
+    "opts": [
+     "(السعر الفعلي − المعياري) × الكمية الفعلية",
+     "فرق الكمية",
+     "فرق الإيراد",
+     "فرق الربح"
+    ],
+    "a": 0,
+    "why": "فرق سعر بالكمية الفعلية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة النقدية الشهرية تفيد في:",
+    "opts": [
+     "تجنب عجز السيولة",
+     "حساب الإهلاك",
+     "تقييم المخزون",
+     "تحديد الضريبة"
+    ],
+    "a": 0,
+    "why": "تجنب العجز.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستعانة بمصدر خارجي يُبرر بـ:",
+    "opts": [
+     "التكلفة المتجنبة والجودة",
+     "السعر فقط",
+     "عدد الموظفين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "تكلفة وجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٦٠٠٬٠٠٠ وهامش مساهمة ٤٠٪ وثابتة ٢٠٠٬٠٠٠، الربح:",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٤٠٬٠٠٠ − ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الثابتة",
+     "هذا الهامش",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1826,6 +1911,91 @@
      "Wrong",
      "That is fixed cost",
      "That is contribution"
+    ]
+   },
+   {
+    "q": "Keeping a loss-making product depends on:",
+    "opts": [
+     "Its contribution to fixed costs",
+     "The accounting loss",
+     "Competitor price",
+     "Product age"
+    ],
+    "a": 0,
+    "why": "Its contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A material price variance is computed as:",
+    "opts": [
+     "(Actual - standard price) x actual quantity",
+     "A quantity difference",
+     "A revenue difference",
+     "A profit difference"
+    ],
+    "a": 0,
+    "why": "Price difference at actual quantity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A monthly cash budget helps to:",
+    "opts": [
+     "Avoid a liquidity shortfall",
+     "Compute depreciation",
+     "Value inventory",
+     "Set tax"
+    ],
+    "a": 0,
+    "why": "Avoid shortfalls.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Outsourcing is justified by:",
+    "opts": [
+     "Avoidable cost and quality",
+     "Price only",
+     "Headcount",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Cost and quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 600,000, a 40% contribution margin and fixed costs 200,000 give profit of:",
+    "opts": [
+     "40,000",
+     "200,000",
+     "240,000",
+     "60,000"
+    ],
+    "a": 0,
+    "why": "240,000 - 200,000.",
+    "whyopt": [
+     "Correct",
+     "That is fixed cost",
+     "That is contribution",
+     "Wrong"
     ]
    }
   ],

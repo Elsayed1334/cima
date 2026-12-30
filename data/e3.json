@@ -1057,6 +1057,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تحليل الفجوة الاستراتيجية يقارن:",
+    "opts": [
+     "الوضع الحالي بالمستهدف",
+     "السعر بالتكلفة",
+     "المخزون بالمبيعات",
+     "النقد بالدين"
+    ],
+    "a": 0,
+    "why": "حالي ومستهدف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الانسحاب من سوق يُبرر بـ:",
+    "opts": [
+     "تآكل القيمة المستقبلية",
+     "انخفاض السعر",
+     "زيادة المنافسة فقط",
+     "رأي"
+    ],
+    "a": 0,
+    "why": "تآكل القيمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "الشراكة الاستراتيجية تفيد في:",
+    "opts": [
+     "الوصول لقدرة ناقصة",
+     "إلغاء المنافسة",
+     "خفض الجودة",
+     "إلغاء العلامة"
+    ],
+    "a": 0,
+    "why": "قدرة ناقصة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو تضاعف عدد المنافسين مع ثبات الطلب:",
+    "opts": [
+     "ضغط على السعر والهامش",
+     "زيادة الهامش",
+     "لا أثر",
+     "انخفاض التكلفة"
+    ],
+    "a": 0,
+    "why": "ضغط على الهامش.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر التبني الرقمي يُقاس بـ:",
+    "opts": [
+     "نسبة الاستخدام الفعلي",
+     "عدد التراخيص",
+     "سعر البرنامج",
+     "اسم المورد"
+    ],
+    "a": 0,
+    "why": "استخدام فعلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1724,6 +1809,91 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Strategic gap analysis compares:",
+    "opts": [
+     "The current position with the target",
+     "Price with cost",
+     "Inventory with sales",
+     "Cash with debt"
+    ],
+    "a": 0,
+    "why": "Current versus target.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A market exit is justified by:",
+    "opts": [
+     "Erosion of future value",
+     "A price fall",
+     "Competition alone",
+     "Opinion"
+    ],
+    "a": 0,
+    "why": "Value erosion.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "A strategic partnership helps to:",
+    "opts": [
+     "Access a missing capability",
+     "Eliminate competition",
+     "Lower quality",
+     "Drop the brand"
+    ],
+    "a": 0,
+    "why": "Access capability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If competitors double with unchanged demand:",
+    "opts": [
+     "Pressure on price and margin",
+     "Higher margin",
+     "No effect",
+     "Lower cost"
+    ],
+    "a": 0,
+    "why": "Margin pressure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Digital adoption is measured by:",
+    "opts": [
+     "Actual usage rate",
+     "Licence count",
+     "Software price",
+     "Supplier name"
+    ],
+    "a": 0,
+    "why": "Actual usage.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

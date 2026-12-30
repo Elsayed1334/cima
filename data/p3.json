@@ -1010,6 +1010,91 @@
      "هذه التكلفة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "سجل المخاطر يُراجع:",
+    "opts": [
+     "دوريًا وبعد أي حادث",
+     "مرة واحدة",
+     "عند الطلب فقط",
+     "لا يُراجع"
+    ],
+    "a": 0,
+    "why": "دوري وبعد الحوادث.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة الاكتشافية مثال:",
+    "opts": [
+     "المطابقة الشهرية",
+     "المصادقة قبل الصرف",
+     "الفصل بين المهام",
+     "الحدود"
+    ],
+    "a": 0,
+    "why": "تكشف بعد الحدوث.",
+    "whyopt": [
+     "صحيح",
+     "هذه وقائية",
+     "هذه وقائية",
+     "هذه وقائية"
+    ]
+   },
+   {
+    "q": "خطر الاعتماد على مورد واحد يُعالج بـ:",
+    "opts": [
+     "مورد بديل أو مخزون أمان",
+     "تجاهل",
+     "تخفيض السعر",
+     "زيادة الطلب"
+    ],
+    "a": 0,
+    "why": "بديل أو مخزون.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة متبقية بعد المعالجة:",
+    "opts": [
+     "تُقبل أو تُعالج أكثر",
+     "تُهمل",
+     "تُلغى",
+     "تُنقل دائمًا"
+    ],
+    "a": 0,
+    "why": "تُقبل أو تُعالج.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو انخفض الاحتمال من ٢٠٪ إلى ٥٪ بأثر ٤ ملايين، الوفر:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٥٪ × ٤ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1663,6 +1748,91 @@
      "Correct",
      "Before cost",
      "That is the cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A risk register is reviewed:",
+    "opts": [
+     "Periodically and after any incident",
+     "Once",
+     "On request only",
+     "Never"
+    ],
+    "a": 0,
+    "why": "Periodically and after incidents.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An example of a detective control is:",
+    "opts": [
+     "Monthly reconciliation",
+     "Authorisation before payment",
+     "Segregation of duties",
+     "Limits"
+    ],
+    "a": 0,
+    "why": "It detects after the event.",
+    "whyopt": [
+     "Correct",
+     "That is preventive",
+     "That is preventive",
+     "That is preventive"
+    ]
+   },
+   {
+    "q": "Single-supplier risk is treated with:",
+    "opts": [
+     "A second source or safety stock",
+     "Ignoring it",
+     "A price cut",
+     "More demand"
+    ],
+    "a": 0,
+    "why": "A second source or buffer.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Residual risk after treatment is:",
+    "opts": [
+     "Accepted or treated further",
+     "Ignored",
+     "Eliminated",
+     "Always transferred"
+    ],
+    "a": 0,
+    "why": "Accepted or treated.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If probability falls from 20% to 5% on a 4 million impact, the saving is:",
+    "opts": [
+     "600,000",
+     "800,000",
+     "200,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "15% x 4 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
      "Wrong"
     ]
    }

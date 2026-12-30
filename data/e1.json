@@ -1085,6 +1085,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "لوحة مؤشرات الإدارة المالية يجب أن تحدث:",
+    "opts": [
+     "بانتظام وبتوقيت محدد",
+     "مرة في السنة",
+     "عند الطلب فقط",
+     "لا تحدث"
+    ],
+    "a": 0,
+    "why": "تحديث منتظم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكامل الأنظمة يقلل:",
+    "opts": [
+     "إعادة إدخال البيانات والأخطاء",
+     "المرونة",
+     "الأمن",
+     "السرعة"
+    ],
+    "a": 0,
+    "why": "إدخال أقل وأخطاء أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خطة استمرارية العمل تعالج:",
+    "opts": [
+     "انقطاع الخدمة",
+     "زيادة الإيراد",
+     "خفض الضريبة",
+     "تسعير المنتج"
+    ],
+    "a": 0,
+    "why": "استمرارية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحول الرقمي الناجح يبدأ بـ:",
+    "opts": [
+     "فهم العملية ثم التقنية",
+     "شراء التقنية",
+     "تغيير الاسم",
+     "خفض الفريق"
+    ],
+    "a": 0,
+    "why": "العملية أولًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قياس عائد الاستثمار التقني يحتاج:",
+    "opts": [
+     "تكلفة كلية ومكسب قابل للقياس",
+     "سعر الأجهزة فقط",
+     "عدد المستخدمين",
+     "اسم المورد"
+    ],
+    "a": 0,
+    "why": "تكلفة ومكسب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1741,6 +1826,91 @@
     ],
     "a": 0,
     "why": "Access rights and a log.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A finance dashboard should be refreshed:",
+    "opts": [
+     "Regularly at a defined interval",
+     "Once a year",
+     "On request only",
+     "Never"
+    ],
+    "a": 0,
+    "why": "Regular refresh.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "System integration reduces:",
+    "opts": [
+     "Re-keying and errors",
+     "Flexibility",
+     "Security",
+     "Speed"
+    ],
+    "a": 0,
+    "why": "Less re-entry and fewer errors.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A business continuity plan addresses:",
+    "opts": [
+     "Service interruption",
+     "Higher revenue",
+     "Lower tax",
+     "Product pricing"
+    ],
+    "a": 0,
+    "why": "Continuity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Successful digital transformation starts with:",
+    "opts": [
+     "Understanding the process, then the technology",
+     "Buying technology",
+     "Renaming",
+     "Cutting the team"
+    ],
+    "a": 0,
+    "why": "Process first.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Measuring technology ROI needs:",
+    "opts": [
+     "Total cost and a measurable benefit",
+     "Device price only",
+     "User count",
+     "Supplier name"
+    ],
+    "a": 0,
+    "why": "Cost and benefit.",
     "whyopt": [
      "Correct",
      "No",

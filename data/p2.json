@@ -1000,6 +1000,91 @@
      "هذه القيمة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "مشروع بعائد داخلي ١٤٪ وتكلفة ١٢٪:",
+    "opts": [
+     "مقبول",
+     "مرفوض",
+     "تعادل",
+     "يُؤجل"
+    ],
+    "a": 0,
+    "why": "العائد الداخلي فوق التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة مخزون بلا زيادة مبيعات تخفض:",
+    "opts": [
+     "دوران المخزون",
+     "التكلفة",
+     "المخاطرة",
+     "الرفع"
+    ],
+    "a": 0,
+    "why": "دوران أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار ترشيد رأس المال يُرتَّب بـ:",
+    "opts": [
+     "مؤشر الربحية",
+     "حجم المشروع",
+     "عمر الأصل",
+     "القسم"
+    ],
+    "a": 0,
+    "why": "مؤشر الربحية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "وحدة ترفض مشروعًا عائده ١٤٪ ومتوسطها ٢٠٪: هذا مثال على:",
+    "opts": [
+     "عيب العائد على الاستثمار",
+     "قرار صحيح",
+     "كفاءة",
+     "رقابة جيدة"
+    ],
+    "a": 0,
+    "why": "عيب المقياس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المخاطرة في قرار استثماري تُقاس بـ:",
+    "opts": [
+     "تقلب التدفق واحتماله",
+     "سعر الأصل",
+     "عمر الأصل",
+     "القسم"
+    ],
+    "a": 0,
+    "why": "تقلب واحتمال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1652,6 +1737,91 @@
      "That is the investment",
      "That is the present value",
      "Wrong"
+    ]
+   },
+   {
+    "q": "A project with a 14% IRR against a 12% cost is:",
+    "opts": [
+     "Accepted",
+     "Rejected",
+     "Break-even",
+     "Deferred"
+    ],
+    "a": 0,
+    "why": "IRR above the cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "More inventory with flat sales lowers:",
+    "opts": [
+     "Inventory turnover",
+     "Cost",
+     "Risk",
+     "Gearing"
+    ],
+    "a": 0,
+    "why": "Turnover.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Capital rationing ranks projects by:",
+    "opts": [
+     "The profitability index",
+     "Project size",
+     "Asset life",
+     "Department"
+    ],
+    "a": 0,
+    "why": "The profitability index.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A unit rejecting a 14% project when its average is 20% is an example of:",
+    "opts": [
+     "The ROI flaw",
+     "A correct decision",
+     "Efficiency",
+     "Good control"
+    ],
+    "a": 0,
+    "why": "The ROI flaw.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Risk in an investment decision is measured by:",
+    "opts": [
+     "Flow variability and probability",
+     "Asset price",
+     "Asset life",
+     "Department"
+    ],
+    "a": 0,
+    "why": "Variability and probability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
