@@ -1077,6 +1077,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في OCS، تحليل قرار إغلاق قسم:",
+    "opts": [
+     "التكاليف المتجنبة والمساهمة",
+     "إجمالي التكلفة",
+     "عدد الموظفين",
+     "عمر القسم"
+    ],
+    "a": 0,
+    "why": "متجنبة ومساهمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الإنتاج ١٠٪ بلا زيادة الطاقة:",
+    "opts": [
+     "قد ترفع التكلفة للوحدة",
+     "تخفضها",
+     "لا أثر",
+     "تحسن الجودة"
+    ],
+    "a": 0,
+    "why": "ضغط على الطاقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة ٢٤٠٬٠٠٠ وتوفير ٦٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٦ سنوات"
+    ],
+    "a": 0,
+    "why": "٢٤٠٬٠٠٠ ÷ ٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل إجابة عن متطلب مقارنة موردين:",
+    "opts": [
+     "جدول معايير ومقارنة صريحة",
+     "وصف كل مورد",
+     "رأي",
+     "سعر فقط"
+    ],
+    "a": 0,
+    "why": "جدول معايير.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الجودة ترتفع مع:",
+    "opts": [
+     "زيادة الفشل الخارجي",
+     "زيادة الوقاية",
+     "التدريب",
+     "الفحص"
+    ],
+    "a": 0,
+    "why": "فشل خارجي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1814,6 +1899,91 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "In the OCS a closure decision needs:",
+    "opts": [
+     "Avoidable costs and contribution",
+     "Total cost",
+     "Headcount",
+     "Department age"
+    ],
+    "a": 0,
+    "why": "Avoidable cost and contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Raising output 10% with no extra capacity:",
+    "opts": [
+     "May raise unit cost",
+     "Lowers it",
+     "No effect",
+     "Improves quality"
+    ],
+    "a": 0,
+    "why": "Capacity strain.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 240,000 cost with a 60,000 annual saving has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "6 years"
+    ],
+    "a": 0,
+    "why": "240,000 / 60,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best answer to a supplier comparison is:",
+    "opts": [
+     "A criteria table with an explicit comparison",
+     "Describing each supplier",
+     "Opinion",
+     "Price only"
+    ],
+    "a": 0,
+    "why": "A criteria table.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cost of quality rises with:",
+    "opts": [
+     "More external failure",
+     "More prevention",
+     "Training",
+     "Inspection"
+    ],
+    "a": 0,
+    "why": "External failure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

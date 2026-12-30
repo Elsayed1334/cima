@@ -1044,6 +1044,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في MCS، أثر تغيير التكلفة على الهامش يُقاس بـ:",
+    "opts": [
+     "الحساب المباشر",
+     "التقدير",
+     "رأي المبيعات",
+     "المقارنة بالمنافس"
+    ],
+    "a": 0,
+    "why": "حساب مباشر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار إعادة هيكلة يحتاج:",
+    "opts": [
+     "تكلفة التغيير والوفر",
+     "عدد الموظفين",
+     "رأي الإدارة",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "تكلفة ووفر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحسين معدل الاحتفاظ بالعملاء يؤثر على:",
+    "opts": [
+     "الإيراد المستقبلي",
+     "التكلفة فقط",
+     "المخزون",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "إيراد مستقبلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مقياس لجودة الإنتاج:",
+    "opts": [
+     "نسبة العيوب",
+     "عدد العاملين",
+     "ساعات العمل",
+     "حجم المصنع"
+    ],
+    "a": 0,
+    "why": "نسبة العيوب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٠٪ خفض في العيوب على تكلفة فشل ٥٠٠٬٠٠٠ يوفر:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٪ × ٥٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "هذه التكلفة"
+    ]
    }
   ],
   "essay": [
@@ -1774,6 +1859,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "In the MCS the margin effect of a cost change is measured by:",
+    "opts": [
+     "Direct calculation",
+     "Estimation",
+     "The sales view",
+     "Competitor comparison"
+    ],
+    "a": 0,
+    "why": "Direct calculation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A restructuring decision needs:",
+    "opts": [
+     "The cost of change and the saving",
+     "Headcount",
+     "Management view",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Cost and saving.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Better customer retention affects:",
+    "opts": [
+     "Future revenue",
+     "Cost only",
+     "Inventory",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Future revenue.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best production quality measure is:",
+    "opts": [
+     "Defect rate",
+     "Worker count",
+     "Labour hours",
+     "Plant size"
+    ],
+    "a": 0,
+    "why": "Defect rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 20% defect reduction on a 500,000 failure cost saves:",
+    "opts": [
+     "100,000",
+     "50,000",
+     "200,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "20% x 500,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "That is the cost"
     ]
    }
   ],

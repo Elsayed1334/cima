@@ -1036,6 +1036,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في SCS، تقييم شراكة استراتيجية يحتاج:",
+    "opts": [
+     "القيمة والمخاطرة والتحكم",
+     "حجم الشريك",
+     "اسمه",
+     "عمره"
+    ],
+    "a": 0,
+    "why": "قيمة ومخاطرة وتحكم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في التقنية يحتاج:",
+    "opts": [
+     "قيمة قابلة للقياس وتبني",
+     "أحدث تقنية",
+     "اسم المورد",
+     "سعر الترخيص"
+    ],
+    "a": 0,
+    "why": "قيمة وتبني.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انخفاض الهامش مع نمو الإيراد يعني:",
+    "opts": [
+     "نمو غير مربح",
+     "كفاءة",
+     "استقرار",
+     "قوة"
+    ],
+    "a": 0,
+    "why": "نمو غير مربح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم ما يُقنع به قرار استراتيجي:",
+    "opts": [
+     "الأرقام والاتساق مع القدرات",
+     "الحماس",
+     "طول العرض",
+     "عدد الشرائح"
+    ],
+    "a": 0,
+    "why": "أرقام واتساق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٪ خفض في التكلفة على ١٥ مليونًا يوفر:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "١٫٥ مليون"
+    ],
+    "a": 0,
+    "why": "٢٪ × ١٥ مليونًا.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1761,6 +1846,91 @@
     ],
     "a": 0,
     "why": "8% x 12 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the SCS a strategic partnership is judged by:",
+    "opts": [
+     "Value, risk and control",
+     "Partner size",
+     "Its name",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Value, risk, control.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A technology investment needs:",
+    "opts": [
+     "Measurable value and adoption",
+     "The newest technology",
+     "Supplier name",
+     "Licence price"
+    ],
+    "a": 0,
+    "why": "Value and adoption.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Falling margin with growing revenue means:",
+    "opts": [
+     "Unprofitable growth",
+     "Efficiency",
+     "Stability",
+     "Strength"
+    ],
+    "a": 0,
+    "why": "Unprofitable growth.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A strategic decision is best justified by:",
+    "opts": [
+     "Numbers and fit with capabilities",
+     "Enthusiasm",
+     "Slide length",
+     "Slide count"
+    ],
+    "a": 0,
+    "why": "Numbers and fit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 2% cost cut on 15 million saves:",
+    "opts": [
+     "300,000",
+     "150,000",
+     "500,000",
+     "1.5 million"
+    ],
+    "a": 0,
+    "why": "2% x 15 million.",
     "whyopt": [
      "Correct",
      "Wrong",
