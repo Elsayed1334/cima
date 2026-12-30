@@ -1118,6 +1118,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تجميع الأقلية يعني:",
+    "opts": [
+     "إظهار حصة غير المسيطرين في حقوق الملكية",
+     "إلغاء حصتهم",
+     "تحويلها لدين",
+     "تجاهلها"
+    ],
+    "a": 0,
+    "why": "حصة في حقوق الملكية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الشهرة دون اختبار اضمحلال:",
+    "opts": [
+     "مخالفة للمعيار",
+     "صحيحة",
+     "مقبولة",
+     "مطلوبة"
+    ],
+    "a": 0,
+    "why": "مخالفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرفع المرتفع مع أرباح متقلبة:",
+    "opts": [
+     "مخاطرة عالية",
+     "استقرار",
+     "سيولة",
+     "كفاءة"
+    ],
+    "a": 0,
+    "why": "مخاطرة عالية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصروف الفائدة يُعرض في:",
+    "opts": [
+     "قائمة الدخل",
+     "الميزانية",
+     "حقوق الملكية",
+     "لا يظهر"
+    ],
+    "a": 0,
+    "why": "قائمة الدخل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أصول متداولة ٣٠٠٬٠٠٠ ومخزون ١٢٠٬٠٠٠ والتزامات متداولة ١٥٠٬٠٠٠، السيولة السريعة:",
+    "opts": [
+     "١٫٢",
+     "٢",
+     "٠٫٨",
+     "١٫٥"
+    ],
+    "a": 0,
+    "why": "(٣٠٠ − ١٢٠) ÷ ١٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه التداول",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1862,6 +1947,91 @@
     "whyopt": [
      "Correct",
      "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Consolidating the minority means:",
+    "opts": [
+     "Showing the non-controlling share in equity",
+     "Eliminating it",
+     "Converting it to debt",
+     "Ignoring it"
+    ],
+    "a": 0,
+    "why": "A share of equity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Not testing goodwill for impairment is:",
+    "opts": [
+     "A breach of the standard",
+     "Correct",
+     "Acceptable",
+     "Required"
+    ],
+    "a": 0,
+    "why": "A breach.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "High gearing with volatile profits means:",
+    "opts": [
+     "High risk",
+     "Stability",
+     "Liquidity",
+     "Efficiency"
+    ],
+    "a": 0,
+    "why": "High risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Interest expense appears in:",
+    "opts": [
+     "Profit or loss",
+     "The position statement",
+     "Equity",
+     "Nowhere"
+    ],
+    "a": 0,
+    "why": "Profit or loss.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Current assets 300,000, inventory 120,000 and current liabilities 150,000 give a quick ratio of:",
+    "opts": [
+     "1.2",
+     "2",
+     "0.8",
+     "1.5"
+    ],
+    "a": 0,
+    "why": "(300 - 120) / 150.",
+    "whyopt": [
+     "Correct",
+     "That is the current ratio",
      "Wrong",
      "Wrong"
     ]

@@ -1096,6 +1096,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تقييم شركة بخسارة مؤقتة:",
+    "opts": [
+     "يُبنى على التدفق المستقبلي",
+     "يُهمل",
+     "يُساوي صفرًا",
+     "يُبنى على الخسارة"
+    ],
+    "a": 0,
+    "why": "تدفق مستقبلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "معدل نمو أعلى من التضخم بكثير ولفترة طويلة:",
+    "opts": [
+     "افتراض متفائل يحتاج تبريرًا",
+     "طبيعي",
+     "متحفظ",
+     "إلزامي"
+    ],
+    "a": 0,
+    "why": "يحتاج تبريرًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحوط بعملة الإيراد يقلل:",
+    "opts": [
+     "مخاطرة الترجمة",
+     "الإيراد",
+     "الربح",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "يقلل المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار توزيعات يُقاس بـ:",
+    "opts": [
+     "أثره على القيمة والسيولة",
+     "شعبية القرار",
+     "عدد المساهمين",
+     "حجم الشركة"
+    ],
+    "a": 0,
+    "why": "قيمة وسيولة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٠ ملايين قيمة و٦٠٠٬٠٠٠ ربح، المضاعف:",
+    "opts": [
+     "١٦٫٧",
+     "١٠",
+     "١٢",
+     "٢٠"
+    ],
+    "a": 0,
+    "why": "١٠ ÷ ٠٫٦.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1839,6 +1924,91 @@
     ],
     "a": 0,
     "why": "200,000 / 0.1.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Valuing a company with a temporary loss relies on:",
+    "opts": [
+     "Future cash flow",
+     "Ignoring it",
+     "Zero",
+     "The loss"
+    ],
+    "a": 0,
+    "why": "Future flow.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A growth rate far above inflation for a long period is:",
+    "opts": [
+     "An optimistic assumption needing support",
+     "Normal",
+     "Conservative",
+     "Mandatory"
+    ],
+    "a": 0,
+    "why": "Needs support.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Matching the revenue currency reduces:",
+    "opts": [
+     "Translation risk",
+     "Revenue",
+     "Profit",
+     "Liquidity"
+    ],
+    "a": 0,
+    "why": "Reduces risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A dividend decision is judged by:",
+    "opts": [
+     "Its effect on value and liquidity",
+     "Its popularity",
+     "Shareholder count",
+     "Company size"
+    ],
+    "a": 0,
+    "why": "Value and liquidity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A value of 10 million on a profit of 600,000 implies a multiple of:",
+    "opts": [
+     "16.7",
+     "10",
+     "12",
+     "20"
+    ],
+    "a": 0,
+    "why": "10 / 0.6.",
     "whyopt": [
      "Correct",
      "Wrong",

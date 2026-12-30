@@ -1219,6 +1219,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أهم خاصية نوعية للمعلومات المالية:",
+    "opts": [
+     "الملاءمة والتمثيل الصادق",
+     "الطول",
+     "التفصيل",
+     "الشكل"
+    ],
+    "a": 0,
+    "why": "ملاءمة وتمثيل صادق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاعتراف بالإيراد قبل التسليم:",
+    "opts": [
+     "مخالف للمعيار",
+     "صحيح",
+     "مقبول دائمًا",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "مخالف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المخصص تُظهر في:",
+    "opts": [
+     "قائمة الدخل كمصروف",
+     "الميزانية فقط",
+     "التدفقات",
+     "حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "مصروف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إيراد ٨٠٠٬٠٠٠ وتكلفة مبيعات ٥٠٠٬٠٠٠ ومصروفات ٢٠٠٬٠٠٠، الربح التشغيلي:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ − ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا إجمالي الربح",
+     "حساب خاطئ",
+     "هذه التكلفة"
+    ]
+   },
+   {
+    "q": "النقد من العملاء يظهر في:",
+    "opts": [
+     "التدفق التشغيلي",
+     "التمويلي",
+     "الاستثماري",
+     "لا يظهر"
+    ],
+    "a": 0,
+    "why": "تشغيلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1947,6 +2032,91 @@
     ],
     "a": 0,
     "why": "Collection or inventory.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key qualitative characteristics of financial information are:",
+    "opts": [
+     "Relevance and faithful representation",
+     "Length",
+     "Detail",
+     "Format"
+    ],
+    "a": 0,
+    "why": "Relevance and faithful representation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Recognising revenue before delivery is:",
+    "opts": [
+     "Contrary to the standard",
+     "Correct",
+     "Always acceptable",
+     "Required"
+    ],
+    "a": 0,
+    "why": "Contrary.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An increase in an allowance appears as:",
+    "opts": [
+     "An expense in profit or loss",
+     "Only in the position statement",
+     "In cash flow",
+     "In equity"
+    ],
+    "a": 0,
+    "why": "An expense.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Revenue 800,000, cost of sales 500,000 and expenses 200,000 give operating profit of:",
+    "opts": [
+     "100,000",
+     "300,000",
+     "200,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "300,000 - 200,000.",
+    "whyopt": [
+     "Correct",
+     "That is gross profit",
+     "Wrong",
+     "That is the cost"
+    ]
+   },
+   {
+    "q": "Cash from customers appears in:",
+    "opts": [
+     "Operating flow",
+     "Financing",
+     "Investing",
+     "Nowhere"
+    ],
+    "a": 0,
+    "why": "Operating.",
     "whyopt": [
      "Correct",
      "No",
