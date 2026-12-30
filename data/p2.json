@@ -1,0 +1,793 @@
+{
+ "slug": "p2",
+ "crumb_ar": "إتقان CIMA · Management · P2",
+ "crumb_en": "Itqan CIMA · Management · P2",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P2 هي المادة المتقدمة في القرار: أوزانها إدارة تكاليف خلق القيمة ٢٠٪، قرارات الاستثمار الرأسمالي ٣٥٪، إدارة ورقابة أداء الوحدات التنظيمية ٣٠٪، والمخاطر والرقابة ١٥٪. وأكبر وزن للاستثمار الرأسمالي — أي أن P2 تسأل: أين نضع المال، وكيف نحكم على الوحدة التي أنفقته؟"
+    },
+    {
+     "type": "p",
+     "t": "والفرق عن P1: P1 تقرر في الأجل القصير بالتكلفة الحدية والطاقة، وP2 تقرر في الأجل الطويل بالتدفقات المخصومة، وتضيف بُعدًا تنظيميًا: كيف تُقاس الوحدة دون أن يُفسد المقياس سلوكها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P2 is the advanced decision subject: managing the costs of creating value 20%, capital investment decision making 35%, managing and controlling the performance of organisational units 30%, and risk and control 15%. The largest weight is capital investment, so P2 asks where money should go and how the unit that spends it should be judged."
+    },
+    {
+     "type": "p",
+     "t": "The difference from P1: P1 decides in the short term on marginal cost and capacity, while P2 decides in the long term on discounted cash flows and adds an organisational dimension, measuring a unit without corrupting its behaviour."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) إدارة تكاليف خلق القيمة (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "القيمة تُخلق حين يزيد العائد على تكلفة رأس المال. وأدواتها: تحليل سلسلة القيمة (أين تُضاف القيمة وأين تُستهلك)، وإدارة التكلفة على مدى دورة حياة المنتج، والتكلفة المستهدفة (السعر السوقي ناقص الهامش المطلوب = التكلفة المسموحة)، وتكلفة الجودة (وقاية وتقييم مقابل فشل داخلي وخارجي)."
+    },
+    {
+     "type": "h",
+     "t": "ب) قرارات الاستثمار الرأسمالي (٣٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "القرار يُبنى على التدفقات النقدية ذات الصلة: تدفق خارج الآن وتدفقات داخلة لاحقًا، مع الإهلاك كدرع ضريبي لا كتدفق. والأدوات: صافي القيمة الحالية (القاعدة الذهبية: اقبل الموجب)، ومعدل العائد الداخلي (معدل الخصم الذي يجعل الصافي صفرًا)، وفترة الاسترداد (سرعة لا ربحية)، ومؤشر الربحية (القيمة الحالية ÷ الاستثمار). والمخاطرة تُعالج بالحساسية وسيناريوهات ومعدل خصم معدَّل."
+    },
+    {
+     "type": "h",
+     "t": "ج) أداء الوحدات التنظيمية (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "تُقاس الوحدة بالعائد على الاستثمار (الربح ÷ رأس المال المستخدم) أو بالدخل المتبقي (الربح − رأس المال × تكلفته) أو بالعائد الاقتصادي. والعائد على الاستثمار يدفع المدير لرفض مشروع جيد إذا خفض متوسط وحدته — وهذا عيب جوهري. ويُضاف: التسعير التحويلي بين الوحدات (بالتكلفة أو بالتكلفة زائد أو بالسعر السوقي)، وسعر التحويل يحدد أي وحدة تُنسب إليها الأرباح."
+    },
+    {
+     "type": "h",
+     "t": "د) المخاطر والرقابة (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الرقابة الداخلية: بيئة، وتقييم مخاطر، وأنشطة رقابية، ومعلومات واتصال، ومتابعة. والفصل بين المهام يمنع أن يجمع شخص واحد التنفيذ والتسجيل والتصرف. وتُقاس المخاطرة بالاحتمال × الأثر، وتُدار بالتجنب أو التخفيف أو النقل أو القبول."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Managing the costs of creating value (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Value is created when the return exceeds the cost of capital. The tools are value chain analysis, life-cycle costing, target costing (market price less required margin equals allowable cost) and cost of quality (prevention and appraisal versus internal and external failure)."
+    },
+    {
+     "type": "h",
+     "t": "B) Capital investment decision making (35%)"
+    },
+    {
+     "type": "p",
+     "t": "The decision rests on relevant cash flows: an outflow now and inflows later, with depreciation as a tax shield rather than a cash flow. The tools are net present value (the golden rule, accept the positive), internal rate of return, payback for speed rather than profitability, and the profitability index. Risk is handled with sensitivity, scenarios and an adjusted discount rate."
+    },
+    {
+     "type": "h",
+     "t": "C) Performance of organisational units (30%)"
+    },
+    {
+     "type": "p",
+     "t": "A unit is measured by return on investment (profit over capital employed), residual income (profit less capital times its cost) or economic return. Return on investment pushes a manager to reject a good project when it dilutes the unit average, which is a structural flaw. Transfer pricing between units, at cost, cost plus or market price, decides which unit is credited with profit."
+    },
+    {
+     "type": "h",
+     "t": "D) Risk and control (15%)"
+    },
+    {
+     "type": "p",
+     "t": "Internal control covers the environment, risk assessment, control activities, information and communication, and monitoring. Segregation of duties stops one person executing, recording and authorising. Risk is probability times impact and is treated by avoidance, mitigation, transfer or acceptance."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل: قرار شراء آلة، أو إغلاق خط، أو إدخال منتج — كلها P2. والخطأ الشائع أن يُقارن مشروع بمتوسط الوحدة بدل تكلفة رأس المال، فتُرفض مشروعات موجبة الصافي لأنها تخفض المتوسط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice P2 is a machine purchase, a line closure or a new product. The common error is comparing a project with the unit average instead of the cost of capital, rejecting positive NPV projects because they lower the average."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "آلة بتكلفة ٨٠٠٬٠٠٠، توفير نقدي سنوي ٢٦٠٬٠٠٠ لخمس سنوات، تكلفة رأس المال ١٢٪ (معامل القسط ٣٫٦٠٥)."
+    },
+    {
+     "type": "calc",
+     "title": "القرار",
+     "lines": [
+      [
+       "القيمة الحالية = ٢٦٠٬٠٠٠ × ٣٫٦٠٥",
+       "٩٣٧٬٣٠٠"
+      ],
+      [
+       "صافي القيمة الحالية",
+       "+١٣٧٬٣٠٠"
+      ],
+      [
+       "مؤشر الربحية = ٩٣٧٬٣٠٠ ÷ ٨٠٠٬٠٠٠",
+       "١٫١٧ → مقبول"
+      ],
+      [
+       "فترة الاسترداد = ٨٠٠٬٠٠٠ ÷ ٢٦٠٬٠٠٠",
+       "٣٫٠٨ سنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أداء الوحدة والتسعير التحويلي",
+     "lines": [
+      [
+       "الوحدة: ربح تشغيلي ٤٥٠٬٠٠٠، رأس مال ٢٬٥٠٠٬٠٠٠",
+       "العائد ١٨٪"
+      ],
+      [
+       "الدخل المتبقي بتكلفة ١٢٪",
+       "٤٥٠٬٠٠٠ − ٣٠٠٬٠٠٠ = ١٥٠٬٠٠٠"
+      ],
+      [
+       "بيع داخلي بتكلفة ١٠٠ للوحدة وسعر سوقي ١٣٠",
+       "سعر التحويل بالسوق يحفظ حافز البائع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: المشروع مقبول لأن الصافي موجب ومؤشر الربحية أكبر من ١، وفترة الاسترداد ٣٫٠٨ سنة أقل من العمر. والوحدة تحقق ١٨٪ أي فوق تكلفة رأس المال بـ٦ نقاط، ودخلها المتبقي ١٥٠٬٠٠٠ — ولو رُفض مشروع بعائد ١٥٪ لأن العائد الحالي ١٨٪ فهذا عيب مقياس العائد على الاستثمار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A machine costs 800,000, saves 260,000 a year for five years, and the cost of capital is 12% (annuity factor 3.605)."
+    },
+    {
+     "type": "calc",
+     "title": "The decision",
+     "lines": [
+      [
+       "Present value = 260,000 x 3.605",
+       "937,300"
+      ],
+      [
+       "Net present value",
+       "+137,300"
+      ],
+      [
+       "Profitability index = 937,300 / 800,000",
+       "1.17, so accept"
+      ],
+      [
+       "Payback = 800,000 / 260,000",
+       "3.08 years"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Unit performance and transfer pricing",
+     "lines": [
+      [
+       "Unit: operating profit 450,000, capital 2,500,000",
+       "Return 18%"
+      ],
+      [
+       "Residual income at 12%",
+       "450,000 - 300,000 = 150,000"
+      ],
+      [
+       "Internal sale at cost 100, market price 130",
+       "Market transfer price preserves the seller incentive"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the project is accepted because NPV is positive and the index exceeds 1, with payback of 3.08 years inside the life. The unit earns 18%, six points above the cost of capital, with residual income of 150,000, and rejecting a 15% project because the unit already earns 18% is exactly the return on investment flaw."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان: التكاليف ٢٠٪، الاستثمار الرأسمالي ٣٥٪، أداء الوحدات ٣٠٪، المخاطر والرقابة ١٥٪.",
+      "الإهلاك درع ضريبي لا تدفق نقدي.",
+      "صافي القيمة الحالية هو القاعدة؛ ومؤشر الربحية أكبر من ١ يعني قبولًا.",
+      "العائد على الاستثمار يدفع لرفض مشروعات موجبة الصافي؛ الدخل المتبقي يعالج ذلك.",
+      "سعر التحويل يحدد أي وحدة تُنسب إليها الأرباح.",
+      "خطأ شائع: مقارنة المشروع بمتوسط الوحدة بدل تكلفة رأس المال.",
+      "خطأ شائع: جمع التكلفة الغارقة أو التكلفة المخصصة في التدفقات."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Weights: costs 20%, capital investment 35%, unit performance 30%, risk and control 15%.",
+      "Depreciation is a tax shield, not a cash flow.",
+      "Net present value is the rule, and an index above 1 means accept.",
+      "Return on investment can reject positive NPV projects; residual income fixes that.",
+      "The transfer price decides which unit is credited with profit.",
+      "Common error: comparing a project with the unit average instead of the cost of capital.",
+      "Common error: including sunk or apportioned costs in the cash flows."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P2 تجمع ثلاثة أسئلة: أين تُستهلك التكلفة، وأين نضع المال، وكيف نقيس الوحدة بلا إفساد سلوكها. والقاعدة: التدفق النقدي هو لغة القرار، والدخل المتبقي هو مقياس الوحدة الآمن."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P2 joins three questions: where cost is consumed, where money should go, and how to measure a unit without corrupting behaviour. The rule: cash flow is the language of the decision and residual income is the safe unit measure."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "صافي القيمة الحالية",
+       "القيمة الحالية − الاستثمار",
+       "قرار القبول"
+      ],
+      [
+       "مؤشر الربحية",
+       "القيمة الحالية ÷ الاستثمار",
+       "المقارنة بين مشروعات"
+      ],
+      [
+       "العائد على الاستثمار",
+       "الربح ÷ رأس المال",
+       "أداء الوحدة"
+      ],
+      [
+       "الدخل المتبقي",
+       "الربح − (رأس المال × تكلفته)",
+       "أداء الوحدة الآمن"
+      ]
+     ],
+     "title": "أدوات P2"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Net present value",
+       "Present value - investment",
+       "Accept or reject"
+      ],
+      [
+       "Profitability index",
+       "Present value / investment",
+       "Ranking projects"
+      ],
+      [
+       "Return on investment",
+       "Profit / capital",
+       "Unit performance"
+      ],
+      [
+       "Residual income",
+       "Profit - (capital x its cost)",
+       "Safe unit measure"
+      ]
+     ],
+     "title": "P2 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "P2 — القرارات المتقدمة",
+  "sub": "إدارة تكاليف خلق القيمة ٢٠٪، قرارات الاستثمار الرأسمالي ٣٥٪، أداء الوحدات التنظيمية ٣٠٪، والمخاطر والرقابة ١٥٪ — بآلة مُقيَّمة ووحدة مقيسة بالعائد والدخل المتبقي.",
+  "tree": [
+   {
+    "t": "تكاليف القيمة",
+    "kids": [
+     "سلسلة القيمة",
+     "التكلفة المستهدفة",
+     "تكلفة الجودة"
+    ]
+   },
+   {
+    "t": "الاستثمار",
+    "kids": [
+     "التدفقات",
+     "صافي القيمة",
+     "مؤشر الربحية",
+     "الحساسية"
+    ]
+   },
+   {
+    "t": "الوحدات",
+    "kids": [
+     "العائد",
+     "الدخل المتبقي",
+     "سعر التحويل"
+    ]
+   },
+   {
+    "t": "الرقابة",
+    "kids": [
+     "الفصل بين المهام",
+     "إدارة المخاطر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أكبر وزن في P2:",
+    "opts": [
+     "التكاليف",
+     "الاستثمار الرأسمالي",
+     "أداء الوحدات",
+     "المخاطر"
+    ],
+    "a": 1,
+    "why": "٣٥٪.",
+    "whyopt": [
+     "٢٠٪.",
+     "صحيح.",
+     "٣٠٪.",
+     "١٥٪."
+    ]
+   },
+   {
+    "q": "٢٦٠٬٠٠٠ × ٣٫٦٠٥ =",
+    "opts": [
+     "٩٣٧٬٣٠٠",
+     "٨٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٣٧٬٣٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذه التكلفة.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "الصافي ٩٣٧٬٣٠٠ − ٨٠٠٬٠٠٠ =",
+    "opts": [
+     "+١٣٧٬٣٠٠",
+     "−١٣٧٬٣٠٠",
+     "+٨٠٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "موجب ١٣٧٬٣٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "إشارة خاطئة.",
+     "حساب خاطئ.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "مؤشر الربحية ١٫١٧ يعني:",
+    "opts": [
+     "رفض",
+     "قبول",
+     "تعادل",
+     "لا قرار"
+    ],
+    "a": 1,
+    "why": "أكبر من ١ = قبول.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "ليس تعادلًا.",
+     "القرار واضح."
+    ]
+   },
+   {
+    "q": "الإهلاك في التدفقات:",
+    "opts": [
+     "تدفق خارج",
+     "درع ضريبي",
+     "إيراد",
+     "تكلفة غارقة"
+    ],
+    "a": 1,
+    "why": "يُحتسب أثره الضريبي فقط.",
+    "whyopt": [
+     "ليس تدفقًا.",
+     "صحيح.",
+     "ليس إيرادًا.",
+     "ليس غارقة."
+    ]
+   },
+   {
+    "q": "عيب العائد على الاستثمار:",
+    "opts": [
+     "لا يقيس الربح",
+     "قد يدفع لرفض مشروع جيد",
+     "يتجاهل التكلفة",
+     "لا يُستخدم"
+    ],
+    "a": 1,
+    "why": "خفض المتوسط يضر الحافز.",
+    "whyopt": [
+     "يقيس الربح.",
+     "صحيح.",
+     "يستخدم التكلفة.",
+     "يُستخدم كثيرًا."
+    ]
+   },
+   {
+    "q": "الدخل المتبقي =",
+    "opts": [
+     "الربح ÷ رأس المال",
+     "الربح − (رأس المال × تكلفته)",
+     "الإيراد − التكلفة",
+     "الربح + الضريبة"
+    ],
+    "a": 1,
+    "why": "بعد خصم تكلفة رأس المال.",
+    "whyopt": [
+     "هذا العائد.",
+     "صحيح.",
+     "هذا الربح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "فترة الاسترداد تقيس:",
+    "opts": [
+     "الربحية",
+     "سرعة استرجاع الاستثمار",
+     "الجودة",
+     "المخاطرة الكلية"
+    ],
+    "a": 1,
+    "why": "سرعة لا ربحية.",
+    "whyopt": [
+     "لا الربحية.",
+     "صحيح.",
+     "لا الجودة.",
+     "جزئيًا فقط."
+    ]
+   },
+   {
+    "q": "سعر التحويل يحدد:",
+    "opts": [
+     "الضريبة",
+     "أي وحدة تُنسب إليها الأرباح",
+     "الإهلاك",
+     "رأس المال"
+    ],
+    "a": 1,
+    "why": "توزيع الربح بين الوحدات.",
+    "whyopt": [
+     "لا الضريبة.",
+     "صحيح.",
+     "لا الإهلاك.",
+     "لا رأس المال."
+    ]
+   },
+   {
+    "q": "التكلفة الغارقة في قرار الاستثمار:",
+    "opts": [
+     "تُضاف",
+     "تُستبعد",
+     "تُخصم",
+     "تُضاعف"
+    ],
+    "a": 1,
+    "why": "ليست تدفقًا ذا صلة.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "P2 — Advanced Decision Making",
+  "sub": "Managing the costs of creating value 20%, capital investment 35%, unit performance 30% and risk and control 15%, with an appraised machine and a unit measured by return and residual income.",
+  "tree": [
+   {
+    "t": "Value costs",
+    "kids": [
+     "Value chain",
+     "Target costing",
+     "Cost of quality"
+    ]
+   },
+   {
+    "t": "Investment",
+    "kids": [
+     "Cash flows",
+     "NPV",
+     "Index",
+     "Sensitivity"
+    ]
+   },
+   {
+    "t": "Units",
+    "kids": [
+     "ROI",
+     "Residual income",
+     "Transfer price"
+    ]
+   },
+   {
+    "t": "Control",
+    "kids": [
+     "Segregation of duties",
+     "Risk management"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The largest weight in P2 is:",
+    "opts": [
+     "Costs",
+     "Capital investment",
+     "Unit performance",
+     "Risk"
+    ],
+    "a": 1,
+    "why": "35%.",
+    "whyopt": [
+     "20%.",
+     "Correct.",
+     "30%.",
+     "15%."
+    ]
+   },
+   {
+    "q": "260,000 x 3.605 equals:",
+    "opts": [
+     "937,300",
+     "800,000",
+     "900,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "937,300.",
+    "whyopt": [
+     "Correct.",
+     "That is the cost.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "937,300 - 800,000 equals:",
+    "opts": [
+     "+137,300",
+     "-137,300",
+     "+800,000",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "A positive 137,300.",
+    "whyopt": [
+     "Correct.",
+     "Wrong sign.",
+     "Wrong.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "A profitability index of 1.17 means:",
+    "opts": [
+     "Reject",
+     "Accept",
+     "Indifference",
+     "No decision"
+    ],
+    "a": 1,
+    "why": "Above 1 means accept.",
+    "whyopt": [
+     "The opposite.",
+     "Correct.",
+     "Not indifference.",
+     "The decision is clear."
+    ]
+   },
+   {
+    "q": "Depreciation in the cash flows is:",
+    "opts": [
+     "An outflow",
+     "A tax shield",
+     "Revenue",
+     "A sunk cost"
+    ],
+    "a": 1,
+    "why": "Only its tax effect counts.",
+    "whyopt": [
+     "Not a flow.",
+     "Correct.",
+     "Not revenue.",
+     "Not sunk."
+    ]
+   },
+   {
+    "q": "A flaw of return on investment is:",
+    "opts": [
+     "It ignores profit",
+     "It can reject a good project",
+     "It ignores cost",
+     "It is unused"
+    ],
+    "a": 1,
+    "why": "Diluting the average harms the incentive.",
+    "whyopt": [
+     "It uses profit.",
+     "Correct.",
+     "It uses cost.",
+     "It is widely used."
+    ]
+   },
+   {
+    "q": "Residual income equals:",
+    "opts": [
+     "Profit / capital",
+     "Profit - (capital x its cost)",
+     "Revenue - cost",
+     "Profit + tax"
+    ],
+    "a": 1,
+    "why": "After charging the cost of capital.",
+    "whyopt": [
+     "That is ROI.",
+     "Correct.",
+     "That is profit.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Payback measures:",
+    "opts": [
+     "Profitability",
+     "Speed of recovery",
+     "Quality",
+     "Total risk"
+    ],
+    "a": 1,
+    "why": "Speed, not profitability.",
+    "whyopt": [
+     "Not profitability.",
+     "Correct.",
+     "Not quality.",
+     "Only partly."
+    ]
+   },
+   {
+    "q": "The transfer price decides:",
+    "opts": [
+     "Tax",
+     "Which unit is credited with profit",
+     "Depreciation",
+     "Capital"
+    ],
+    "a": 1,
+    "why": "How profit is shared between units.",
+    "whyopt": [
+     "Not tax.",
+     "Correct.",
+     "Not depreciation.",
+     "Not capital."
+    ]
+   },
+   {
+    "q": "A sunk cost in an investment decision is:",
+    "opts": [
+     "Added",
+     "Excluded",
+     "Deducted",
+     "Doubled"
+    ],
+    "a": 1,
+    "why": "It is not a relevant flow.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

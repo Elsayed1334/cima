@@ -1,0 +1,835 @@
+{
+ "slug": "f2",
+ "crumb_ar": "إتقان CIMA · Management · F2",
+ "crumb_en": "Itqan CIMA · Management · F2",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "F2 هي مادة التقارير في مستوى Management، وأوزانها: تمويل المشروعات الرأسمالية ١٥٪، معايير التقارير المالية ٢٥٪، حسابات المجموعة ٢٥٪، التقارير المتكاملة والاستدامة ١٠٪، والعمل بالقوائم المالية ٢٥٪."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: الرقم المحاسبي ليس حقيقة نهائية بل نتيجة سياسة ومعيار وتقدير. فالسؤال في F2 دائمًا: بأي سياسة؟ وأي معيار؟ وأي مجموعة؟ ثم ماذا يقول الرقم عن الأداء فعلًا؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "F2 is the reporting subject at Management level, weighted financing capital projects 15%, financial reporting standards 25%, group accounts 25%, integrated and sustainability reporting 10% and working with financial statements 25%."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: an accounting number is not a final fact but the product of a policy, a standard and an estimate. The F2 question is always which policy, which standard, which group boundary, and what the number actually says about performance."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) تمويل المشروعات الرأسمالية (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "تُموَّل المشروعات بالدين أو بحقوق الملكية أو بمزيجهما. وتكلفة رأس المال المرجحة = (وزن الدين × تكلفته بعد الضريبة) + (وزن حقوق الملكية × تكلفتها). والرفع المالي يزيد العائد على حقوق الملكية ما دام عائد المشروع أعلى من تكلفة الدين بعد الضريبة، ويزيد المخاطرة في الوقت نفسه."
+    },
+    {
+     "type": "h",
+     "t": "ب) معايير التقارير المالية (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "المعايير تحدد الاعتراف والقياس والإفصاح: الإيراد يُعترف عند انتقال السيطرة لا عند التحصيل؛ والمخزون يُقاس بالأقل بين التكلفة وصافي القيمة البيعية؛ والأصول الثابتة تُهلك على العمر الإنتاجي وتُختبر للاضمحلال؛ والأدوات المالية تُقاس بالتكلفة المطفأة أو بالقيمة العادلة."
+    },
+    {
+     "type": "h",
+     "t": "ج) حسابات المجموعة (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "عند السيطرة (عادة أكثر من ٥٠٪ من حقوق التصويت) تُجمَّع القوائم: تُضاف أصول الابن والتزاماته كاملة، ويُستبعد الاستثمار في الابن، ويظهر الشهرة (المقابل + حصة الأقلية − صافي أصول الابن العادلة)، وتظهر حصة الأقلية في حقوق الملكية. والمعاملات البينية تُستبعد."
+    },
+    {
+     "type": "h",
+     "t": "د) التقارير المتكاملة والاستدامة (١٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "التقرير المتكامل يربط رأس المال المالي بالبشري والاجتماعي والطبيعي والفكري، ويعرض خلق القيمة على المدى القصير والمتوسط والطويل. وإفصاح الاستدامة يقيس الانبعاثات والمخاطر المناخية والالتزامات الاجتماعية، وأصبح مطلوبًا في كثير من الأسواق."
+    },
+    {
+     "type": "h",
+     "t": "هـ) العمل بالقوائم المالية (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "التحليل بالنسب: الربحية (هامش الربح، العائد على رأس المال)، والسيولة (التداول السريع)، والرفع (الدين ÷ حقوق الملكية)، والكفاءة (دوران المخزون). والنسب تُقرأ في سياقها: مقارنة بقطاع، وباتجاه زمني، وبعد تعديل السياسات غير المتسقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Financing capital projects (15%)"
+    },
+    {
+     "type": "p",
+     "t": "Projects are financed by debt, equity or a mix. The weighted average cost of capital is the debt weight times its after-tax cost plus the equity weight times its cost. Gearing raises the return on equity while a project earns more than the after-tax debt cost, and raises risk at the same time."
+    },
+    {
+     "type": "h",
+     "t": "B) Financial reporting standards (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Standards set recognition, measurement and disclosure. Revenue is recognised when control passes, not when cash arrives. Inventory is the lower of cost and net realisable value. Non-current assets are depreciated over useful life and tested for impairment. Financial instruments are measured at amortised cost or fair value."
+    },
+    {
+     "type": "h",
+     "t": "C) Group accounts (25%)"
+    },
+    {
+     "type": "p",
+     "t": "With control, usually more than 50% of voting rights, statements are consolidated: the subsidiary assets and liabilities are added in full, the investment is eliminated, goodwill appears as consideration plus the non-controlling interest less the fair value of net assets, the non-controlling interest appears in equity, and intragroup balances are eliminated."
+    },
+    {
+     "type": "h",
+     "t": "D) Integrated and sustainability reporting (10%)"
+    },
+    {
+     "type": "p",
+     "t": "Integrated reporting links financial capital with human, social, natural and intellectual capital and presents value creation over the short, medium and long term. Sustainability disclosure measures emissions, climate risk and social obligations and is now required in many markets."
+    },
+    {
+     "type": "h",
+     "t": "E) Working with financial statements (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Ratio analysis covers profitability (margin, return on capital), liquidity (quick ratio), gearing (debt to equity) and efficiency (inventory turnover). Ratios are read in context: against the sector, over time, and after adjusting for inconsistent policies."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل: تقييم عرض تمويل، أو قراءة قوائم منشأة قبل التعامل معها، أو تحليل مجموعة. والخطأ الشائع أن تُقارن نسب شركتين بسياسات مختلفة (إهلاك أو تقييم مخزون) فتُستنتج نتيجة غير موجودة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice F2 is assessing a financing offer, reading a supplier statements before trading, or analysing a group. The common error is comparing ratios across companies with different depreciation or inventory policies and concluding something that is not there."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تمويل: دين ٤٠٬٠٠٠٬٠٠٠ بتكلفة ٨٪ قبل الضريبة (ضريبة ٢٥٪)، حقوق ملكية ٦٠٬٠٠٠٬٠٠٠ بتكلفة ١٤٪."
+    },
+    {
+     "type": "calc",
+     "title": "تكلفة رأس المال المرجحة",
+     "lines": [
+      [
+       "تكلفة الدين بعد الضريبة = ٨٪ × (١ − ٠٫٢٥)",
+       "٦٪"
+      ],
+      [
+       "الوزن: دين ٤٠٪ وحقوق ٦٠٪",
+       "—"
+      ],
+      [
+       "المرجحة = ٠٫٤ × ٦٪ + ٠٫٦ × ١٤٪",
+       "٢٫٤٪ + ٨٫٤٪ = ١٠٫٨٪"
+      ],
+      [
+       "مشروع بعائد ١٢٪",
+       "مقبول؛ وبعائد ١٠٪ مرفوض"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "شهرة المجموعة والأقلية",
+     "lines": [
+      [
+       "دفع ٤٨٠٬٠٠٠ مقابل ٨٠٪ من ابن",
+       "—"
+      ],
+      [
+       "صافي أصول الابن العادلة ٥٠٠٬٠٠٠",
+       "—"
+      ],
+      [
+       "الشهرة = ٤٨٠٬٠٠٠ − (٨٠٪ × ٥٠٠٬٠٠٠)",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "حصة الأقلية = ٢٠٪ × ٥٠٠٬٠٠٠",
+       "١٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: أي مشروع عائده فوق ١٠٫٨٪ يخلق قيمة، وتحته يستهلكها. والشهرة ٨٠٬٠٠٠ تعني أن المجموعة دفعت فوق القيمة العادلة — وتُختبر سنويًا للاضمحلال."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financing: debt 40,000,000 at 8% before tax with tax at 25%, equity 60,000,000 at 14%."
+    },
+    {
+     "type": "calc",
+     "title": "Weighted average cost of capital",
+     "lines": [
+      [
+       "After-tax debt cost = 8% x (1 - 0.25)",
+       "6%"
+      ],
+      [
+       "Weights: debt 40% and equity 60%",
+       ""
+      ],
+      [
+       "WACC = 0.4 x 6% + 0.6 x 14%",
+       "2.4% + 8.4% = 10.8%"
+      ],
+      [
+       "A project earning 12%",
+       "Accept; at 10% reject"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Group goodwill and minority",
+     "lines": [
+      [
+       "Paid 480,000 for 80% of a subsidiary",
+       ""
+      ],
+      [
+       "Fair value of net assets 500,000",
+       ""
+      ],
+      [
+       "Goodwill = 480,000 - (80% x 500,000)",
+       "80,000"
+      ],
+      [
+       "Non-controlling interest = 20% x 500,000",
+       "100,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: any project above 10.8% creates value and below it consumes value. Goodwill of 80,000 means the group paid above fair value, and it is tested for impairment every year."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان: التمويل ١٥٪، المعايير ٢٥٪، المجموعة ٢٥٪، الاستدامة ١٠٪، القوائم ٢٥٪.",
+      "تكلفة الدين تُؤخذ بعد الضريبة في المرجحة.",
+      "الإيراد يُعترف عند انتقال السيطرة لا عند التحصيل.",
+      "الشهرة = المقابل + حصة الأقلية − صافي الأصول العادلة.",
+      "السياسة المحاسبية تغيّر الرقم؛ قارن بعد التعديل.",
+      "خطأ شائع: تجميع الاستثمار في الابن مع أصوله (ازدواج).",
+      "خطأ شائع: استخدام تكلفة الدين قبل الضريبة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Weights: financing 15%, standards 25%, groups 25%, sustainability 10%, statements 25%.",
+      "The debt cost in the WACC is the after-tax cost.",
+      "Revenue is recognised when control passes, not when cash is received.",
+      "Goodwill = consideration + minority - fair value of net assets.",
+      "Accounting policy changes the number, so compare after adjustment.",
+      "Common error: adding the investment in the subsidiary to its assets, which double counts.",
+      "Common error: using the pre-tax cost of debt."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "F2 تعلّمك أن تقرأ الرقم مع سياسته ومعياره وحدود المجموعة. والقاعدة: لا تحكم على أداء منشأة من رقم واحد؛ اقرأ السياسة، وقارن بالقطاع، وعدّل قبل الحكم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "F2 teaches reading a number with its policy, its standard and its group boundary. The rule: never judge performance from one number; read the policy, compare with the sector and adjust before judging."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "تكلفة رأس المال المرجحة",
+       "(دين × تكلفته بعد الضريبة) + (حقوق × تكلفتها)",
+       "معدل الخصم"
+      ],
+      [
+       "الشهرة",
+       "المقابل + الأقلية − صافي الأصول العادلة",
+       "التجميع"
+      ],
+      [
+       "حصة الأقلية",
+       "نسبة الأقلية × صافي أصول الابن",
+       "حقوق الملكية"
+      ],
+      [
+       "الرفع المالي",
+       "الدين ÷ حقوق الملكية",
+       "المخاطرة"
+      ]
+     ],
+     "title": "أدوات F2"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "WACC",
+       "(Debt x after-tax cost) + (Equity x its cost)",
+       "Discount rate"
+      ],
+      [
+       "Goodwill",
+       "Consideration + minority - fair value of net assets",
+       "Consolidation"
+      ],
+      [
+       "Minority interest",
+       "Minority % x subsidiary net assets",
+       "Equity"
+      ],
+      [
+       "Gearing",
+       "Debt / equity",
+       "Risk"
+      ]
+     ],
+     "title": "F2 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "F2 — التقارير المتقدمة",
+  "sub": "تمويل المشروعات ١٥٪، معايير التقارير ٢٥٪، حسابات المجموعة ٢٥٪، التقارير المتكاملة والاستدامة ١٠٪، والعمل بالقوائم ٢٥٪ — بتكلفة رأس مال مرجحة وشهرة مجموعة محسوبة.",
+  "tree": [
+   {
+    "t": "التمويل",
+    "kids": [
+     "الدين",
+     "حقوق الملكية",
+     "المرجحة"
+    ]
+   },
+   {
+    "t": "المعايير",
+    "kids": [
+     "الإيراد",
+     "المخزون",
+     "الأصول",
+     "الأدوات"
+    ]
+   },
+   {
+    "t": "المجموعة",
+    "kids": [
+     "السيطرة",
+     "الشهرة",
+     "الأقلية",
+     "الاستبعاد"
+    ]
+   },
+   {
+    "t": "الاستدامة",
+    "kids": [
+     "رؤوس المال",
+     "الانبعاثات"
+    ]
+   },
+   {
+    "t": "القوائم",
+    "kids": [
+     "الربحية",
+     "السيولة",
+     "الرفع"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أكبر وزنين في F2:",
+    "opts": [
+     "التمويل والاستدامة",
+     "المعايير والمجموعة والقوائم",
+     "التمويل فقط",
+     "الاستدامة فقط"
+    ],
+    "a": 1,
+    "why": "٢٥٪ لكل من المعايير والمجموعة والقوائم.",
+    "whyopt": [
+     "١٥٪ و١٠٪.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "تكلفة الدين ٨٪ بعد ضريبة ٢٥٪ =",
+    "opts": [
+     "٦٪",
+     "٨٪",
+     "٢٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "٨ × ٠٫٧٥ = ٦٪.",
+    "whyopt": [
+     "صحيح.",
+     "قبل الضريبة.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "٠٫٤ × ٦٪ + ٠٫٦ × ١٤٪ =",
+    "opts": [
+     "١٠٫٨٪",
+     "١١٪",
+     "٩٪",
+     "١٢٪"
+    ],
+    "a": 0,
+    "why": "١٠٫٨٪.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "الشهرة = ٤٨٠٬٠٠٠ − (٨٠٪ × ٥٠٠٬٠٠٠) =",
+    "opts": [
+     "٨٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٤٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذه الأقلية.",
+     "حساب خاطئ.",
+     "هذا المقابل."
+    ]
+   },
+   {
+    "q": "الإيراد يُعترف عند:",
+    "opts": [
+     "التحصيل",
+     "انتقال السيطرة",
+     "التعاقد",
+     "الشحن"
+    ],
+    "a": 1,
+    "why": "انتقال السيطرة.",
+    "whyopt": [
+     "ليس التحصيل.",
+     "صحيح.",
+     "جزئي.",
+     "ليس دائمًا."
+    ]
+   },
+   {
+    "q": "المخزون يُقاس بـ:",
+    "opts": [
+     "التكلفة دائمًا",
+     "الأقل بين التكلفة وصافي القيمة البيعية",
+     "السوق دائمًا",
+     "القيمة العادلة"
+    ],
+    "a": 1,
+    "why": "قاعدة الأقل.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "حصة الأقلية ٢٠٪ × ٥٠٠٬٠٠٠ =",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذه الشهرة.",
+     "هذه حصة الأم.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "السيطرة عادة عند:",
+    "opts": [
+     "أكثر من ٥٠٪ من حقوق التصويت",
+     "١٠٪",
+     "٢٥٪",
+     "٤٩٪"
+    ],
+    "a": 0,
+    "why": "أكثر من ٥٠٪.",
+    "whyopt": [
+     "صحيح.",
+     "لا.",
+     "لا.",
+     "لا."
+    ]
+   },
+   {
+    "q": "المعاملات البينية في التجميع:",
+    "opts": [
+     "تُضاف",
+     "تُستبعد",
+     "تُضاعف",
+     "تُهمل أحيانًا"
+    ],
+    "a": 1,
+    "why": "تُستبعد كليًا.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "مقارنة نسب شركتين بسياسات مختلفة:",
+    "opts": [
+     "صحيحة دائمًا",
+     "تحتاج تعديلًا",
+     "ممنوعة",
+     "لا تفيد أبدًا"
+    ],
+    "a": 1,
+    "why": "عدّل قبل المقارنة.",
+    "whyopt": [
+     "غير صحيحة.",
+     "صحيح.",
+     "ليست ممنوعة.",
+     "تفيد بعد التعديل."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "F2 — Advanced Reporting",
+  "sub": "Financing 15%, reporting standards 25%, group accounts 25%, integrated and sustainability reporting 10% and financial statements 25%, with a computed WACC and group goodwill.",
+  "tree": [
+   {
+    "t": "Financing",
+    "kids": [
+     "Debt",
+     "Equity",
+     "WACC"
+    ]
+   },
+   {
+    "t": "Standards",
+    "kids": [
+     "Revenue",
+     "Inventory",
+     "Assets",
+     "Instruments"
+    ]
+   },
+   {
+    "t": "Groups",
+    "kids": [
+     "Control",
+     "Goodwill",
+     "Minority",
+     "Elimination"
+    ]
+   },
+   {
+    "t": "Sustainability",
+    "kids": [
+     "Capitals",
+     "Emissions"
+    ]
+   },
+   {
+    "t": "Statements",
+    "kids": [
+     "Profitability",
+     "Liquidity",
+     "Gearing"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The two largest weights in F2 are:",
+    "opts": [
+     "Financing and sustainability",
+     "Standards, groups and statements",
+     "Financing only",
+     "Sustainability only"
+    ],
+    "a": 1,
+    "why": "25% each for standards, groups and statements.",
+    "whyopt": [
+     "15% and 10%.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Debt cost 8% after 25% tax equals:",
+    "opts": [
+     "6%",
+     "8%",
+     "2%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "8 x 0.75 = 6%.",
+    "whyopt": [
+     "Correct.",
+     "Pre-tax.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "0.4 x 6% + 0.6 x 14% equals:",
+    "opts": [
+     "10.8%",
+     "11%",
+     "9%",
+     "12%"
+    ],
+    "a": 0,
+    "why": "10.8%.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Goodwill = 480,000 - (80% x 500,000) equals:",
+    "opts": [
+     "80,000",
+     "100,000",
+     "20,000",
+     "480,000"
+    ],
+    "a": 0,
+    "why": "80,000.",
+    "whyopt": [
+     "Correct.",
+     "That is the minority.",
+     "Wrong.",
+     "That is the consideration."
+    ]
+   },
+   {
+    "q": "Revenue is recognised on:",
+    "opts": [
+     "Collection",
+     "Transfer of control",
+     "Contract signing",
+     "Shipment"
+    ],
+    "a": 1,
+    "why": "Transfer of control.",
+    "whyopt": [
+     "Not collection.",
+     "Correct.",
+     "Partial.",
+     "Not always."
+    ]
+   },
+   {
+    "q": "Inventory is measured at:",
+    "opts": [
+     "Cost always",
+     "The lower of cost and net realisable value",
+     "Market always",
+     "Fair value"
+    ],
+    "a": 1,
+    "why": "The lower-of rule.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Minority interest 20% x 500,000 equals:",
+    "opts": [
+     "100,000",
+     "80,000",
+     "400,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "100,000.",
+    "whyopt": [
+     "Correct.",
+     "That is goodwill.",
+     "That is the parent share.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Control usually exists at:",
+    "opts": [
+     "More than 50% of voting rights",
+     "10%",
+     "25%",
+     "49%"
+    ],
+    "a": 0,
+    "why": "More than 50%.",
+    "whyopt": [
+     "Correct.",
+     "No.",
+     "No.",
+     "No."
+    ]
+   },
+   {
+    "q": "Intragroup transactions in consolidation are:",
+    "opts": [
+     "Added",
+     "Eliminated",
+     "Doubled",
+     "Sometimes ignored"
+    ],
+    "a": 1,
+    "why": "Eliminated in full.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Comparing ratios across different accounting policies:",
+    "opts": [
+     "Always valid",
+     "Needs adjustment",
+     "Is prohibited",
+     "Is never useful"
+    ],
+    "a": 1,
+    "why": "Adjust before comparing.",
+    "whyopt": [
+     "Not valid.",
+     "Correct.",
+     "Not prohibited.",
+     "Useful after adjustment."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

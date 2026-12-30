@@ -1,0 +1,765 @@
+{
+ "slug": "e2",
+ "crumb_ar": "إتقان CIMA · Management · E2",
+ "crumb_en": "Itqan CIMA · Management · E2",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "E2 هي مادة الأداء في مستوى Management، وأوزانها: نماذج الأعمال وخلق القيمة ٣٠٪، إدارة أداء الأفراد ٤٠٪، إدارة المشروعات ٣٠٪. ولاحظ أن أكبر وزن للأفراد — وهو ما يميز E2 عن غيرها: الأداء يُدار عبر الناس لا عبر الأرقام وحدها."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: المنشأة تخلق قيمة بنموذج عمل، وتنفذها بمشروعات، ويقوم بها أفراد. فالسؤال الإداري دائمًا: أي نموذج؟ وأي مشروع؟ وأي أداء بشري يجعله يحدث؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "E2 is the performance subject at Management level, weighted business models and value creation 30%, managing people performance 40% and managing projects 30%. The largest weight sits on people, which distinguishes E2: performance is managed through people, not numbers alone."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: the organisation creates value through a business model, delivers it through projects, and executes it through people. The management question is always: which model, which project, and which human performance makes it happen?"
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) نماذج الأعمال وخلق القيمة (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "نموذج العمل يشرح كيف تخلق المنشأة قيمة وكيف تحتفظ بها: من العميل، وما القيمة المعروضة، وما الأنشطة والموارد، وكيف تُحتسب التكلفة والإيراد. والمنظومة (ecosystem) تشمل الموردين والشركاء والمنافسين والجهات التنظيمية، وتغيّرها يغيّر النموذج. والقيمة لا تُقاس بالإيراد وحده بل بالقيمة المضافة بعد تكلفة رأس المال."
+    },
+    {
+     "type": "h",
+     "t": "ب) إدارة أداء الأفراد (٤٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الأداء البشري يُدار بأربع أدوات: توقعات واضحة (أهداف ومؤشرات)، ومهارات (تدريب وتطوير)، وتحفيز (نظريات الدافعية: الحاجات، التوقع، العدالة)، وتقييم عادل (مراجعة أداء وتغذية راجعة). والخلل في أي أداة يُفسر فشل الأداء: أهداف غامضة، أو مهارة ناقصة، أو حافز لا يكافئ السلوك المطلوب، أو تقييم متحيز."
+    },
+    {
+     "type": "h",
+     "t": "ج) إدارة المشروعات (٣٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "المشروع له دورة: تعريف ثم تخطيط ثم تنفيذ ثم إغلاق. وأدوات التخطيط: هيكل تجزئة العمل (WBS)، والجدول الزمني (Gantt)، والمسار الحرج الذي يحدد أقصر مدة للمشروع، وتحليل أصحاب المصلحة والمخاطر. والتقييم المالي يستخدم التدفقات النقدية المخصومة، والنجاح يُقاس بالمثلث: الوقت والتكلفة والجودة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Business models and value creation (30%)"
+    },
+    {
+     "type": "p",
+     "t": "A business model explains how value is created and retained: who the customer is, what the value proposition is, which activities and resources are needed, and how cost and revenue are earned. The ecosystem covers suppliers, partners, competitors and regulators, and a change in it changes the model. Value is not revenue alone but the return above the cost of capital."
+    },
+    {
+     "type": "h",
+     "t": "B) Managing people performance (40%)"
+    },
+    {
+     "type": "p",
+     "t": "Human performance is managed with four tools: clear expectations (objectives and measures), skills (training and development), motivation (need, expectancy and equity theories) and fair appraisal with feedback. A defect in any one explains failure: vague objectives, missing skills, an incentive that rewards the wrong behaviour, or a biased appraisal."
+    },
+    {
+     "type": "h",
+     "t": "C) Managing projects (30%)"
+    },
+    {
+     "type": "p",
+     "t": "A project runs through definition, planning, execution and closure. Planning uses a work breakdown structure, a Gantt schedule, the critical path that sets the shortest project duration, and stakeholder and risk analysis. Financial appraisal uses discounted cash flow, and success is measured on the time, cost and quality triangle."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، E2 هي إدارة الأداء الشهرية: مراجعة مؤشرات، تقييم فريق، ومتابعة مشروع. والخطأ الشائع أن يُدار الأداء بالأرقام وحدها، فيتحسن الرقم ويسوء السلوك (بيع بخصم كبير لتحقيق هدف حجم)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice E2 is monthly performance management: reviewing indicators, appraising a team and tracking a project. The common error is managing by numbers alone, so the number improves and behaviour worsens, such as heavy discounting to hit a volume target."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مشروع: تكلفة ٥٠٠٬٠٠٠، تدفق نقدي سنوي ١٨٠٬٠٠٠ لأربع سنوات، وتكلفة رأس المال ١٠٪ (معامل القيمة الحالية للقسط ٣٫١٧٠)."
+    },
+    {
+     "type": "calc",
+     "title": "تقييم المشروع",
+     "lines": [
+      [
+       "القيمة الحالية = ١٨٠٬٠٠٠ × ٣٫١٧٠",
+       "٥٧٠٬٦٠٠"
+      ],
+      [
+       "صافي القيمة الحالية = ٥٧٠٬٦٠٠ − ٥٠٠٬٠٠٠",
+       "٧٠٬٦٠٠"
+      ],
+      [
+       "فترة الاسترداد = ٥٠٠٬٠٠٠ ÷ ١٨٠٬٠٠٠",
+       "٢٫٨ سنة"
+      ],
+      [
+       "لو التكلفة ٦٠٠٬٠٠٠",
+       "صافي القيمة سالب ٢٩٬٤٠٠ → يُرفض"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أداء بشري بالأرقام",
+     "lines": [
+      [
+       "فريق ١٠ أفراد، هدف ١٠٠ وحدة للفرد، الفعلي ٩٤",
+       "الإنجاز ٩٤٪"
+      ],
+      [
+       "لو المكافأة ٢٠٠ لكل وحدة فوق ٩٠",
+       "إجمالي المكافأة = ١٠ × ٤ × ٢٠٠ = ٨٬٠٠٠"
+      ],
+      [
+       "ولو الهدف رُفع إلى ١١٠ بلا تدريب",
+       "الفجوة ١٦٪ ومخاطرة جودة وسلوك"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: المشروع مقبول بفارق ٧٠٬٦٠٠ وهو ١٤٪ من التكلفة، لكن فترة الاسترداد ٢٫٨ سنة تعني أن أي تغيير في التدفق يقلب النتيجة — فالحساسية ضرورية. وفي الأداء البشري: مكافأة على الحجم وحده تدفع لتقليل الجودة، ولذلك تُقرن دائمًا بمؤشر جودة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A project: cost 500,000, annual cash flow 180,000 for four years, cost of capital 10% (annuity factor 3.170)."
+    },
+    {
+     "type": "calc",
+     "title": "Appraising the project",
+     "lines": [
+      [
+       "Present value = 180,000 x 3.170",
+       "570,600"
+      ],
+      [
+       "Net present value = 570,600 - 500,000",
+       "70,600"
+      ],
+      [
+       "Payback = 500,000 / 180,000",
+       "2.8 years"
+      ],
+      [
+       "If the cost were 600,000",
+       "NPV negative 29,400, so reject"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "People performance in numbers",
+     "lines": [
+      [
+       "A team of ten, target 100 units each, actual 94",
+       "Achievement 94%"
+      ],
+      [
+       "A bonus of 200 per unit above 90",
+       "Total bonus = 10 x 4 x 200 = 8,000"
+      ],
+      [
+       "If the target rose to 110 with no training",
+       "A 16% gap with quality and behaviour risk"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the project is acceptable with a 70,600 margin, 14% of cost, but a 2.8-year payback means any cash flow change flips the result, so sensitivity is essential. On people performance, a bonus on volume alone drives quality down, so it is always paired with a quality measure."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان: نماذج الأعمال ٣٠٪، الأفراد ٤٠٪، المشروعات ٣٠٪.",
+      "نموذج العمل يشرح خلق القيمة والاحتفاظ بها، والمنظومة تغيّره.",
+      "الأداء البشري: توقعات ومهارات وتحفيز وتقييم — والخلل في أداة يفسر فشل الأداء.",
+      "المسار الحرج يحدد أقصر مدة للمشروع، والنجاح يُقاس بالوقت والتكلفة والجودة.",
+      "المكافأة على مؤشر واحد تنتج سلوكًا ضارًا في مؤشر آخر.",
+      "خطأ شائع: تقييم المشروع بالربح المحاسبي بدل التدفق النقدي المخصوم.",
+      "خطأ شائع: أهداف بلا موارد أو صلاحيات."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Weights: business models 30%, people 40%, projects 30%.",
+      "A business model explains how value is created and retained, and the ecosystem changes it.",
+      "People performance needs expectations, skills, motivation and appraisal, and a defect in one explains failure.",
+      "The critical path sets the shortest project duration and success is time, cost and quality.",
+      "A bonus on one measure produces damaging behaviour on another.",
+      "Common error: appraising a project on accounting profit instead of discounted cash flow.",
+      "Common error: objectives with no resources or authority."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "E2 تربط النموذج بالتنفيذ بالأفراد: قيمة تُخلق بنموذج، وتُنفذ بمشروع، ويقوم بها فريق. والقاعدة الجامعة: كل مؤشر أداء يُقرن بمؤشر مضاد يمنع السلوك الضار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "E2 links the model to delivery through people: value created by a model, delivered by a project and executed by a team. The governing rule: every performance measure is paired with a counter-measure that blocks damaging behaviour."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "صافي القيمة الحالية",
+       "القيمة الحالية للتدفقات − التكلفة",
+       "قرار المشروع"
+      ],
+      [
+       "فترة الاسترداد",
+       "التكلفة ÷ التدفق السنوي",
+       "سرعة الاسترجاع"
+      ],
+      [
+       "نسبة الإنجاز",
+       "الفعلي ÷ الهدف",
+       "قياس الأداء"
+      ],
+      [
+       "القيمة المضافة",
+       "الربح التشغيلي بعد الضريبة − (رأس المال × تكلفته)",
+       "خلق القيمة"
+      ]
+     ],
+     "title": "أدوات E2"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Net present value",
+       "Present value of flows - cost",
+       "Project decision"
+      ],
+      [
+       "Payback",
+       "Cost / annual cash flow",
+       "Speed of recovery"
+      ],
+      [
+       "Achievement",
+       "Actual / target",
+       "Performance measure"
+      ],
+      [
+       "Value added",
+       "After-tax operating profit - (capital x its cost)",
+       "Value creation"
+      ]
+     ],
+     "title": "E2 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "E2 — إدارة الأداء",
+  "sub": "مادة Management الأولى بأوزانها الرسمية: نماذج الأعمال وخلق القيمة ٣٠٪، إدارة أداء الأفراد ٤٠٪، وإدارة المشروعات ٣٠٪ — بمشروع مُقيَّم وأداء فريق بالأرقام.",
+  "tree": [
+   {
+    "t": "نماذج الأعمال",
+    "kids": [
+     "القيمة المعروضة",
+     "المنظومة",
+     "خلق القيمة"
+    ]
+   },
+   {
+    "t": "أداء الأفراد",
+    "kids": [
+     "التوقعات",
+     "المهارات",
+     "التحفيز",
+     "التقييم"
+    ]
+   },
+   {
+    "t": "المشروعات",
+    "kids": [
+     "الدورة",
+     "المسار الحرج",
+     "التقييم",
+     "المخاطر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أكبر وزن في E2:",
+    "opts": [
+     "نماذج الأعمال",
+     "أداء الأفراد",
+     "المشروعات",
+     "متعادلة"
+    ],
+    "a": 1,
+    "why": "الأفراد ٤٠٪.",
+    "whyopt": [
+     "٣٠٪.",
+     "صحيح.",
+     "٣٠٪.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "١٨٠٬٠٠٠ × ٣٫١٧٠ =",
+    "opts": [
+     "٥٧٠٬٦٠٠",
+     "٥٤٠٬٠٠٠",
+     "٦٣٠٬٠٠٠",
+     "٤٩٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٧٠٬٦٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "صافي القيمة الحالية ٥٧٠٬٦٠٠ − ٥٠٠٬٠٠٠ =",
+    "opts": [
+     "٧٠٬٦٠٠",
+     "−٧٠٬٦٠٠",
+     "١٧٠٬٦٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٠٬٦٠٠ موجب.",
+    "whyopt": [
+     "صحيح.",
+     "إشارة خاطئة.",
+     "حساب خاطئ.",
+     "هذه التكلفة."
+    ]
+   },
+   {
+    "q": "المسار الحرج يحدد:",
+    "opts": [
+     "التكلفة",
+     "أقصر مدة للمشروع",
+     "الجودة",
+     "عدد الأفراد"
+    ],
+    "a": 1,
+    "why": "سلسلة الأنشطة التي تحدد المدة.",
+    "whyopt": [
+     "لا التكلفة.",
+     "صحيح.",
+     "لا الجودة.",
+     "لا العدد."
+    ]
+   },
+   {
+    "q": "مكافأة على الحجم وحده تؤدي إلى:",
+    "opts": [
+     "تحسين الجودة",
+     "خطر على الجودة",
+     "خفض التكلفة",
+     "زيادة التدريب"
+    ],
+    "a": 1,
+    "why": "تشجع الحجم على حساب الجودة.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "غير مؤكد.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "نموذج العمل يشرح:",
+    "opts": [
+     "التكلفة فقط",
+     "كيف تُخلق القيمة وتُحتفظ بها",
+     "الضرائب",
+     "الهيكل القانوني"
+    ],
+    "a": 1,
+    "why": "القيمة والاحتفاظ بها.",
+    "whyopt": [
+     "جزئي.",
+     "صحيح.",
+     "ليس جوهره.",
+     "ليس جوهره."
+    ]
+   },
+   {
+    "q": "فترة الاسترداد ٥٠٠٬٠٠٠ ÷ ١٨٠٬٠٠٠ =",
+    "opts": [
+     "٢٫٨ سنة",
+     "١٫٨ سنة",
+     "٣٫٨ سنة",
+     "٠٫٣٦ سنة"
+    ],
+    "a": 0,
+    "why": "٢٫٨ سنة.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "مقلوب."
+    ]
+   },
+   {
+    "q": "نجاح المشروع يقاس بـ:",
+    "opts": [
+     "الربح فقط",
+     "الوقت والتكلفة والجودة",
+     "عدد الاجتماعات",
+     "حجم الفريق"
+    ],
+    "a": 1,
+    "why": "المثلث الثلاثي.",
+    "whyopt": [
+     "جزئي.",
+     "صحيح.",
+     "ليس مقياسًا.",
+     "ليس مقياسًا."
+    ]
+   },
+   {
+    "q": "الخلل في التحفيز يُفسر:",
+    "opts": [
+     "فشل الأداء",
+     "نجاح الأداء",
+     "انخفاض التكلفة",
+     "زيادة المبيعات"
+    ],
+    "a": 0,
+    "why": "حافز لا يكافئ السلوك المطلوب.",
+    "whyopt": [
+     "صحيح.",
+     "العكس.",
+     "غير مؤكد.",
+     "غير مؤكد."
+    ]
+   },
+   {
+    "q": "تقييم المشروع بالربح المحاسبي بدل التدفق:",
+    "opts": [
+     "صحيح",
+     "خطأ شائع",
+     "أفضل",
+     "مطلوب"
+    ],
+    "a": 1,
+    "why": "التدفق النقدي المخصوم هو الصحيح.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "العكس.",
+     "غير مطلوب."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "E2 — Managing Performance",
+  "sub": "The first Management subject in its official weights: business models and value creation 30%, managing people performance 40% and managing projects 30%, with an appraised project and a measured team.",
+  "tree": [
+   {
+    "t": "Business models",
+    "kids": [
+     "Value proposition",
+     "Ecosystem",
+     "Value creation"
+    ]
+   },
+   {
+    "t": "People performance",
+    "kids": [
+     "Expectations",
+     "Skills",
+     "Motivation",
+     "Appraisal"
+    ]
+   },
+   {
+    "t": "Projects",
+    "kids": [
+     "Life cycle",
+     "Critical path",
+     "Appraisal",
+     "Risk"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The largest weight in E2 is:",
+    "opts": [
+     "Business models",
+     "People performance",
+     "Projects",
+     "Equal"
+    ],
+    "a": 1,
+    "why": "People at 40%.",
+    "whyopt": [
+     "30%.",
+     "Correct.",
+     "30%.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "180,000 x 3.170 equals:",
+    "opts": [
+     "570,600",
+     "540,000",
+     "630,000",
+     "490,000"
+    ],
+    "a": 0,
+    "why": "570,600.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "NPV = 570,600 - 500,000 equals:",
+    "opts": [
+     "70,600",
+     "-70,600",
+     "170,600",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "A positive 70,600.",
+    "whyopt": [
+     "Correct.",
+     "Wrong sign.",
+     "Wrong.",
+     "That is the cost."
+    ]
+   },
+   {
+    "q": "The critical path sets:",
+    "opts": [
+     "Cost",
+     "The shortest project duration",
+     "Quality",
+     "Headcount"
+    ],
+    "a": 1,
+    "why": "The chain of activities that fixes duration.",
+    "whyopt": [
+     "Not cost.",
+     "Correct.",
+     "Not quality.",
+     "Not headcount."
+    ]
+   },
+   {
+    "q": "A bonus on volume alone leads to:",
+    "opts": [
+     "Better quality",
+     "A quality risk",
+     "Lower cost",
+     "More training"
+    ],
+    "a": 1,
+    "why": "It rewards volume at the expense of quality.",
+    "whyopt": [
+     "The opposite.",
+     "Correct.",
+     "Uncertain.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "A business model explains:",
+    "opts": [
+     "Cost only",
+     "How value is created and retained",
+     "Tax",
+     "Legal structure"
+    ],
+    "a": 1,
+    "why": "Value creation and retention.",
+    "whyopt": [
+     "Partial.",
+     "Correct.",
+     "Not its core.",
+     "Not its core."
+    ]
+   },
+   {
+    "q": "Payback = 500,000 / 180,000 equals:",
+    "opts": [
+     "2.8 years",
+     "1.8 years",
+     "3.8 years",
+     "0.36 years"
+    ],
+    "a": 0,
+    "why": "2.8 years.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Inverted."
+    ]
+   },
+   {
+    "q": "Project success is measured by:",
+    "opts": [
+     "Profit only",
+     "Time, cost and quality",
+     "Meeting count",
+     "Team size"
+    ],
+    "a": 1,
+    "why": "The three-way triangle.",
+    "whyopt": [
+     "Partial.",
+     "Correct.",
+     "Not a measure.",
+     "Not a measure."
+    ]
+   },
+   {
+    "q": "A motivation defect explains:",
+    "opts": [
+     "Performance failure",
+     "Performance success",
+     "Lower cost",
+     "Higher sales"
+    ],
+    "a": 0,
+    "why": "An incentive that does not reward the required behaviour.",
+    "whyopt": [
+     "Correct.",
+     "The opposite.",
+     "Uncertain.",
+     "Uncertain."
+    ]
+   },
+   {
+    "q": "Appraising a project on accounting profit instead of cash flow is:",
+    "opts": [
+     "Correct",
+     "A common error",
+     "Better",
+     "Required"
+    ],
+    "a": 1,
+    "why": "Discounted cash flow is the right basis.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "The opposite.",
+     "Not required."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

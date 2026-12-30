@@ -63,101 +63,101 @@
    "ar": [
     {
      "type": "h",
-     "t": "أ) معلومات التكلفة (١٢–١٨٪)"
+     "t": "أ) محاسبة التكاليف للقرار والرقابة (٣٠٪)"
     },
     {
      "type": "p",
-     "t": "التكلفة تُصنف بالسلوك (متغيرة وثابتة ومختلطة ومتدرجة)، وبالتتبع (مباشرة وغير مباشرة)، وبالوظيفة. والأنظمة: أوامر التشغيل للمشروعات، والمراحل للإنتاج المتسلسل، والتكلفة على أساس الأنشطة عندما تختلف الدفعات والتجهيزات. والتكلفة المعيارية تُحدد لكل عنصر بكميته وسعره وتُستخدم للرقابة."
+     "t": "أول سؤال في المادة: لماذا نحسب التكلفة؟ لأربعة أسباب — تقييم المخزون والتقارير، والتسعير، والرقابة على الأداء، وقرار المفاضلة بين البدائل. وكل سبب يطلب درجة مختلفة من التفصيل: التقارير تحتاج تكلفة كاملة، والقرار يحتاج تكلفة مستقبلية مختلفة، والرقابة تحتاج معيارًا ومقارنة."
+    },
+    {
+     "type": "p",
+     "t": "والتكلفة تُصنف بالسلوك (متغيرة وثابتة ومختلطة ومتدرجة) وبالتتبع (مباشرة وغير مباشرة) وبالوظيفة. وأنظمة التكلفة تتبع طبيعة النشاط: أوامر التشغيل للمشروعات، والمراحل للإنتاج المتسلسل، والتكلفة على أساس الأنشطة عندما تختلف الدفعات والتجهيزات. والتكلفة المعيارية تحدد لكل عنصر كمية وسعرًا، والانحرافات تقارن الفعلي بالمعيار: سعر وكمية للمواد، ومعدل وكفاءة للعمالة، وإنفاق وكفاءة للتكاليف غير المباشرة."
     },
     {
      "type": "h",
-     "t": "ب) الموازنات (١٧–٢٥٪)"
+     "t": "ب) الموازنات والرقابة بالموازنة (٢٥٪)"
     },
     {
      "type": "p",
-     "t": "الموازنة الشاملة تبدأ بالمبيعات ثم الإنتاج ثم المواد والعمالة والتكاليف غير المباشرة، وتنتهي بالموازنة النقدية والقوائم المخططة. والموازنة المرنة تُعاد صياغتها عند الحجم الفعلي، والموازنة المستمرة تُحدَّث دوريًا، والصفرية تبدأ من الصفر."
+     "t": "الموازنة أداة تخطيط ورقابة معًا: تخطط للأرقام ثم تقيس بها الأداء. والموازنة الشاملة تبدأ بالمبيعات ثم الإنتاج والموارد والتكاليف غير المباشرة وتنتهي بالموازنة النقدية والقوائم المخططة، والمرنة تُعاد صياغتها عند الحجم الفعلي، والمستمرة تُحدَّث دوريًا، والصفرية تبدأ من الصفر وتطلب تبرير كل بند."
+    },
+    {
+     "type": "p",
+     "t": "والجانب السلوكي والحوكمة جزء من الامتحان: المشاركة ترفع الالتزام، والموازنة المفروضة تخفضه، والأهداف الصعبة بلا موارد تدفع إلى التلاعب. والرقابة بالموازنة تفصل انحراف الحجم عن انحراف الأداء وتنسب كل انحراف إلى من يستطيع التأثير فيه."
     },
     {
      "type": "h",
-     "t": "ج) تحليل الأداء (١٧–٢٥٪)"
+     "t": "ج) القرارات التجارية قصيرة الأجل (٣٠٪)"
     },
     {
      "type": "p",
-     "t": "الانحرافات: سعر وكمية للمواد، ومعدل وكفاءة للعمالة، وإنفاق وكفاءة للتكاليف غير المباشرة. والنسب: السيولة والرفع والنشاط والربحية. والقاعدة أن الانحراف يُفسر بسببه ويُنسب لمسؤوله، والنسبة تُقرأ مع سياقها الزمني."
+     "t": "القرار قصير الأجل يُبنى على التكلفة الملائمة: مستقبلية وتختلف بين البدائل. التكلفة الغارقة تُستبعد لأنها حدثت، وتكلفة الفرصة تُدخل لأنها تمثل البديل المتنازل عنه. ويُستخدم ذلك في الطلبات الخاصة، والصنع أو الشراء، والإضافة أو السحب، والبيع أو التصنيع الإضافي."
+    },
+    {
+     "type": "p",
+     "t": "والطاقة قيد حاكم: طلب بسعر أقل من التكلفة الكاملة قد يكون مربحًا بالطاقة الفائضة، ويصبح خاطئًا إذا استهلك طاقة مطلوبة لعميل أعلى سعرًا. وفي هذه الحالة تكلفة الفرصة هي الهامش المفقود، وهي التي تحكم القرار لا التكلفة المتغيرة."
     },
     {
      "type": "h",
-     "t": "د) المعايير والحوكمة والضرائب (١٢–١٨٪)"
+     "t": "د) التعامل مع عدم التأكد في المدى القصير (١٥٪)"
     },
     {
      "type": "p",
-     "t": "تطبيق معايير التقارير على موقف: الاعتراف بالإيراد، تقييم المخزون بالأقل من التكلفة والقيمة القابلة للتحقق، الإهلاك، والالتزامات المحتملة. والحوكمة والسلوك الأخلاقي في إعداد المعلومات. وأثر الضريبة على القرار: الضريبة على الربح تُحسب بعد الفوائد في قرارات التمويل، وضريبة المبيعات لا تدخل في الإيراد."
-    },
-    {
-     "type": "h",
-     "t": "هـ) القرارات قصيرة الأجل (١٧–٢٥٪)"
+     "t": "الأرقام المستقبلية تقديرات، فتُختبر بأكثر من أسلوب: تحليل الحساسية لتغير متغير واحد، والسيناريوهات (أفضل/أساسي/أسوأ)، والقيمة المتوقعة بالاحتمالات، ومعامل التكافؤ المؤكد الذي يعادل التدفق المخاطر بتدفق مؤكد أقل."
     },
     {
      "type": "p",
-     "t": "التكاليف الملائمة مستقبلية وتختلف بين البدائل؛ الغارقة تُستبعد وتكلفة الفرصة تُدخل. وتُستخدم في الطلبات الخاصة، والصنع أو الشراء، والبيع أو التصنيع الإضافي، والإضافة أو السحب. والتحليل الحدّي يقارن الإيراد الإضافي بالتكلفة الإضافية، والطاقة قيد أساسي."
-    },
-    {
-     "type": "h",
-     "t": "و) رأس المال العامل (٧–١٣٪)"
-    },
-    {
-     "type": "p",
-     "t": "دورة التحويل النقدي = أيام المخزون + أيام المدينين − أيام الدائنين، وهي المقياس الذي يفسر لماذا تتعثر شركة رابحة. ومصادر التمويل قصير الأجل: ائتمان الموردين، السحب على المكشوف، القروض قصيرة الأجل، خصم الأوراق. وتكلفة فقدان الخصم النقدي تُحسب سنويًا للمقارنة."
+     "t": "والقاعدة: قرار كبير لا يُبنى على تقدير واحد، بل على نطاق نتائج. ولو كانت التوصية تنقلب بتغير ٥٪ في فرض واحد، فالتوصية هشة ويجب ذكر ذلك صراحة في الإجابة."
     }
    ],
    "en": [
     {
      "type": "h",
-     "t": "A) Costing information (12-18%)"
+     "t": "A) Cost accounting for decision and control (30%)"
     },
     {
      "type": "p",
-     "t": "Cost is classified by behaviour (variable, fixed, mixed, step), by traceability (direct, indirect) and by function. Systems are job order for projects, process costing for continuous production, and activity-based costing where batches and setups differ. Standard cost sets quantity and price for each element and serves control."
+     "t": "The first question in the subject: why compute cost at all? Four reasons: inventory valuation and reporting, pricing, performance control, and choosing between alternatives. Each reason needs a different degree of detail: reporting needs full cost, a decision needs future differing cost, and control needs a standard and a comparison."
+    },
+    {
+     "type": "p",
+     "t": "Cost is classified by behaviour (variable, fixed, mixed, step), by traceability (direct, indirect) and by function. Costing systems follow the activity: job order for projects, process costing for continuous production, and activity-based costing where batches and setups differ. Standard cost sets a quantity and a price per element, and variances compare actual with standard: material price and usage, labour rate and efficiency, overhead spending and efficiency."
     },
     {
      "type": "h",
-     "t": "B) Budgets (17-25%)"
+     "t": "B) Budgeting and budgetary control (25%)"
     },
     {
      "type": "p",
-     "t": "The master budget runs from sales to production, materials, labour and overhead, ending in the cash budget and pro forma statements. The flexible budget is restated at actual volume, the rolling budget is updated periodically, and zero-based budgeting starts from zero."
+     "t": "A budget is a planning and control tool at once: it plans the numbers and then measures performance against them. The master budget runs from sales to production, resources and overhead, ending in the cash budget and pro forma statements; the flexible budget is restated at actual volume, the rolling budget is updated periodically, and zero-based budgeting justifies every line from zero."
+    },
+    {
+     "type": "p",
+     "t": "Behaviour and governance are examined too: participation raises commitment, an imposed budget lowers it, and hard targets without resources push people towards manipulation. Budgetary control separates the volume variance from the performance variance and attributes each variance to whoever can influence it."
     },
     {
      "type": "h",
-     "t": "C) Performance analysis (17-25%)"
+     "t": "C) Short-term commercial decision making (30%)"
     },
     {
      "type": "p",
-     "t": "Variances cover material price and usage, labour rate and efficiency, and overhead spending and efficiency. Ratios cover liquidity, leverage, activity and profitability. A variance is explained by its cause and attributed to its owner, and a ratio is read in its time context."
+     "t": "A short-term decision rests on relevant cost: future and differing between alternatives. Sunk cost is excluded because it has happened, and opportunity cost is included because it is the alternative given up. This drives special orders, make-or-buy, add-or-drop and sell-or-process-further."
+    },
+    {
+     "type": "p",
+     "t": "Capacity is the binding constraint: an order below full cost may be profitable with idle capacity and wrong when it consumes capacity wanted by a higher-priced customer. In that case opportunity cost, the lost contribution, governs the decision rather than variable cost."
     },
     {
      "type": "h",
-     "t": "D) Standards, governance and tax (12-18%)"
+     "t": "D) Dealing with uncertainty in the short term (15%)"
     },
     {
      "type": "p",
-     "t": "Applying reporting standards to a situation: revenue recognition, inventory at the lower of cost and net realisable value, depreciation and contingent liabilities. Governance and ethical conduct in preparing information. Tax affects decisions: tax on profit is computed after interest in financing decisions, and sales tax is excluded from revenue."
-    },
-    {
-     "type": "h",
-     "t": "E) Short-term decisions (17-25%)"
+     "t": "Future numbers are estimates, so they are tested several ways: sensitivity on one variable, scenarios (best, base, worst), expected value with probabilities, and the certainty-equivalent factor that trades a risky flow for a smaller certain one."
     },
     {
      "type": "p",
-     "t": "Relevant costs are future and differ between alternatives; sunk cost is excluded and opportunity cost included. They drive special orders, make-or-buy, sell-or-process-further and add-or-drop. Marginal analysis compares incremental revenue with incremental cost, and capacity is the binding constraint."
-    },
-    {
-     "type": "h",
-     "t": "F) Working capital (7-13%)"
-    },
-    {
-     "type": "p",
-     "t": "The cash conversion cycle is inventory days plus receivable days minus payable days, and it explains why a profitable company stalls. Short-term finance comes from trade credit, overdraft, short-term loans and bill discounting, and the annual cost of losing a cash discount is computed for comparison."
+     "t": "The rule: a large decision is not built on a single estimate but on a range of outcomes. If the recommendation flips on a 5% change in one assumption, it is fragile and the answer must say so explicitly."
     }
    ]
   },
@@ -512,7 +512,7 @@
  ],
  "ar": {
   "title": "P1 — المحاسبة الإدارية",
-  "sub": "مادة Operational الثانية: إعداد معلومات التكلفة، الموازنات، تحليل الأداء، المعايير والحوكمة والضرائب، القرارات قصيرة الأجل، ورأس المال العامل — بالأوزان الرسمية ومثال محلول كامل.",
+  "sub": "مادة Operational الثانية بأوزانها الرسمية: محاسبة التكاليف للقرار والرقابة ٣٠٪، الموازنات والرقابة بالموازنة ٢٥٪، القرارات التجارية قصيرة الأجل ٣٠٪، وعدم التأكد ١٥٪ — بمثال محلول كامل.",
   "tree": [
    {
     "t": "التكلفة",
@@ -841,7 +841,7 @@
  },
  "en": {
   "title": "P1 — Management Accounting",
-  "sub": "The second Operational subject: costing information, budgets, performance analysis, standards, governance and tax, short-term decisions and working capital, with official weights and a full worked case.",
+  "sub": "The second Operational subject in its official weights: cost accounting for decision and control 30%, budgeting and budgetary control 25%, short-term commercial decisions 30% and uncertainty 15%, fully worked.",
   "tree": [
    {
     "t": "Costing",

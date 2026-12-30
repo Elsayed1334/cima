@@ -1,0 +1,807 @@
+{
+ "slug": "f3",
+ "crumb_ar": "إتقان CIMA · Strategic · F3",
+ "crumb_en": "Itqan CIMA · Strategic · F3",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "F3 هي مادة التمويل والتقييم في المستوى الأعلى، وأوزانها: قرارات السياسة المالية ١٥٪، مصادر الأموال طويلة الأجل ٢٥٪، المخاطر المالية ٢٠٪، وتقييم الأعمال ٤٠٪. وأكبر وزن للتقييم — فالمستوى الأعلى يُسأل فيه: كم تساوي المنشأة، ولماذا؟"
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: القيمة هي التدفق النقدي المستقبلي مخصومًا بمخاطرته. وكل ما تفعله السياسة المالية (تمويل، تحوط، توزيع) يُقاس بأثره على هذه القيمة لا على الربح السنوي وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "F3 is the finance and valuation subject at the highest level, weighted financial policy decisions 15%, sources of long-term funds 25%, financial risks 20% and business valuation 40%. The largest weight is valuation, because the top level asks what the business is worth and why."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: value is future cash flow discounted for its risk. Everything financial policy does, financing, hedging and distribution, is judged by its effect on that value rather than on the annual profit alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) قرارات السياسة المالية (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "السياسة المالية تحدد مزيج التمويل وسياسة التوزيع: توزيعات نقدية أو إعادة شراء أسهم، والحفاظ على تصنيف ائتماني وهيكل مستهدف. والقيود: التعهدات في عقود الدين، وتوافر النقد، وتوقعات المساهمين. والقرار يُقاس بأثره على تكلفة رأس المال لا على تفضيل الإدارة."
+    },
+    {
+     "type": "h",
+     "t": "ب) مصادر الأموال طويلة الأجل (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "المصادر: أسهم عادية، وأسهم ممتازة، وسندات، وقروض طويلة، وتأجير تمويلي، وأرباح محتجزة. ولكل مصدر تكلفة ومخاطرة ومرونة: الدين أرخص بعد الضريبة لكنه يزيد الرفع والتعهدات؛ وحقوق الملكية لا تُلزم بسداد لكنها تُميّع الملكية وتكلفتها أعلى."
+    },
+    {
+     "type": "h",
+     "t": "ج) المخاطر المالية (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "مخاطر سعر الفائدة (تغيّر قيمة الدين بتغيّر السوق)، ومخاطر العملة (تغيّر التدفقات بتغيّر سعر الصرف)، ومخاطر السيولة (عدم القدرة على السداد في موعده). وتُدار بالتحوط: اتفاقية سعر فائدة، أو عقد آجل أو خيار عملة، أو مطابقة الأصول والالتزامات. والتحوط ينقل المخاطرة ولا يخلق ربحًا."
+    },
+    {
+     "type": "h",
+     "t": "د) تقييم الأعمال (٤٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الطرق: التدفقات النقدية المخصومة (القيمة الحالية للتدفقات الحرة بمعدل يعكس المخاطرة، وتُضاف القيمة النهائية)، ومضاعف الربح (القيمة = الربح × مضاعف مشابهي القطاع)، وتوزيعات النمو (القيمة = التوزيع القادم ÷ (تكلفة حقوق الملكية − النمو))، وصافي الأصول. والنتيجة نطاق لا رقم واحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Financial policy decisions (15%)"
+    },
+    {
+     "type": "p",
+     "t": "Financial policy sets the financing mix and the distribution policy: cash dividends or buybacks, while protecting a credit rating and a target structure. The constraints are debt covenants, cash availability and shareholder expectations. The decision is judged by its effect on the cost of capital, not on management preference."
+    },
+    {
+     "type": "h",
+     "t": "B) Sources of long-term funds (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Sources are ordinary shares, preference shares, bonds, long-term loans, finance leases and retained earnings. Each carries a cost, a risk and a flexibility: debt is cheaper after tax but raises gearing and covenants, while equity needs no repayment but dilutes ownership and costs more."
+    },
+    {
+     "type": "h",
+     "t": "C) Financial risks (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Interest rate risk changes the value of debt as rates move, currency risk changes cash flows as rates move, and liquidity risk is the inability to pay on time. They are managed by hedging with interest rate agreements, currency forwards or options, or by matching assets and liabilities. Hedging transfers risk and creates no profit."
+    },
+    {
+     "type": "h",
+     "t": "D) Business valuation (40%)"
+    },
+    {
+     "type": "p",
+     "t": "The methods are discounted cash flow, the present value of free flows at a risk-reflecting rate plus a terminal value; the earnings multiple, being profit times a peer multiple; the dividend growth model, being the next dividend over the cost of equity less growth; and net assets. The result is a range, not one number."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل: عرض استحواذ، أو تقييم حصة قبل بيع، أو قرار تحوط. والخطأ الشائع أن تُقيَّم منشأة بمضاعف واحد بلا مقارنة بمشابهيها ولا بفحص جودة الأرباح (هل هي نقدية أم محاسبية؟)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice F3 is an acquisition offer, valuing a stake before sale, or a hedging decision. The common error is valuing on a single multiple with no peer comparison and no check on earnings quality, whether the profit is cash-backed or accounting."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقييم: تدفق نقدي حر متوقع ١٬٢٠٠٬٠٠٠، نمو ٣٪، معدل خصم ١١٪، وربح ٩٠٠٬٠٠٠ ومضاعف القطاع ٨."
+    },
+    {
+     "type": "calc",
+     "title": "التقييم بالتدفق المخصوم",
+     "lines": [
+      [
+       "القيمة النهائية = ١٬٢٠٠٬٠٠٠ × ١٫٠٣ ÷ (٠٫١١ − ٠٫٠٣)",
+       "١٥٬٤٥٠٬٠٠٠"
+      ],
+      [
+       "خصمها سنة واحدة ÷ ١٫١١",
+       "١٣٬٩١٩٬٠٠٠"
+      ],
+      [
+       "قيمة السنة القادمة المخصومة = ١٬٢٠٠٬٠٠٠ ÷ ١٫١١",
+       "١٬٠٨١٬٠٠٠"
+      ],
+      [
+       "القيمة التقديرية",
+       "١٥٬٠٠٠٬٠٠٠ تقريبًا"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التقييم بالمضاعف والمقارنة",
+     "lines": [
+      [
+       "٩٠٠٬٠٠٠ × ٨",
+       "٧٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق عن التدفق المخصوم",
+       "أكثر من الضعف"
+      ],
+      [
+       "السبب المحتمل",
+       "المضاعف لا يعكس النمو ولا المخاطرة"
+      ],
+      [
+       "قرار",
+       "استخدم نطاقًا وافحص جودة الأرباح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الطريقتان تعطيان ١٥ مليونًا و٧٫٢ مليونًا — والفارق يعني أن المضاعف وحده مضلل. الحكم السليم: نطاق مع سبب الفارق، وفحص هل الربح ٩٠٠٬٠٠٠ مدعوم بتدفق نقدي فعلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuation: free cash flow of 1,200,000 expected, growth 3%, discount rate 11%, profit 900,000 and a sector multiple of 8."
+    },
+    {
+     "type": "calc",
+     "title": "Discounted cash flow valuation",
+     "lines": [
+      [
+       "Terminal value = 1,200,000 x 1.03 / (0.11 - 0.03)",
+       "15,450,000"
+      ],
+      [
+       "Discounted one year at 1.11",
+       "13,919,000"
+      ],
+      [
+       "Next-year flow discounted = 1,200,000 / 1.11",
+       "1,081,000"
+      ],
+      [
+       "Estimated value",
+       "about 15,000,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Multiple and comparison",
+     "lines": [
+      [
+       "900,000 x 8",
+       "7,200,000"
+      ],
+      [
+       "Gap to the discounted flow",
+       "More than double"
+      ],
+      [
+       "Likely reason",
+       "The multiple ignores growth and risk"
+      ],
+      [
+       "Decision",
+       "Use a range and test earnings quality"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the two methods give 15 million and 7.2 million, and the gap means the multiple alone is misleading. The sound judgement is a range with the reason for the gap, and a check on whether the 900,000 profit is actually cash-backed."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان: السياسة ١٥٪، المصادر ٢٥٪، المخاطر ٢٠٪، التقييم ٤٠٪.",
+      "القيمة = تدفق مستقبلي مخصوم بمخاطرته.",
+      "الدين أرخص بعد الضريبة لكنه يزيد الرفع والتعهدات.",
+      "التحوط ينقل المخاطرة ولا يخلق ربحًا.",
+      "طرق التقييم تعطي نطاقًا لا رقمًا واحدًا.",
+      "خطأ شائع: مضاعف واحد بلا مشابهين ولا فحص جودة أرباح.",
+      "خطأ شائع: تجاهل القيمة النهائية أو افتراض نمو أبدي مبالغ فيه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Weights: policy 15%, sources 25%, risks 20%, valuation 40%.",
+      "Value is future cash flow discounted for its risk.",
+      "Debt is cheaper after tax but raises gearing and covenants.",
+      "Hedging transfers risk and creates no profit.",
+      "Valuation methods give a range, not one number.",
+      "Common error: one multiple with no peers and no earnings quality check.",
+      "Common error: ignoring the terminal value or assuming implausible perpetual growth."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "F3 تجمع قرار التمويل وقرار التحوط وقرار التقييم في سؤال واحد: هل هذا القرار يزيد قيمة المنشأة أم يستهلكها؟ والقاعدة: كل تقييم بنطاق وسبب، وكل تحوط بغرض محدد، وكل تمويل بأثره على تكلفة رأس المال."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "F3 joins the financing, hedging and valuation decisions into one question: does this decision add value or consume it? The rule: every valuation is a range with a reason, every hedge has a stated purpose, and every financing choice is judged on the cost of capital."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "القيمة النهائية",
+       "التدفق × (١+ن) ÷ (الخصم − النمو)",
+       "التقييم"
+      ],
+      [
+       "القيمة بالمضاعف",
+       "الربح × مضاعف المشابهين",
+       "تقدير سريع"
+      ],
+      [
+       "القيمة بالتوزيعات",
+       "التوزيع القادم ÷ (التكلفة − النمو)",
+       "تقييم مساهم"
+      ],
+      [
+       "الرفع المالي",
+       "الدين ÷ حقوق الملكية",
+       "المخاطرة"
+      ]
+     ],
+     "title": "أدوات F3"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Terminal value",
+       "Flow x (1+g) / (discount - growth)",
+       "Valuation"
+      ],
+      [
+       "Value on a multiple",
+       "Profit x peer multiple",
+       "Quick estimate"
+      ],
+      [
+       "Dividend value",
+       "Next dividend / (cost - growth)",
+       "Shareholder valuation"
+      ],
+      [
+       "Gearing",
+       "Debt / equity",
+       "Risk"
+      ]
+     ],
+     "title": "F3 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "F3 — التمويل والتقييم",
+  "sub": "السياسة المالية ١٥٪، مصادر الأموال ٢٥٪، المخاطر المالية ٢٠٪، وتقييم الأعمال ٤٠٪ — بتقييم بطريقتين ونطاق قيمة مبرر.",
+  "tree": [
+   {
+    "t": "السياسة",
+    "kids": [
+     "مزيج التمويل",
+     "التوزيع",
+     "التعهدات"
+    ]
+   },
+   {
+    "t": "المصادر",
+    "kids": [
+     "أسهم",
+     "سندات",
+     "تأجير",
+     "محتجزة"
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     "الفائدة",
+     "العملة",
+     "السيولة",
+     "التحوط"
+    ]
+   },
+   {
+    "t": "التقييم",
+    "kids": [
+     "التدفقات",
+     "المضاعف",
+     "التوزيعات",
+     "صافي الأصول"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أكبر وزن في F3:",
+    "opts": [
+     "السياسة",
+     "المصادر",
+     "المخاطر",
+     "التقييم"
+    ],
+    "a": 3,
+    "why": "٤٠٪.",
+    "whyopt": [
+     "١٥٪.",
+     "٢٥٪.",
+     "٢٠٪.",
+     "صحيح."
+    ]
+   },
+   {
+    "q": "القيمة النهائية = ١٬٢٠٠٬٠٠٠ × ١٫٠٣ ÷ ٠٫٠٨ =",
+    "opts": [
+     "١٥٬٤٥٠٬٠٠٠",
+     "١٣٬٩١٩٬٠٠٠",
+     "٧٬٢٠٠٬٠٠٠",
+     "١٬٠٨١٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٥٬٤٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذه بعد الخصم.",
+     "هذه بالمضاعف.",
+     "هذه السنة الأولى."
+    ]
+   },
+   {
+    "q": "٩٠٠٬٠٠٠ × ٨ =",
+    "opts": [
+     "٧٬٢٠٠٬٠٠٠",
+     "١٥٬٤٥٠٬٠٠٠",
+     "١٬٠٨١٬٠٠٠",
+     "١٣٬٩١٩٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٬٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذه القيمة النهائية.",
+     "هذه السنة الأولى.",
+     "هذه المخصومة."
+    ]
+   },
+   {
+    "q": "التحوط:",
+    "opts": [
+     "ينقل المخاطرة",
+     "يخلق ربحًا",
+     "يلغي التكلفة",
+     "يزيد الإيراد"
+    ],
+    "a": 0,
+    "why": "ينقل ولا يخلق.",
+    "whyopt": [
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "تكلفة الدين بعد الضريبة:",
+    "opts": [
+     "أعلى من قبلها",
+     "أقل من قبلها",
+     "مساوية",
+     "لا تُحتسب"
+    ],
+    "a": 1,
+    "why": "الدرع الضريبي يخفضها.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "غير صحيح.",
+     "تُحتسب."
+    ]
+   },
+   {
+    "q": "التقييم يعطي:",
+    "opts": [
+     "رقمًا واحدًا",
+     "نطاقًا",
+     "صفرًا",
+     "الربح نفسه"
+    ],
+    "a": 1,
+    "why": "نطاقًا مع سبب.",
+    "whyopt": [
+     "غير واقعي.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "مخاطر السيولة:",
+    "opts": [
+     "عدم القدرة على السداد في موعده",
+     "تغيّر العملة",
+     "تغيّر الفائدة",
+     "تغيّر السعر"
+    ],
+    "a": 0,
+    "why": "عدم توافر النقد.",
+    "whyopt": [
+     "صحيح.",
+     "هذه عملة.",
+     "هذه فائدة.",
+     "هذه سوق."
+    ]
+   },
+   {
+    "q": "القيمة = التدفق ÷ (التكلفة − النمو) هي:",
+    "opts": [
+     "نموذج التوزيعات",
+     "المضاعف",
+     "صافي الأصول",
+     "الرفع"
+    ],
+    "a": 0,
+    "why": "نموذج جوردون.",
+    "whyopt": [
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "الدين أرخص من حقوق الملكية لكنه:",
+    "opts": [
+     "يزيد الرفع والتعهدات",
+     "يُميّع الملكية",
+     "لا يُسدد",
+     "لا يكلف شيئًا"
+    ],
+    "a": 0,
+    "why": "يزيد الرفع.",
+    "whyopt": [
+     "صحيح.",
+     "هذا Equity.",
+     "خطأ.",
+     "خطأ."
+    ]
+   },
+   {
+    "q": "جودة الأرباح تعني:",
+    "opts": [
+     "هل الربح مدعوم نقدًا",
+     "حجم الربح",
+     "لون التقرير",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "الدعم النقدي.",
+    "whyopt": [
+     "صحيح.",
+     "غير كافٍ.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "F3 — Financial Strategy and Valuation",
+  "sub": "Financial policy 15%, sources of funds 25%, financial risks 20% and business valuation 40%, with a two-method valuation and a justified value range.",
+  "tree": [
+   {
+    "t": "Policy",
+    "kids": [
+     "Mix",
+     "Distribution",
+     "Covenants"
+    ]
+   },
+   {
+    "t": "Sources",
+    "kids": [
+     "Shares",
+     "Bonds",
+     "Leases",
+     "Retained"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Interest",
+     "Currency",
+     "Liquidity",
+     "Hedging"
+    ]
+   },
+   {
+    "t": "Valuation",
+    "kids": [
+     "Cash flow",
+     "Multiple",
+     "Dividends",
+     "Net assets"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The largest weight in F3 is:",
+    "opts": [
+     "Policy",
+     "Sources",
+     "Risks",
+     "Valuation"
+    ],
+    "a": 3,
+    "why": "40%.",
+    "whyopt": [
+     "15%.",
+     "25%.",
+     "20%.",
+     "Correct."
+    ]
+   },
+   {
+    "q": "Terminal value = 1,200,000 x 1.03 / 0.08 equals:",
+    "opts": [
+     "15,450,000",
+     "13,919,000",
+     "7,200,000",
+     "1,081,000"
+    ],
+    "a": 0,
+    "why": "15,450,000.",
+    "whyopt": [
+     "Correct.",
+     "That is after discounting.",
+     "That is on a multiple.",
+     "That is year one."
+    ]
+   },
+   {
+    "q": "900,000 x 8 equals:",
+    "opts": [
+     "7,200,000",
+     "15,450,000",
+     "1,081,000",
+     "13,919,000"
+    ],
+    "a": 0,
+    "why": "7,200,000.",
+    "whyopt": [
+     "Correct.",
+     "That is the terminal value.",
+     "That is year one.",
+     "That is the discounted one."
+    ]
+   },
+   {
+    "q": "Hedging:",
+    "opts": [
+     "Transfers risk",
+     "Creates profit",
+     "Removes cost",
+     "Raises revenue"
+    ],
+    "a": 0,
+    "why": "It transfers and creates nothing.",
+    "whyopt": [
+     "Correct.",
+     "Untrue.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "The after-tax cost of debt is:",
+    "opts": [
+     "Higher than before tax",
+     "Lower than before tax",
+     "Equal",
+     "Not counted"
+    ],
+    "a": 1,
+    "why": "The tax shield lowers it.",
+    "whyopt": [
+     "The opposite.",
+     "Correct.",
+     "Untrue.",
+     "It is counted."
+    ]
+   },
+   {
+    "q": "Valuation produces:",
+    "opts": [
+     "One number",
+     "A range",
+     "Zero",
+     "The profit itself"
+    ],
+    "a": 1,
+    "why": "A range with a reason.",
+    "whyopt": [
+     "Unrealistic.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Liquidity risk is:",
+    "opts": [
+     "Inability to pay on time",
+     "Currency movement",
+     "Interest movement",
+     "Price movement"
+    ],
+    "a": 0,
+    "why": "Cash not being available.",
+    "whyopt": [
+     "Correct.",
+     "That is currency.",
+     "That is interest.",
+     "That is market."
+    ]
+   },
+   {
+    "q": "Value = flow / (cost - growth) is:",
+    "opts": [
+     "The dividend model",
+     "The multiple",
+     "Net assets",
+     "Gearing"
+    ],
+    "a": 0,
+    "why": "The Gordon model.",
+    "whyopt": [
+     "Correct.",
+     "Untrue.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Debt is cheaper than equity but it:",
+    "opts": [
+     "Raises gearing and covenants",
+     "Dilutes ownership",
+     "Is never repaid",
+     "Costs nothing"
+    ],
+    "a": 0,
+    "why": "It raises gearing.",
+    "whyopt": [
+     "Correct.",
+     "That is equity.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Earnings quality means:",
+    "opts": [
+     "Whether profit is cash-backed",
+     "The size of profit",
+     "The report colour",
+     "The branch count"
+    ],
+    "a": 0,
+    "why": "Cash backing.",
+    "whyopt": [
+     "Correct.",
+     "Not enough.",
+     "Untrue.",
+     "Untrue."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

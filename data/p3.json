@@ -1,0 +1,805 @@
+{
+ "slug": "p3",
+ "crumb_ar": "إتقان CIMA · Strategic · P3",
+ "crumb_en": "Itqan CIMA · Strategic · P3",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P3 هي مادة المخاطر في المستوى الأعلى، وأوزانها متساوية: مخاطر المؤسسة ٢٥٪، المخاطر الاستراتيجية ٢٥٪، الرقابة الداخلية ٢٥٪، ومخاطر الأمن السيبراني ٢٥٪."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: المخاطرة ليست شيئًا يُلغى بل شيئًا يُختار بوعي. والقرار الصحيح ليس «أقل مخاطرة» بل «مخاطرة مفهومة بعائد يستحقها». والمحاسب الإداري هنا هو من يترجم المخاطرة إلى رقم: احتمال وأثر، وتكلفة معالجة مقابل خسارة متوقعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P3 is the risk subject at the highest level, with equal weights: enterprise risk 25%, strategic risk 25%, internal control 25% and cyber risk 25%."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: risk is not something to eliminate but something to choose knowingly. The right decision is not the lowest risk but a understood risk with a return that justifies it. The management accountant translates risk into numbers: probability and impact, and the cost of treatment against the expected loss."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) مخاطر المؤسسة (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "إدارة المخاطر المؤسسية تُنظِّم المخاطر في إطار واحد: تحديد، تقييم (احتمال × أثر)، ثم معالجة بأحد أربعة: التجنب أو التخفيف أو النقل (تأمين أو تحوط) أو القبول. ويُبنى سجل مخاطر يُراجع دوريًا، وتُربط المخاطرة بقدرة المنشأة على تحمل الخسارة (شهية المخاطرة)."
+    },
+    {
+     "type": "h",
+     "t": "ب) المخاطر الاستراتيجية (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "هي المخاطر التي تصيب الفرضيات نفسها: دخول منافس جديد، أو تغيّر تقني، أو تنظيمي، أو سلوك عميل. وأخطرها ما لا يظهر في القوائم: نموذج عمل يُستهلك ببطء. وتُدار بمراقبة الفرضيات وبالمرونة: بدائل جاهزة وخيارات مؤجلة ومنصات متعددة."
+    },
+    {
+     "type": "h",
+     "t": "ج) الرقابة الداخلية (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الإطار: بيئة رقابية، وتقييم مخاطر، وأنشطة رقابية، ومعلومات واتصال، ومتابعة. والأنشطة تشمل الفصل بين المهام، والتصريح، والمطابقات، والجرد، وحدود الصلاحيات. والرقابة تُختبر لا تُفترض: عيّنة، وانحراف متوقع، وقرار. وتكلفة الرقابة تُوازن بحجم الخسارة المحتملة."
+    },
+    {
+     "type": "h",
+     "t": "د) مخاطر الأمن السيبراني (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "التهديدات: تصيد، وبرمجيات فدية، واختراق بيانات، واحتيال تحويل. والضوابط: مصادقة متعددة، وتقسيم الصلاحيات، ونسخ احتياطي مُختبر، وتشفير، وخطة استجابة واستمرارية. والمخاطرة ليست تقنية فقط: أغلب الحوادث تبدأ من خطأ بشري أو صلاحية زائدة، والمسؤولية الإدارية تبقى على الإدارة لا على قسم التقنية."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Enterprise risk (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Enterprise risk management frames all risk in one system: identify, assess as probability times impact, then treat by avoidance, mitigation, transfer through insurance or hedging, or acceptance. A risk register is reviewed periodically, and risk is tied to how much loss the organisation can bear, its risk appetite."
+    },
+    {
+     "type": "h",
+     "t": "B) Strategic risk (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Strategic risk strikes the assumptions themselves: a new entrant, a technology shift, regulation or customer behaviour. The most dangerous kind does not appear in the statements, a business model eroding slowly. It is managed by monitoring assumptions and by flexibility: ready alternatives, deferred options and multiple platforms."
+    },
+    {
+     "type": "h",
+     "t": "C) Internal control (25%)"
+    },
+    {
+     "type": "p",
+     "t": "The framework runs through the control environment, risk assessment, control activities, information and communication, and monitoring. Activities include segregation of duties, authorisation, reconciliation, counting and limits of authority. Controls are tested rather than assumed: a sample, an expected deviation and a decision. Control cost is weighed against the potential loss."
+    },
+    {
+     "type": "h",
+     "t": "D) Cyber risk (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Threats include phishing, ransomware, data breach and payment fraud. Controls include multi-factor authentication, least privilege, tested backups, encryption and an incident response and continuity plan. The risk is not purely technical: most incidents begin with human error or excessive access, and management accountability stays with management rather than the IT department."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل: سجل مخاطر يُعرض على مجلس، أو تقييم ضابط رقابي، أو قرار تأمين. والخطأ الشائع أن تُصنَّف المخاطرة بوصف لفظي («عالية») بلا رقم، فلا يمكن مقارنتها ولا متابعتها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice P3 is a risk register presented to a board, an assessment of one control or an insurance decision. The common error is grading risk with a word such as high and no number, which makes it impossible to compare or track."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "سجل مخاطر: ثلاثة مخاطر باحتمال وأثر، وشهية مخاطرة ٢٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "التقييم بالخسارة المتوقعة",
+     "lines": [
+      [
+       "اختراق بيانات: احتمال ٢٠٪ × أثر ٥٬٠٠٠٬٠٠٠",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "توقف نظام: ١٠٪ × ٤٬٠٠٠٬٠٠٠",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "احتيال تحويل: ٣٠٪ × ٥٠٠٬٠٠٠",
+       "١٥٠٬٠٠٠"
+      ],
+      [
+       "الإجمالي المتوقع",
+       "١٬٥٥٠٬٠٠٠ — داخل الشهية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "جدوى المعالجة والرقابة",
+     "lines": [
+      [
+       "تخفيف الاختراق بمصادقة متعددة: تكلفة ٢٠٠٬٠٠٠",
+       "يخفض الاحتمال إلى ٥٪"
+      ],
+      [
+       "الخسارة المتوقعة بعد التخفيف",
+       "٢٥٠٬٠٠٠"
+      ],
+      [
+       "الوفر = ٧٥٠٬٠٠٠ − ٢٠٠٬٠٠٠",
+       "٥٥٠٬٠٠٠ → المعالجة مجدية"
+      ],
+      [
+       "اختبار رقابة على ٥٠ عملية: ٣ انحرافات",
+       "معدل انحراف ٦٪ → يحتاج تعزيزًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الاختراق هو الخطر الأول بالقيمة المتوقعة، والتخفيف يعطي وفرًا صافيًا ٥٥٠٬٠٠٠. ومعدل انحراف ٦٪ في عينة ٥٠ يعني أن الضابط يعمل جزئيًا، ولا يجوز الاعتماد عليه كليًا حتى يُصحح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A risk register with three risks, and a risk appetite of 2,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "Assessing by expected loss",
+     "lines": [
+      [
+       "Data breach: 20% x 5,000,000",
+       "1,000,000"
+      ],
+      [
+       "System outage: 10% x 4,000,000",
+       "400,000"
+      ],
+      [
+       "Payment fraud: 30% x 500,000",
+       "150,000"
+      ],
+      [
+       "Expected total",
+       "1,550,000, inside the appetite"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Treatment and control testing",
+     "lines": [
+      [
+       "Mitigating the breach with multi-factor authentication at 200,000",
+       "Lowers probability to 5%"
+      ],
+      [
+       "Expected loss after mitigation",
+       "250,000"
+      ],
+      [
+       "Saving = 750,000 - 200,000",
+       "550,000, so treatment pays"
+      ],
+      [
+       "Control test on 50 transactions with 3 exceptions",
+       "A 6% deviation rate, so strengthen it"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the breach is the top risk by expected value, and mitigation returns a net 550,000. A 6% deviation on a sample of 50 means the control works only partly and cannot be relied on until corrected."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان متساوية ٢٥٪ لكل مجال.",
+      "المخاطرة = احتمال × أثر، وتُقارن بشهية المخاطرة.",
+      "المعالجة: تجنب أو تخفيف أو نقل أو قبول.",
+      "الرقابة تُختبر بعينة لا تُفترض.",
+      "أخطر المخاطر الاستراتيجية ما لا يظهر في القوائم.",
+      "خطأ شائع: الاعتماد على وصف لفظي بلا رقم.",
+      "خطأ شائع: ترك المخاطرة السيبرانية لقسم التقنية وحده."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Equal weights of 25% in each area.",
+      "Risk equals probability times impact and is compared with appetite.",
+      "Treatment is avoidance, mitigation, transfer or acceptance.",
+      "Controls are tested on a sample, never assumed.",
+      "The most dangerous strategic risk does not appear in the statements.",
+      "Common error: grading risk with a word and no number.",
+      "Common error: leaving cyber risk to the IT department alone."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P3 تحوّل المخاطرة من قلق إلى رقم: احتمال وأثر وخسارة متوقعة وتكلفة معالجة. والقاعدة: كل مخاطرة في السجل لها مالك، وضابط، ومؤشر، وقرار مكتوب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P3 turns risk from anxiety into a number: probability, impact, expected loss and treatment cost. The rule: every risk on the register has an owner, a control, an indicator and a written decision."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "الخسارة المتوقعة",
+       "الاحتمال × الأثر",
+       "ترتيب المخاطر"
+      ],
+      [
+       "الوفر من المعالجة",
+       "الخسارة المتوقعة قبل − بعد − تكلفة المعالجة",
+       "قرار المعالجة"
+      ],
+      [
+       "معدل الانحراف",
+       "الانحرافات ÷ العينة",
+       "فاعلية الرقابة"
+      ],
+      [
+       "شهية المخاطرة",
+       "أقصى خسارة مقبولة",
+       "حد القرار"
+      ]
+     ],
+     "title": "أدوات P3"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Expected loss",
+       "Probability x impact",
+       "Ranking risks"
+      ],
+      [
+       "Saving from treatment",
+       "Expected loss before - after - treatment cost",
+       "Treatment decision"
+      ],
+      [
+       "Deviation rate",
+       "Exceptions / sample",
+       "Control effectiveness"
+      ],
+      [
+       "Risk appetite",
+       "Maximum acceptable loss",
+       "Decision threshold"
+      ]
+     ],
+     "title": "P3 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "P3 — إدارة المخاطر",
+  "sub": "مخاطر المؤسسة ٢٥٪، المخاطر الاستراتيجية ٢٥٪، الرقابة الداخلية ٢٥٪، ومخاطر الأمن السيبراني ٢٥٪ — بسجل مخاطر محسوب بالخسارة المتوقعة وجدوى معالجة.",
+  "tree": [
+   {
+    "t": "مخاطر المؤسسة",
+    "kids": [
+     "التحديد",
+     "التقييم",
+     "المعالجة",
+     "الشهية"
+    ]
+   },
+   {
+    "t": "المخاطر الاستراتيجية",
+    "kids": [
+     "المنافس",
+     "التقنية",
+     "التنظيم",
+     "نموذج العمل"
+    ]
+   },
+   {
+    "t": "الرقابة",
+    "kids": [
+     "الفصل بين المهام",
+     "الاختبار",
+     "التكلفة"
+    ]
+   },
+   {
+    "t": "السيبراني",
+    "kids": [
+     "التصيد",
+     "الفدية",
+     "الاستجابة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أوزان P3:",
+    "opts": [
+     "متفاوتة",
+     "متساوية ٢٥٪",
+     "٢٥٪ و٧٥٪",
+     "٥٠٪ و٥٠٪"
+    ],
+    "a": 1,
+    "why": "أربعة مجالات متساوية.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "٢٠٪ × ٥٬٠٠٠٬٠٠٠ =",
+    "opts": [
+     "١٬٠٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "١٬٥٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٬٠٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "هذا التوقف.",
+     "هذا الإجمالي."
+    ]
+   },
+   {
+    "q": "الخسارة المتوقعة الإجمالية =",
+    "opts": [
+     "١٬٥٥٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٬٥٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "جزئي.",
+     "هذه الشهية.",
+     "جزئي."
+    ]
+   },
+   {
+    "q": "التخفيف يخفض الاحتمال إلى ٥٪ فيصبح المتوقع:",
+    "opts": [
+     "٢٥٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠",
+     "٧٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٪ × ٥٬٠٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "قبل التخفيف.",
+     "هذا الوفر.",
+     "هذه التكلفة."
+    ]
+   },
+   {
+    "q": "الرقابة تُختبر بـ:",
+    "opts": [
+     "الافتراض",
+     "عينة",
+     "الرأي",
+     "التوقيع"
+    ],
+    "a": 1,
+    "why": "عينة وانحراف.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير كافٍ.",
+     "غير كافٍ."
+    ]
+   },
+   {
+    "q": "المعالجة تشمل:",
+    "opts": [
+     "التجنب والتخفيف والنقل والقبول",
+     "الدفع فقط",
+     "الإلغاء فقط",
+     "التأمين فقط"
+    ],
+    "a": 0,
+    "why": "أربع طرق.",
+    "whyopt": [
+     "صحيح.",
+     "جزئي.",
+     "جزئي.",
+     "جزئي."
+    ]
+   },
+   {
+    "q": "معدل انحراف ٣ من ٥٠ =",
+    "opts": [
+     "٦٪",
+     "٣٪",
+     "١٠٪",
+     "١٥٪"
+    ],
+    "a": 0,
+    "why": "٦٪.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "شهية المخاطرة تعني:",
+    "opts": [
+     "أقصى خسارة مقبولة",
+     "صفر مخاطرة",
+     "أعلى ربح",
+     "عدد المخاطر"
+    ],
+    "a": 0,
+    "why": "حد القبول.",
+    "whyopt": [
+     "صحيح.",
+     "مستحيل.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "أخطر المخاطر الاستراتيجية:",
+    "opts": [
+     "ما يظهر في القوائم",
+     "تآكل نموذج العمل ببطء",
+     "انخفاض المخزون",
+     "ارتفاع الإيجار"
+    ],
+    "a": 1,
+    "why": "لا يظهر في القوائم.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "هذه تشغيلية.",
+     "هذه تشغيلية."
+    ]
+   },
+   {
+    "q": "المخاطرة السيبرانية مسؤولية:",
+    "opts": [
+     "قسم التقنية وحده",
+     "الإدارة",
+     "المورد",
+     "المدقق"
+    ],
+    "a": 1,
+    "why": "الإدارة تبقى مسؤولة.",
+    "whyopt": [
+     "جزئي.",
+     "صحيح.",
+     "جزئي.",
+     "جزئي."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "P3 — Risk Management",
+  "sub": "Enterprise risk 25%, strategic risk 25%, internal control 25% and cyber risk 25%, with a register scored by expected loss and a treatment case.",
+  "tree": [
+   {
+    "t": "Enterprise risk",
+    "kids": [
+     "Identify",
+     "Assess",
+     "Treat",
+     "Appetite"
+    ]
+   },
+   {
+    "t": "Strategic risk",
+    "kids": [
+     "Entrant",
+     "Technology",
+     "Regulation",
+     "Business model"
+    ]
+   },
+   {
+    "t": "Control",
+    "kids": [
+     "Segregation",
+     "Testing",
+     "Cost"
+    ]
+   },
+   {
+    "t": "Cyber",
+    "kids": [
+     "Phishing",
+     "Ransomware",
+     "Response"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The weights in P3 are:",
+    "opts": [
+     "Unequal",
+     "Equal at 25%",
+     "25% and 75%",
+     "50% and 50%"
+    ],
+    "a": 1,
+    "why": "Four equal areas.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "20% x 5,000,000 equals:",
+    "opts": [
+     "1,000,000",
+     "500,000",
+     "400,000",
+     "1,550,000"
+    ],
+    "a": 0,
+    "why": "1,000,000.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "That is the outage.",
+     "That is the total."
+    ]
+   },
+   {
+    "q": "The expected loss total is:",
+    "opts": [
+     "1,550,000",
+     "1,000,000",
+     "2,000,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "1,550,000.",
+    "whyopt": [
+     "Correct.",
+     "Partial.",
+     "That is the appetite.",
+     "Partial."
+    ]
+   },
+   {
+    "q": "Mitigation lowers probability to 5%, giving:",
+    "opts": [
+     "250,000",
+     "1,000,000",
+     "750,000",
+     "200,000"
+    ],
+    "a": 0,
+    "why": "5% x 5,000,000.",
+    "whyopt": [
+     "Correct.",
+     "Before mitigation.",
+     "That is the saving.",
+     "That is the cost."
+    ]
+   },
+   {
+    "q": "A control is tested by:",
+    "opts": [
+     "Assumption",
+     "A sample",
+     "Opinion",
+     "Signature"
+    ],
+    "a": 1,
+    "why": "A sample and its deviations.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Not enough.",
+     "Not enough."
+    ]
+   },
+   {
+    "q": "Treatment includes:",
+    "opts": [
+     "Avoidance, mitigation, transfer and acceptance",
+     "Paying only",
+     "Cancelling only",
+     "Insurance only"
+    ],
+    "a": 0,
+    "why": "Four routes.",
+    "whyopt": [
+     "Correct.",
+     "Partial.",
+     "Partial.",
+     "Partial."
+    ]
+   },
+   {
+    "q": "A deviation of 3 in 50 equals:",
+    "opts": [
+     "6%",
+     "3%",
+     "10%",
+     "15%"
+    ],
+    "a": 0,
+    "why": "6%.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Risk appetite means:",
+    "opts": [
+     "The maximum acceptable loss",
+     "Zero risk",
+     "Maximum profit",
+     "A count of risks"
+    ],
+    "a": 0,
+    "why": "The acceptance limit.",
+    "whyopt": [
+     "Correct.",
+     "Impossible.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "The most dangerous strategic risk is:",
+    "opts": [
+     "One visible in the statements",
+     "A business model eroding slowly",
+     "Falling inventory",
+     "Rising rent"
+    ],
+    "a": 1,
+    "why": "It is invisible in the statements.",
+    "whyopt": [
+     "The opposite.",
+     "Correct.",
+     "That is operational.",
+     "That is operational."
+    ]
+   },
+   {
+    "q": "Cyber risk is the responsibility of:",
+    "opts": [
+     "IT alone",
+     "Management",
+     "The supplier",
+     "The auditor"
+    ],
+    "a": 1,
+    "why": "Management stays accountable.",
+    "whyopt": [
+     "Partial.",
+     "Correct.",
+     "Partial.",
+     "Partial."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

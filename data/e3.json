@@ -1,0 +1,865 @@
+{
+ "slug": "e3",
+ "crumb_ar": "إتقان CIMA · Strategic · E3",
+ "crumb_en": "Itqan CIMA · Strategic · E3",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "E3 هي مادة الاستراتيجية في المستوى الأعلى، ولها ستة أوزان: عملية الاستراتيجية ١٥٪، منظومة المنشأة ٢٠٪، توليد البدائل الاستراتيجية ١٥٪، الاختيارات الاستراتيجية ١٥٪، الرقابة الاستراتيجية ٢٠٪، والاستراتيجية الرقمية ١٥٪."
+    },
+    {
+     "type": "p",
+     "t": "وهي أعلى مستوى تفكير في السلسلة: لا تسأل «ما التكلفة؟» بل «في أي سوق نلعب؟ وبأي قدرة؟ وكيف نعرف أننا ما زلنا على المسار؟». والقرار الاستراتيجي طويل الأثر وصعب التراجع، ولذلك تُقاس جودته بالاتساق مع البيئة والقدرات لا بالحماس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "E3 is the strategy subject at the highest level, with six weights: the strategy process 15%, the organisational ecosystem 20%, generating strategic options 15%, strategic choices 15%, strategic control 20% and digital strategy 15%."
+    },
+    {
+     "type": "p",
+     "t": "It is the highest level of thinking in the chain. It does not ask what the cost is but which market we play in, with which capability, and how we know we are still on course. A strategic decision has long effects and is hard to reverse, so its quality is judged by fit with the environment and the capabilities, not by enthusiasm."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) عملية الاستراتيجية (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "العملية: تحليل الوضع (داخلي وخارجي)، ثم صياغة الرسالة والرؤية، ثم توليد البدائل، ثم الاختيار، ثم التنفيذ، ثم المراجعة. والأدوات: تحليل PESTEL للبيئة الكلية، وقوى بورتر الخمس للصناعة، وتحليل الموارد والقدرات لتحديد ما تُتقنه المنشأة فعلًا."
+    },
+    {
+     "type": "h",
+     "t": "ب) منظومة المنشأة (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "المنشأة لا تعمل وحدها: موردون وشركاء وعملاء ومنافسون وجهات تنظيمية ومجتمعات. والمنظومة تحدد من يملك القدرة النادرة، وأين تُخلق القيمة، ومن يستحوذ عليها. وتعاون المنظومة قد يكون أفضل من التملك حين تكون السرعة والمرونة أهم من السيطرة."
+    },
+    {
+     "type": "h",
+     "t": "ج) توليد البدائل (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "البدائل تُولَّد من التقاطع بين ما نستطيع (القدرات) وما يسمح به السوق: نمو بالأسواق الحالية أو منتجات جديدة أو أسواق جديدة أو تنويع (مصفوفة أنسوف)، وتكامل رأسي أو أفقي، وتحالف أو استحواذ. والبديل الجيد يُختبر بالسؤال: هل يبني ميزة يصعب تقليدها؟"
+    },
+    {
+     "type": "h",
+     "t": "د) الاختيارات الاستراتيجية (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الاختيار يحدد أين تُنافس وكيف: قيادة تكلفة أو تمييز أو تركيز (بورتر)، أو استجابة سريعة. ولكل اختيار مقايضة: التمييز يكلف، وقيادة التكلفة تحتاج حجمًا، والتركيز يضيق السوق. والاختيار غير المتسق (تمييز بلا قدرة أو تكلفة بلا حجم) هو أسرع طريق للفشل."
+    },
+    {
+     "type": "h",
+     "t": "هـ) الرقابة الاستراتيجية (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الرقابة الاستراتيجية تختلف عن الرقابة المالية: تسأل هل الفرضيات ما زالت صحيحة، لا هل الرقم مطابق للميزانية. وأدواتها: بطاقة الأداء المتوازن (مالي، عميل، عمليات، تعلم)، ومؤشرات رائدة (تقود النتيجة) مقابل متأخرة (تتبعها)، ومراجعة الفرضيات عند تغير البيئة."
+    },
+    {
+     "type": "h",
+     "t": "و) الاستراتيجية الرقمية (١٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الرقمية تغيّر النموذج لا الإجراء فقط: قنوات مباشرة، وبيانات كأصل، ومنصات، وأتمتة. وتُقيَّم بمقاييس التبني والقيمة لا بعدد المبادرات. والمخاطرة الرقمية الأساسية هي الاستثمار في تقنية لا تملك المنشأة قدرتها التنظيمية على استخدامها."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) The strategy process (15%)"
+    },
+    {
+     "type": "p",
+     "t": "The process runs through situation analysis, mission and vision, option generation, choice, implementation and review. The tools are PESTEL for the macro environment, Porter five forces for the industry and resource and capability analysis for what the organisation genuinely does well."
+    },
+    {
+     "type": "h",
+     "t": "B) The organisational ecosystem (20%)"
+    },
+    {
+     "type": "p",
+     "t": "An organisation does not operate alone: suppliers, partners, customers, competitors, regulators and communities surround it. The ecosystem shows who holds the scarce capability, where value is created and who captures it. Partnering can beat owning when speed and flexibility matter more than control."
+    },
+    {
+     "type": "h",
+     "t": "C) Generating options (15%)"
+    },
+    {
+     "type": "p",
+     "t": "Options come from the intersection of what we can do and what the market allows: growth in existing markets or products, new markets or diversification, vertical or horizontal integration, alliance or acquisition. A good option passes the test of building an advantage that is hard to imitate."
+    },
+    {
+     "type": "h",
+     "t": "D) Strategic choices (15%)"
+    },
+    {
+     "type": "p",
+     "t": "Choice decides where and how to compete: cost leadership, differentiation or focus, or a rapid response. Every choice carries a trade-off, since differentiation costs, cost leadership needs volume and focus narrows the market. An incoherent choice, differentiation without capability or cost leadership without volume, is the fastest route to failure."
+    },
+    {
+     "type": "h",
+     "t": "E) Strategic control (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Strategic control differs from financial control: it asks whether the assumptions still hold, not whether the number matches the budget. The tools are the balanced scorecard across financial, customer, process and learning perspectives, leading indicators that drive results against lagging ones that follow, and a review of assumptions when the environment shifts."
+    },
+    {
+     "type": "h",
+     "t": "F) Digital strategy (15%)"
+    },
+    {
+     "type": "p",
+     "t": "Digital changes the model, not only the process: direct channels, data as an asset, platforms and automation. It is judged on adoption and value rather than the number of initiatives. The core digital risk is investing in technology the organisation lacks the capability to use."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل: دخول سوق، أو إطلاق منتج، أو التحول الرقمي. والخطأ الشائع أن تُصاغ الاستراتيجية كأهداف مالية (نمو ٢٠٪) بدل خيارات (أين ننمو وكيف)، فتصبح أمنية لا استراتيجية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice E3 is entering a market, launching a product or a digital transformation. The common error is framing strategy as financial targets, such as 20% growth, instead of choices about where and how to grow, which turns it into a wish."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اختيار بين بديلين: (أ) نمو بالسوق الحالي بهامش ١٨٪ وحجم ١٠٠٬٠٠٠ وحدة؛ (ب) دخول سوق جديد باستثمار ٣٬٠٠٠٬٠٠٠ وهامش ١٢٪ وحجم ٨٠٬٠٠٠ وحدة."
+    },
+    {
+     "type": "calc",
+     "title": "مقارنة مبدئية",
+     "lines": [
+      [
+       "البديل أ: ربح = ١٠٠٬٠٠٠ × ١٨٪ من السعر ١٠٠",
+       "١٬٨٠٠٬٠٠٠"
+      ],
+      [
+       "البديل ب: ٨٠٬٠٠٠ × ١٢٪ من السعر ١٠٠",
+       "٩٦٠٬٠٠٠"
+      ],
+      [
+       "عائد ب على الاستثمار = ٩٦٠٬٠٠٠ ÷ ٣٬٠٠٠٬٠٠٠",
+       "٣٢٪ سنويًا"
+      ],
+      [
+       "ولو الحجم ٤٠٬٠٠٠ فقط",
+       "٤٨٠٬٠٠٠ → ١٦٪، أقل من تكلفة رأس المال ١٨٪"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "حساسية القرار",
+     "lines": [
+      [
+       "نقطة التعادل للبديل ب عند ١٨٪",
+       "الحجم المطلوب ٥٤٬٠٠٠ وحدة"
+      ],
+      [
+       "فجوة القدرة التنظيمية",
+       "هل لدينا فريق بيع في السوق الجديد؟"
+      ],
+      [
+       "قرار الرقابة",
+       "مؤشر رائد: عدد العملاء الجدد شهريًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: البديل ب يعطي عائدًا ٣٢٪ على الاستثمار مقابل ١٨٪ في أ، لكنه ينهار عند حجم ٤٠٬٠٠٠. فالاختيار ليس حسابيًا فقط: يعتمد على قدرة المنشأة على الوصول إلى ٥٤٬٠٠٠ وحدة، وهذه قدرة تنظيمية لا مالية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A choice between two options: (a) grow in the current market at an 18% margin on 100,000 units; (b) enter a new market with 3,000,000 invested, a 12% margin and 80,000 units."
+    },
+    {
+     "type": "calc",
+     "title": "First comparison",
+     "lines": [
+      [
+       "Option a: profit = 100,000 x 18% of a price of 100",
+       "1,800,000"
+      ],
+      [
+       "Option b: 80,000 x 12% of a price of 100",
+       "960,000"
+      ],
+      [
+       "Return on the 3,000,000 investment",
+       "32% a year"
+      ],
+      [
+       "If volume is only 40,000",
+       "480,000, or 16%, below the 18% cost of capital"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Sensitivity of the decision",
+     "lines": [
+      [
+       "Break-even volume for option b at 18%",
+       "54,000 units needed"
+      ],
+      [
+       "Organisational capability gap",
+       "Is there a sales team in the new market?"
+      ],
+      [
+       "Control measure",
+       "A leading indicator of new customers per month"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: option b returns 32% against 18% for option a, but collapses at 40,000 units. The choice is therefore not arithmetic alone: it depends on reaching 54,000 units, and that is an organisational capability rather than a financial one."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان: العملية ١٥٪، المنظومة ٢٠٪، البدائل ١٥٪، الاختيار ١٥٪، الرقابة ٢٠٪، الرقمية ١٥٪.",
+      "الاستراتيجية خيارات لا أهداف مالية.",
+      "الميزة تُختبر بسهولة التقليد.",
+      "الرقابة الاستراتيجية تختبر الفرضيات لا الميزانية.",
+      "المؤشر الرائد يقود والنتيجة تتبعه.",
+      "خطأ شائع: تمييز بلا قدرة تدعمه.",
+      "خطأ شائع: تحول رقمي بلا قدرة تنظيمية على التبني."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Weights: process 15%, ecosystem 20%, options 15%, choice 15%, control 20%, digital 15%.",
+      "Strategy is choices, not financial targets.",
+      "An advantage is tested by how hard it is to imitate.",
+      "Strategic control tests assumptions, not the budget.",
+      "A leading indicator drives and the result follows.",
+      "Common error: differentiation with no supporting capability.",
+      "Common error: digital transformation with no organisational capability to adopt it."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "E3 تسأل ثلاثة أسئلة: أين نلعب، بماذا نتفوق، وكيف نعرف أن الفرضية ما زالت صحيحة. والقاعدة: كل اختيار استراتيجي يُقرن بمقايضة واضحة وبمؤشر رائد يكشف انحراف الفرضية مبكرًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "E3 asks three questions: where we play, what we are better at, and how we know the assumption still holds. The rule: every strategic choice is paired with an explicit trade-off and a leading indicator that reveals a broken assumption early."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "الأداة",
+      "ما تجيب عنه",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "PESTEL",
+       "البيئة الكلية",
+       "تحليل الوضع"
+      ],
+      [
+       "قوى بورتر",
+       "جاذبية الصناعة",
+       "التحليل الخارجي"
+      ],
+      [
+       "مصفوفة أنسوف",
+       "اتجاه النمو",
+       "توليد البدائل"
+      ],
+      [
+       "بطاقة الأداء",
+       "أربعة منظورات",
+       "الرقابة الاستراتيجية"
+      ],
+      [
+       "المؤشر الرائد",
+       "ما سيحدث",
+       "الإنذار المبكر"
+      ]
+     ],
+     "title": "أدوات E3"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Tool",
+      "Answers",
+      "Use"
+     ],
+     "rows": [
+      [
+       "PESTEL",
+       "The macro environment",
+       "Situation analysis"
+      ],
+      [
+       "Porter five forces",
+       "Industry attractiveness",
+       "External analysis"
+      ],
+      [
+       "Ansoff matrix",
+       "Direction of growth",
+       "Option generation"
+      ],
+      [
+       "Balanced scorecard",
+       "Four perspectives",
+       "Strategic control"
+      ],
+      [
+       "Leading indicator",
+       "What will happen",
+       "Early warning"
+      ]
+     ],
+     "title": "E3 tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "E3 — الاستراتيجية",
+  "sub": "عملية الاستراتيجية ١٥٪، المنظومة ٢٠٪، توليد البدائل ١٥٪، الاختيارات ١٥٪، الرقابة الاستراتيجية ٢٠٪، والاستراتيجية الرقمية ١٥٪ — ببديلين مُقارنين وحساسية قرار.",
+  "tree": [
+   {
+    "t": "العملية",
+    "kids": [
+     "PESTEL",
+     "بورتر",
+     "الموارد"
+    ]
+   },
+   {
+    "t": "المنظومة",
+    "kids": [
+     "الشركاء",
+     "خلق القيمة",
+     "التحالفات"
+    ]
+   },
+   {
+    "t": "البدائل",
+    "kids": [
+     "أنسوف",
+     "التكامل",
+     "الاستحواذ"
+    ]
+   },
+   {
+    "t": "الاختيار",
+    "kids": [
+     "التكلفة",
+     "التمييز",
+     "التركيز"
+    ]
+   },
+   {
+    "t": "الرقابة",
+    "kids": [
+     "بطاقة الأداء",
+     "المؤشر الرائد"
+    ]
+   },
+   {
+    "t": "الرقمية",
+    "kids": [
+     "النموذج",
+     "البيانات",
+     "التبني"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أكبر وزنين في E3:",
+    "opts": [
+     "العملية والبدائل",
+     "المنظومة والرقابة",
+     "الرقمية فقط",
+     "الاختيار فقط"
+    ],
+    "a": 1,
+    "why": "٢٠٪ لكل منهما.",
+    "whyopt": [
+     "١٥٪.",
+     "صحيح.",
+     "١٥٪.",
+     "١٥٪."
+    ]
+   },
+   {
+    "q": "٨٠٬٠٠٠ × ١٢٪ من سعر ١٠٠ =",
+    "opts": [
+     "٩٦٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠",
+     "٤٨٠٬٠٠٠",
+     "٣٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "هذا البديل أ.",
+     "هذا عند ٤٠٬٠٠٠.",
+     "هذا الاستثمار."
+    ]
+   },
+   {
+    "q": "٩٦٠٬٠٠٠ ÷ ٣٬٠٠٠٬٠٠٠ =",
+    "opts": [
+     "٣٢٪",
+     "١٨٪",
+     "١٢٪",
+     "١٦٪"
+    ],
+    "a": 0,
+    "why": "٣٢٪.",
+    "whyopt": [
+     "صحيح.",
+     "تكلفة رأس المال.",
+     "الهامش.",
+     "عند حجم أقل."
+    ]
+   },
+   {
+    "q": "الرقابة الاستراتيجية تختبر:",
+    "opts": [
+     "الميزانية",
+     "الفرضيات",
+     "التكلفة",
+     "الإهلاك"
+    ],
+    "a": 1,
+    "why": "صحة الفرضيات.",
+    "whyopt": [
+     "هذه مالية.",
+     "صحيح.",
+     "جزئي.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "المؤشر الرائد:",
+    "opts": [
+     "يتبع النتيجة",
+     "يقود النتيجة",
+     "يسجل الماضي",
+     "لا يفيد"
+    ],
+    "a": 1,
+    "why": "يُنبئ بما سيحدث.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "هذا المتأخر.",
+     "يفيد جدًا."
+    ]
+   },
+   {
+    "q": "الميزة المستدامة تُختبر بـ:",
+    "opts": [
+     "سهولة التقليد",
+     "صعوبة التقليد",
+     "حجم الإعلان",
+     "عدد الفروع"
+    ],
+    "a": 1,
+    "why": "صعوبة التقليد.",
+    "whyopt": [
+     "العكس.",
+     "صحيح.",
+     "غير كافٍ.",
+     "غير كافٍ."
+    ]
+   },
+   {
+    "q": "مصفوفة أنسوف تجيب عن:",
+    "opts": [
+     "جاذبية الصناعة",
+     "اتجاه النمو",
+     "تكلفة رأس المال",
+     "السيولة"
+    ],
+    "a": 1,
+    "why": "منتج/سوق جديد.",
+    "whyopt": [
+     "هذه بورتر.",
+     "صحيح.",
+     "هذه F2.",
+     "هذه F1."
+    ]
+   },
+   {
+    "q": "الاختيار غير المتسق:",
+    "opts": [
+     "ينجح دائمًا",
+     "أسرع طريق للفشل",
+     "لا يضر",
+     "مطلوب"
+    ],
+    "a": 1,
+    "why": "تمييز بلا قدرة مثلًا.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "يضر.",
+     "غير مطلوب."
+    ]
+   },
+   {
+    "q": "قوى بورتر الخمس تحلل:",
+    "opts": [
+     "البيئة الكلية",
+     "جاذبية الصناعة",
+     "الأداء المالي",
+     "المخزون"
+    ],
+    "a": 1,
+    "why": "شدة المنافسة في الصناعة.",
+    "whyopt": [
+     "هذه PESTEL.",
+     "صحيح.",
+     "هذه F2.",
+     "هذه F1."
+    ]
+   },
+   {
+    "q": "الاستراتيجية تُصاغ كـ:",
+    "opts": [
+     "أهداف مالية",
+     "خيارات",
+     "ميزانية",
+     "توقعات"
+    ],
+    "a": 1,
+    "why": "خيارات أين وكيف.",
+    "whyopt": [
+     "هذه أمنية.",
+     "صحيح.",
+     "هذه رقابة.",
+     "هذه توقع."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "E3 — Strategic Management",
+  "sub": "The strategy process 15%, the ecosystem 20%, options 15%, choices 15%, strategic control 20% and digital strategy 15%, with two compared options and a decision sensitivity.",
+  "tree": [
+   {
+    "t": "Process",
+    "kids": [
+     "PESTEL",
+     "Porter",
+     "Resources"
+    ]
+   },
+   {
+    "t": "Ecosystem",
+    "kids": [
+     "Partners",
+     "Value creation",
+     "Alliances"
+    ]
+   },
+   {
+    "t": "Options",
+    "kids": [
+     "Ansoff",
+     "Integration",
+     "Acquisition"
+    ]
+   },
+   {
+    "t": "Choice",
+    "kids": [
+     "Cost",
+     "Differentiation",
+     "Focus"
+    ]
+   },
+   {
+    "t": "Control",
+    "kids": [
+     "Scorecard",
+     "Leading indicators"
+    ]
+   },
+   {
+    "t": "Digital",
+    "kids": [
+     "Model",
+     "Data",
+     "Adoption"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The two largest weights in E3 are:",
+    "opts": [
+     "Process and options",
+     "Ecosystem and control",
+     "Digital only",
+     "Choice only"
+    ],
+    "a": 1,
+    "why": "20% each.",
+    "whyopt": [
+     "15%.",
+     "Correct.",
+     "15%.",
+     "15%."
+    ]
+   },
+   {
+    "q": "80,000 x 12% of a price of 100 equals:",
+    "opts": [
+     "960,000",
+     "1,800,000",
+     "480,000",
+     "3,000,000"
+    ],
+    "a": 0,
+    "why": "960,000.",
+    "whyopt": [
+     "Correct.",
+     "That is option a.",
+     "That is at 40,000.",
+     "That is the investment."
+    ]
+   },
+   {
+    "q": "960,000 / 3,000,000 equals:",
+    "opts": [
+     "32%",
+     "18%",
+     "12%",
+     "16%"
+    ],
+    "a": 0,
+    "why": "32%.",
+    "whyopt": [
+     "Correct.",
+     "The cost of capital.",
+     "The margin.",
+     "At a lower volume."
+    ]
+   },
+   {
+    "q": "Strategic control tests:",
+    "opts": [
+     "The budget",
+     "The assumptions",
+     "Cost",
+     "Depreciation"
+    ],
+    "a": 1,
+    "why": "Whether the assumptions hold.",
+    "whyopt": [
+     "That is financial.",
+     "Correct.",
+     "Partial.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "A leading indicator:",
+    "opts": [
+     "Follows the result",
+     "Drives the result",
+     "Records the past",
+     "Is useless"
+    ],
+    "a": 1,
+    "why": "It signals what will happen.",
+    "whyopt": [
+     "The opposite.",
+     "Correct.",
+     "That is lagging.",
+     "It is very useful."
+    ]
+   },
+   {
+    "q": "A sustainable advantage is tested by:",
+    "opts": [
+     "Ease of imitation",
+     "Difficulty of imitation",
+     "Ad spend",
+     "Branch count"
+    ],
+    "a": 1,
+    "why": "How hard it is to imitate.",
+    "whyopt": [
+     "The opposite.",
+     "Correct.",
+     "Not sufficient.",
+     "Not sufficient."
+    ]
+   },
+   {
+    "q": "The Ansoff matrix answers:",
+    "opts": [
+     "Industry attractiveness",
+     "Direction of growth",
+     "Cost of capital",
+     "Liquidity"
+    ],
+    "a": 1,
+    "why": "New product or market.",
+    "whyopt": [
+     "That is Porter.",
+     "Correct.",
+     "That is F2.",
+     "That is F1."
+    ]
+   },
+   {
+    "q": "An incoherent choice:",
+    "opts": [
+     "Always succeeds",
+     "Is the fastest route to failure",
+     "Does no harm",
+     "Is required"
+    ],
+    "a": 1,
+    "why": "Differentiation without capability, for example.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "It harms.",
+     "Not required."
+    ]
+   },
+   {
+    "q": "Porter five forces analyse:",
+    "opts": [
+     "The macro environment",
+     "Industry attractiveness",
+     "Financial performance",
+     "Inventory"
+    ],
+    "a": 1,
+    "why": "Competitive intensity in the industry.",
+    "whyopt": [
+     "That is PESTEL.",
+     "Correct.",
+     "That is F2.",
+     "That is F1."
+    ]
+   },
+   {
+    "q": "Strategy is framed as:",
+    "opts": [
+     "Financial targets",
+     "Choices",
+     "A budget",
+     "Forecasts"
+    ],
+    "a": 1,
+    "why": "Choices about where and how.",
+    "whyopt": [
+     "That is a wish.",
+     "Correct.",
+     "That is control.",
+     "That is a forecast."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

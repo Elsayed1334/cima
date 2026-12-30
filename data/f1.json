@@ -1,0 +1,1101 @@
+{
+ "slug": "f1",
+ "crumb_ar": "إتقان CIMA · Operational · F1",
+ "crumb_en": "Itqan CIMA · Operational · F1",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "F1 هي مادة التقارير المالية في مستوى Operational، وبالرغم من اسمها فالضرائب خُمس الامتحان. والأوزان الرسمية: بيئة التقارير التنظيمية ١٠٪، القوائم المالية ٤٥٪، مبادئ الضرائب ٢٠٪، وإدارة النقد ورأس المال العامل ٢٥٪."
+    },
+    {
+     "type": "p",
+     "t": "والقوائم المالية تأخذ ٤٥٪ لأنها المادة الثقيلة: الإطار المفاهيمي، الأصول غير المتداولة والإهلاك والانخفاض، عقود الإيجار من جانب المستأجر، المخزون، الأحداث بعد الفترة، ثم إعداد مقتطفات من قائمة المركز المالي وقائمة الدخل والدخل الشامل وقائمة التغيرات في حقوق الملكية والتدفقات النقدية بالطريقة غير المباشرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "F1 is the financial reporting subject at Operational level, and despite the name tax is a fifth of the exam. The official weights are the regulatory environment 10%, financial statements 45%, principles of taxation 20%, and managing cash and working capital 25%."
+    },
+    {
+     "type": "p",
+     "t": "Financial statements carry 45% because they are the heavy content: the Conceptual Framework, non-current assets, depreciation and impairment, lessee accounting for leases, inventory, events after the reporting period, then preparing extracts from the statement of financial position, profit or loss and other comprehensive income, changes in equity and the indirect-method cash flow statement."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) بيئة التقارير التنظيمية (١٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "التقارير المالية منظمة لأن المستخدم الخارجي لا يستطيع التحقق بنفسه، فالتنظيم يوفر الثقة والقابلية للمقارنة. والجهات: مجلس معايير المحاسبة الدولي (IASB) واضع معايير IFRS، ومؤسسة IFRS، ومجلس معايير الاستدامة (ISSB)، والجهات المحلية. والقواعد مقابل المبادئ: القواعد تفصيلية والمبادئ إطار يحتاج حكمًا مهنيًا. والحوكمة والأخلاقيات تحكم من يعدّ ومن يعتمد."
+    },
+    {
+     "type": "h",
+     "t": "ب) القوائم المالية (٤٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الإطار المفاهيمي يحدد الهدف والخصائص النوعية (الملاءمة والتمثيل الصادق) وتعريفات العناصر وأسس القياس. والأصول غير المتداولة تُقاس بالتكلفة ناقص الإهلاك، وتُراجع قيمتها للانخفاض فيُعترف بخسارة، والأصول المحتفظ بها للبيع تُقاس بالأقل من القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع وتُوقف عنها الإهلاك. وعقود الإيجار من جانب المستأجر تُعترف أصلًا بحق استخدام والتزامًا بالإيجار. والمخزون يُقاس بالأقل من التكلفة والقيمة القابلة للتحقق، والأحداث بعد الفترة تُصنف معدِّلة أو غير معدِّلة."
+    },
+    {
+     "type": "p",
+     "t": "وإعداد القوائم: قائمة المركز المالي، وقائمة الدخل والدخل الشامل، وقائمة التغيرات في حقوق الملكية، وقائمة التدفقات النقدية بالطريقة غير المباشرة (تبدأ بالربح قبل الضريبة ثم تسويات البنود غير النقدية وتغيرات رأس المال العامل)."
+    },
+    {
+     "type": "h",
+     "t": "ج) مبادئ الضرائب (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "الضرائب مباشرة (على الربح) وغير مباشرة (على القيمة المضافة والمبيعات). والربح المحاسبي يختلف عن الربح الخاضع للضريبة: تُضاف المصروفات غير المقبولة، ويُخصم الدخل المعفى، ويُستبدل الإهلاك المحاسبي بالإهلاك الضريبي (بدلات رأسمالية). وخسائر الفترات السابقة تُستخدم لتخفيض الربح الخاضع وفق قواعد الإغاثة. والضرائب المؤجلة تنشأ من فروق التوقيت بين القيمة الدفترية والأساس الضريبي."
+    },
+    {
+     "type": "h",
+     "t": "د) إدارة النقد ورأس المال العامل (٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "السيولة تُدار بالدورة: أيام المخزون + أيام المدينين − أيام الدائنين. والنقد يُدار بموازنة نقدية وتحصيل أسرع ودفع منظم، والمخزون بحدود إعادة الطلب، والمدينون بسياسة ائتمان وأعمار ديون. ومصادر التمويل قصير الأجل: ائتمان الموردين، السحب على المكشوف، القروض قصيرة الأجل، وخصم الأوراق، ولكل منها تكلفة صريحة ومستترة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) The regulatory environment (10%)"
+    },
+    {
+     "type": "p",
+     "t": "Financial reporting is regulated because the external user cannot verify it, so regulation provides trust and comparability. The bodies are the IASB as the setter of IFRS, the IFRS Foundation, the ISSB for sustainability standards, and local regulators. Rules versus principles: rules are detailed, principles are a framework needing professional judgement. Governance and ethics decide who prepares and who approves."
+    },
+    {
+     "type": "h",
+     "t": "B) Financial statements (45%)"
+    },
+    {
+     "type": "p",
+     "t": "The Conceptual Framework sets the objective, the qualitative characteristics of relevance and faithful representation, the element definitions and the measurement bases. Non-current assets are measured at cost less depreciation and reviewed for impairment, with a loss recognised; assets held for sale are measured at the lower of carrying amount and fair value less costs to sell, and depreciation stops. Leases are recognised by the lessee as a right-of-use asset and a lease liability. Inventory is at the lower of cost and net realisable value, and events after the reporting period are adjusting or non-adjusting."
+    },
+    {
+     "type": "p",
+     "t": "Preparing the statements covers the statement of financial position, profit or loss and other comprehensive income, changes in equity, and the indirect cash flow statement, which starts from profit before tax and adjusts for non-cash items and working capital movement."
+    },
+    {
+     "type": "h",
+     "t": "C) Principles of taxation (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Taxes are direct on profit and indirect on value added and sales. Accounting profit differs from taxable profit: disallowable expenses are added back, exempt income is deducted, and accounting depreciation is replaced by tax depreciation or capital allowances. Prior-year losses reduce taxable profit under relief rules. Deferred tax arises from timing differences between carrying amount and tax base."
+    },
+    {
+     "type": "h",
+     "t": "D) Managing cash and working capital (25%)"
+    },
+    {
+     "type": "p",
+     "t": "Liquidity is managed through the cycle: inventory days plus receivable days minus payable days. Cash is managed with a cash budget, faster collection and scheduled payment; inventory with reorder levels; receivables with a credit policy and ageing. Short-term finance comes from trade credit, overdraft, short-term loans and bill discounting, each with explicit and hidden cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، F1 هي تقرير الشهر والربع: إعداد القوائم، حساب الضريبة، ومتابعة النقد. والخطأ المكلف أن تُعد القوائم بلا حساب ضريبة صحيح، فيظهر ربح لا يطابق الالتزام الضريبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice F1 is the monthly and quarterly report: preparing the statements, computing the tax and tracking cash. The costly error is preparing statements with a wrong tax computation, showing a profit that does not match the tax liability."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة: ربح محاسبي قبل الضريبة ٥٠٠٬٠٠٠، إهلاك ٨٠٬٠٠٠، بدلات رأسمالية ١٢٠٬٠٠٠، مصروفات غير مقبولة ٢٠٬٠٠٠، دخل معفى ١٠٬٠٠٠، ومعدل الضريبة ٢٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "الربح الخاضع للضريبة",
+     "lines": [
+      [
+       "الربح المحاسبي",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "(+) إهلاك محاسبي",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "(−) بدلات رأسمالية",
+       "(١٢٠٬٠٠٠)"
+      ],
+      [
+       "(+) مصروفات غير مقبولة",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "(−) دخل معفى",
+       "(١٠٬٠٠٠)"
+      ],
+      [
+       "الربح الخاضع للضريبة",
+       "٤٧٠٬٠٠٠"
+      ],
+      [
+       "الضريبة ٢٥٪",
+       "١١٧٬٥٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التدفق النقدي التشغيلي (غير مباشر)",
+     "lines": [
+      [
+       "الربح قبل الضريبة",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "(+) إهلاك",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "(−) زيادة المدينين",
+       "(٦٠٬٠٠٠)"
+      ],
+      [
+       "(+) نقص المخزون",
+       "١٥٬٠٠٠"
+      ],
+      [
+       "(+) زيادة الدائنين",
+       "٢٥٬٠٠٠"
+      ],
+      [
+       "التدفق التشغيلي",
+       "٥٦٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "دورة رأس المال العامل",
+     "lines": [
+      [
+       "مبيعات ٣٬٦٥٠٬٠٠٠ ومدينون ٥٠٠٬٠٠٠",
+       "٥٠ يومًا"
+      ],
+      [
+       "تكلفة مبيعات ٢٬١٩٠٬٠٠٠ ومخزون ٣٠٠٬٠٠٠",
+       "٥٠ يومًا"
+      ],
+      [
+       "دائنون ٢٤٠٬٠٠٠",
+       "٤٠ يومًا"
+      ],
+      [
+       "الدورة",
+       "٦٠ يومًا"
+      ],
+      [
+       "النقد المحتجز = ٣٬٦٥٠٬٠٠٠ × ٦٠ ÷ ٣٦٥",
+       "٦٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الضريبة ١١٧٬٥٠٠ لا تُحسب على الربح المحاسبي بل على المعدَّل، والفرق بين الربح المحاسبي والخاضع (٣٠٬٠٠٠) ناتج من الإهلاك والبدلات والمصروفات والدخل المعفى. والتدفق التشغيلي ٥٦٠٬٠٠٠ أعلى من الربح لأن الإهلاك غير نقدي، وأقل من الربح + الإهلاك لأن المدينين زادوا. والدورة ٦٠ يومًا تحجز ٦٠٠٬٠٠٠ نقدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company: accounting profit before tax 500,000, depreciation 80,000, capital allowances 120,000, disallowable expenses 20,000, exempt income 10,000, tax rate 25%."
+    },
+    {
+     "type": "calc",
+     "title": "Taxable profit",
+     "lines": [
+      [
+       "Accounting profit",
+       "500,000"
+      ],
+      [
+       "(+) Accounting depreciation",
+       "80,000"
+      ],
+      [
+       "(-) Capital allowances",
+       "(120,000)"
+      ],
+      [
+       "(+) Disallowable expenses",
+       "20,000"
+      ],
+      [
+       "(-) Exempt income",
+       "(10,000)"
+      ],
+      [
+       "Taxable profit",
+       "470,000"
+      ],
+      [
+       "Tax at 25%",
+       "117,500"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Operating cash flow (indirect)",
+     "lines": [
+      [
+       "Profit before tax",
+       "500,000"
+      ],
+      [
+       "(+) Depreciation",
+       "80,000"
+      ],
+      [
+       "(-) Increase in receivables",
+       "(60,000)"
+      ],
+      [
+       "(+) Decrease in inventory",
+       "15,000"
+      ],
+      [
+       "(+) Increase in payables",
+       "25,000"
+      ],
+      [
+       "Operating cash flow",
+       "560,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Working capital cycle",
+     "lines": [
+      [
+       "Sales 3,650,000 and receivables 500,000",
+       "50 days"
+      ],
+      [
+       "Cost of sales 2,190,000 and inventory 300,000",
+       "50 days"
+      ],
+      [
+       "Payables 240,000",
+       "40 days"
+      ],
+      [
+       "The cycle",
+       "60 days"
+      ],
+      [
+       "Cash tied up = 3,650,000 x 60 / 365",
+       "600,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the 117,500 tax is computed on the adjusted profit, not the accounting profit, and the 30,000 gap between the two comes from depreciation, allowances, disallowable expenses and exempt income. Operating cash of 560,000 exceeds profit because depreciation is non-cash, and falls below profit plus depreciation because receivables rose. The 60-day cycle ties up 600,000 of cash."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان: بيئة تنظيمية ١٠٪، قوائم مالية ٤٥٪، ضرائب ٢٠٪، نقد ورأس مال عامل ٢٥٪.",
+      "الربح الخاضع = الربح المحاسبي ± تعديلات الإهلاك والبدلات والمصروفات غير المقبولة والدخل المعفى.",
+      "المخزون بالأقل من التكلفة والقيمة القابلة للتحقق، والأصل المحتفظ للبيع يوقف عنه الإهلاك.",
+      "التدفق غير المباشر يبدأ بالربح قبل الضريبة ويعدّل البنود غير النقدية وتغيرات رأس المال العامل.",
+      "الدورة = أيام المخزون + المدينين − الدائنين.",
+      "خطأ شائع: حساب الضريبة على الربح المحاسبي بلا تعديلات.",
+      "خطأ شائع: إضافة زيادة المدينين في التدفق التشغيلي بدل خصمها.",
+      "خطأ شائع: إغفال مراجعة الانخفاض للأصول أو الإيجار كأصل والتزام."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Weights: regulatory 10%, financial statements 45%, tax 20%, cash and working capital 25%.",
+      "Taxable profit = accounting profit plus depreciation less capital allowances plus disallowable less exempt.",
+      "Inventory at the lower of cost and net realisable value; an asset held for sale stops being depreciated.",
+      "The indirect cash flow starts from profit before tax and adjusts non-cash items and working capital movement.",
+      "The cycle is inventory days plus receivable days minus payable days.",
+      "Common error: computing tax on accounting profit with no adjustments.",
+      "Common error: adding an increase in receivables to operating cash instead of deducting it.",
+      "Common error: omitting an impairment review or the lease asset and liability."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "F1 تجمع تنظيم التقارير، وإعداد القوائم، وحساب الضريبة، وإدارة النقد. والقاعدة الجامعة: كل رقم في القوائم يجب أن يكون له أساس قياس واضح، وكل ضريبة تُحسب على ربح معدَّل لا على ربح محاسبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "F1 brings together reporting regulation, statement preparation, the tax computation and cash management. The governing rule: every number in the statements needs a clear measurement basis, and every tax charge is computed on adjusted profit rather than accounting profit."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "الربح الخاضع للضريبة",
+       "الربح المحاسبي + إهلاك − بدلات ± تعديلات",
+       "حساب الضريبة"
+      ],
+      [
+       "التدفق التشغيلي غير المباشر",
+       "الربح + الإهلاك − زيادة المدينين + نقص المخزون + زيادة الدائنين",
+       "التدفقات"
+      ],
+      [
+       "أيام المدينين",
+       "(المدينون ÷ المبيعات) × ٣٦٥",
+       "التحصيل"
+      ],
+      [
+       "أيام المخزون",
+       "(المخزون ÷ تكلفة المبيعات) × ٣٦٥",
+       "المخزون"
+      ],
+      [
+       "أيام الدائنين",
+       "(الدائنون ÷ تكلفة المبيعات) × ٣٦٥",
+       "السداد"
+      ],
+      [
+       "القيمة الدفترية للأصل",
+       "التكلفة − الإهلاك المتراكم − الانخفاض",
+       "القياس"
+      ]
+     ],
+     "title": "معادلات F1"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Taxable profit",
+       "Accounting profit + depreciation - allowances +/- adjustments",
+       "Tax computation"
+      ],
+      [
+       "Indirect operating cash flow",
+       "Profit + depreciation - receivable increase + inventory decrease + payable increase",
+       "Cash flows"
+      ],
+      [
+       "Receivable days",
+       "(Receivables / sales) x 365",
+       "Collection"
+      ],
+      [
+       "Inventory days",
+       "(Inventory / cost of sales) x 365",
+       "Inventory"
+      ],
+      [
+       "Payable days",
+       "(Payables / cost of sales) x 365",
+       "Payment"
+      ],
+      [
+       "Carrying amount",
+       "Cost - accumulated depreciation - impairment",
+       "Measurement"
+      ]
+     ],
+     "title": "F1 equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "F1 — التقارير المالية",
+  "sub": "مادة Operational الثالثة بأوزانها الرسمية: بيئة التقارير ١٠٪، القوائم المالية ٤٥٪، مبادئ الضرائب ٢٠٪، وإدارة النقد ورأس المال العامل ٢٥٪ — بحساب ضريبة وتدفق نقدي ودورة محلولة.",
+  "tree": [
+   {
+    "t": "البيئة التنظيمية",
+    "kids": [
+     "سبب التنظيم",
+     "IASB وISSB",
+     "قواعد ومبادئ",
+     "الحوكمة"
+    ]
+   },
+   {
+    "t": "القوائم المالية",
+    "kids": [
+     "الإطار المفاهيمي",
+     "الأصول والإهلاك",
+     "الإيجار",
+     "المخزون",
+     "التدفقات"
+    ]
+   },
+   {
+    "t": "الضرائب",
+    "kids": [
+     "الربح الخاضع",
+     "البدلات",
+     "الخسائر",
+     "الضريبة المؤجلة"
+    ]
+   },
+   {
+    "t": "النقد ورأس المال العامل",
+    "kids": [
+     "الدورة",
+     "التحصيل",
+     "التمويل قصير الأجل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "وزن القوائم المالية في F1:",
+    "opts": [
+     "١٠٪",
+     "٢٥٪",
+     "٤٥٪",
+     "٢٠٪"
+    ],
+    "a": 2,
+    "why": "٤٥٪ من الامتحان.",
+    "whyopt": [
+     "هذا التنظيمي.",
+     "هذا النقد.",
+     "صحيح.",
+     "هذا الضرائب."
+    ]
+   },
+   {
+    "q": "الربح المحاسبي ٥٠٠٬٠٠٠ وإهلاك ٨٠٬٠٠٠ وبدلات ١٢٠٬٠٠٠. الربح الخاضع:",
+    "opts": [
+     "٤٦٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٧٠٠٬٠٠٠",
+     "٤٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠ + ٨٠ − ١٢٠ = ٤٦٠.",
+    "whyopt": [
+     "صحيح.",
+     "أهمل التعديلات.",
+     "جمع بدل طرح.",
+     "طرح الإهلاك."
+    ]
+   },
+   {
+    "q": "زيادة المدينين في التدفق غير المباشر:",
+    "opts": [
+     "تُضاف",
+     "تُخصم",
+     "تُهمل",
+     "تُضاف مرتين"
+    ],
+    "a": 1,
+    "why": "زيادة المدينين تستهلك نقدًا فتُخصم.",
+    "whyopt": [
+     "عكس الاتجاه.",
+     "صحيح.",
+     "خطأ.",
+     "خطأ."
+    ]
+   },
+   {
+    "q": "المخزون يُقاس بـ:",
+    "opts": [
+     "التكلفة",
+     "الأقل من التكلفة والقيمة القابلة للتحقق",
+     "القيمة العادلة",
+     "التكلفة المعيارية"
+    ],
+    "a": 1,
+    "why": "قاعدة القياس.",
+    "whyopt": [
+     "يتجاهل الانخفاض.",
+     "صحيح.",
+     "ليست القاعدة.",
+     "أداة رقابة."
+    ]
+   },
+   {
+    "q": "عقد إيجار من جانب المستأجر يُعترف:",
+    "opts": [
+     "مصروفًا فقط",
+     "أصلًا والتزامًا",
+     "إيرادًا",
+     "لا شيء"
+    ],
+    "a": 1,
+    "why": "حق استخدام والتزام إيجار.",
+    "whyopt": [
+     "جزء من المعالجة.",
+     "صحيح.",
+     "ليس إيرادًا.",
+     "يُعترف."
+    ]
+   },
+   {
+    "q": "الدورة = ٥٠ + ٥٠ − ٤٠ =",
+    "opts": [
+     "٦٠ يومًا",
+     "٤٠ يومًا",
+     "١٤٠ يومًا",
+     "٩٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٦٠ يومًا.",
+    "whyopt": [
+     "صحيح.",
+     "طرح خاطئ.",
+     "جمع الكل.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "الضريبة غير المباشرة مثالها:",
+    "opts": [
+     "ضريبة الدخل",
+     "ضريبة القيمة المضافة",
+     "ضريبة أرباح الشركات",
+     "ضريبة رأسمالية"
+    ],
+    "a": 1,
+    "why": "VAT غير مباشرة.",
+    "whyopt": [
+     "مباشرة.",
+     "صحيح.",
+     "مباشرة.",
+     "مباشرة."
+    ]
+   },
+   {
+    "q": "الأحداث بعد الفترة المعدِّلة:",
+    "opts": [
+     "تُهمل",
+     "تُعدّل أرقام القوائم",
+     "تُفصح فقط",
+     "تُلغى"
+    ],
+    "a": 1,
+    "why": "تعطي دليلًا على حالة موجودة في نهاية الفترة.",
+    "whyopt": [
+     "خطأ.",
+     "صحيح.",
+     "غير المعدِّلة تُفصح.",
+     "لا تُلغى."
+    ]
+   },
+   {
+    "q": "الأصل المحتفظ به للبيع:",
+    "opts": [
+     "يُستهلك",
+     "يتوقف عنه الإهلاك ويُقاس بالأقل",
+     "يُقاس بالتكلفة",
+     "يُستبعد"
+    ],
+    "a": 1,
+    "why": "يتوقف الإهلاك ويُقاس بالأقل من الدفترية والقيمة العادلة ناقص تكاليف البيع.",
+    "whyopt": [
+     "خطأ.",
+     "صحيح.",
+     "غير صحيح.",
+     "يبقى في القوائم."
+    ]
+   },
+   {
+    "q": "جهة وضع معايير IFRS:",
+    "opts": [
+     "FASB",
+     "IASB",
+     "SEC",
+     "IOSCO"
+    ],
+    "a": 1,
+    "why": "IASB.",
+    "whyopt": [
+     "أمريكية.",
+     "صحيح.",
+     "جهة تنظيم أمريكية.",
+     "منظمة دولية للأوراق."
+    ]
+   },
+   {
+    "q": "بدلات رأسمالية أكبر من الإهلاك المحاسبي تؤدي إلى:",
+    "opts": [
+     "زيادة الربح الخاضع",
+     "تخفيض الربح الخاضع",
+     "لا أثر",
+     "زيادة الضريبة"
+    ],
+    "a": 1,
+    "why": "تُخصم من الربح المحاسبي.",
+    "whyopt": [
+     "عكس الاتجاه.",
+     "صحيح.",
+     "يوجد أثر.",
+     "تخفضها."
+    ]
+   },
+   {
+    "q": "التدفق التشغيلي غير المباشر يبدأ بـ:",
+    "opts": [
+     "المبيعات",
+     "الربح قبل الضريبة",
+     "النقد",
+     "الإهلاك"
+    ],
+    "a": 1,
+    "why": "البداية من الربح قبل الضريبة.",
+    "whyopt": [
+     "ليست البداية.",
+     "صحيح.",
+     "النتيجة.",
+     "بند تسوية."
+    ]
+   },
+   {
+    "q": "أيام المخزون تُحسب على:",
+    "opts": [
+     "المبيعات",
+     "تكلفة المبيعات",
+     "الأصول",
+     "المشتريات"
+    ],
+    "a": 1,
+    "why": "على تكلفة المبيعات.",
+    "whyopt": [
+     "تضخم الرقم.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير دقيق."
+    ]
+   },
+   {
+    "q": "الضريبة المؤجلة تنشأ من:",
+    "opts": [
+     "الخسائر",
+     "فروق التوقيت",
+     "المبيعات",
+     "المخزون فقط"
+    ],
+    "a": 1,
+    "why": "فرق بين القيمة الدفترية والأساس الضريبي.",
+    "whyopt": [
+     "تخفض الربح الخاضع.",
+     "صحيح.",
+     "لا علاقة.",
+     "جزء فقط."
+    ]
+   },
+   {
+    "q": "خصم أوراق المدينين يُعد:",
+    "opts": [
+     "تمويلًا طويل الأجل",
+     "تمويلًا قصير الأجل",
+     "مصروفًا",
+     "إيرادًا"
+    ],
+    "a": 1,
+    "why": "أداة تمويل قصير الأجل.",
+    "whyopt": [
+     "طويل.",
+     "صحيح.",
+     "تكلفة تمويل.",
+     "ليس إيرادًا."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "F1 — Financial Reporting",
+  "sub": "The third Operational subject in its official weights: regulatory environment 10%, financial statements 45%, taxation 20%, and cash and working capital 25%, with worked tax, cash flow and cycle computations.",
+  "tree": [
+   {
+    "t": "Regulatory environment",
+    "kids": [
+     "Why regulate",
+     "IASB and ISSB",
+     "Rules and principles",
+     "Governance"
+    ]
+   },
+   {
+    "t": "Financial statements",
+    "kids": [
+     "Conceptual framework",
+     "Assets and depreciation",
+     "Leases",
+     "Inventory",
+     "Cash flows"
+    ]
+   },
+   {
+    "t": "Taxation",
+    "kids": [
+     "Taxable profit",
+     "Allowances",
+     "Losses",
+     "Deferred tax"
+    ]
+   },
+   {
+    "t": "Cash and working capital",
+    "kids": [
+     "The cycle",
+     "Collection",
+     "Short-term finance"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The weight of financial statements in F1 is:",
+    "opts": [
+     "10%",
+     "25%",
+     "45%",
+     "20%"
+    ],
+    "a": 2,
+    "why": "45% of the exam.",
+    "whyopt": [
+     "That is regulatory.",
+     "That is cash.",
+     "Correct.",
+     "That is tax."
+    ]
+   },
+   {
+    "q": "Accounting profit 500,000, depreciation 80,000, allowances 120,000. Taxable profit:",
+    "opts": [
+     "460,000",
+     "500,000",
+     "700,000",
+     "420,000"
+    ],
+    "a": 0,
+    "why": "500 + 80 - 120 = 460.",
+    "whyopt": [
+     "Correct.",
+     "Ignored adjustments.",
+     "Added instead of deducting.",
+     "Deducted depreciation."
+    ]
+   },
+   {
+    "q": "An increase in receivables in the indirect cash flow is:",
+    "opts": [
+     "Added",
+     "Deducted",
+     "Ignored",
+     "Added twice"
+    ],
+    "a": 1,
+    "why": "Rising receivables consume cash, so they are deducted.",
+    "whyopt": [
+     "Wrong direction.",
+     "Correct.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Inventory is measured at:",
+    "opts": [
+     "Cost",
+     "The lower of cost and net realisable value",
+     "Fair value",
+     "Standard cost"
+    ],
+    "a": 1,
+    "why": "The measurement rule.",
+    "whyopt": [
+     "Ignores decline.",
+     "Correct.",
+     "Not the rule.",
+     "A control tool."
+    ]
+   },
+   {
+    "q": "A lease from the lessee side is recognised as:",
+    "opts": [
+     "An expense only",
+     "An asset and a liability",
+     "Revenue",
+     "Nothing"
+    ],
+    "a": 1,
+    "why": "A right-of-use asset and a lease liability.",
+    "whyopt": [
+     "Part of the treatment.",
+     "Correct.",
+     "Not revenue.",
+     "It is recognised."
+    ]
+   },
+   {
+    "q": "The cycle = 50 + 50 - 40 equals:",
+    "opts": [
+     "60 days",
+     "40 days",
+     "140 days",
+     "90 days"
+    ],
+    "a": 0,
+    "why": "60 days.",
+    "whyopt": [
+     "Correct.",
+     "Wrong subtraction.",
+     "Added everything.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "An indirect tax example is:",
+    "opts": [
+     "Income tax",
+     "Value added tax",
+     "Corporate profit tax",
+     "Capital tax"
+    ],
+    "a": 1,
+    "why": "VAT is indirect.",
+    "whyopt": [
+     "Direct.",
+     "Correct.",
+     "Direct.",
+     "Direct."
+    ]
+   },
+   {
+    "q": "Adjusting events after the reporting period are:",
+    "opts": [
+     "Ignored",
+     "Used to adjust the statement numbers",
+     "Disclosed only",
+     "Cancelled"
+    ],
+    "a": 1,
+    "why": "They give evidence of a condition existing at the period end.",
+    "whyopt": [
+     "Wrong.",
+     "Correct.",
+     "Non-adjusting are disclosed.",
+     "Not cancelled."
+    ]
+   },
+   {
+    "q": "An asset held for sale:",
+    "opts": [
+     "Is depreciated",
+     "Stops depreciation and is measured at the lower of two amounts",
+     "Is measured at cost",
+     "Is removed"
+    ],
+    "a": 1,
+    "why": "Depreciation stops and it is at the lower of carrying amount and fair value less costs to sell.",
+    "whyopt": [
+     "Wrong.",
+     "Correct.",
+     "Not correct.",
+     "It stays on the statements."
+    ]
+   },
+   {
+    "q": "The body that issues IFRS is:",
+    "opts": [
+     "FASB",
+     "IASB",
+     "SEC",
+     "IOSCO"
+    ],
+    "a": 1,
+    "why": "The IASB.",
+    "whyopt": [
+     "US body.",
+     "Correct.",
+     "A US regulator.",
+     "An international securities body."
+    ]
+   },
+   {
+    "q": "Capital allowances above accounting depreciation lead to:",
+    "opts": [
+     "Higher taxable profit",
+     "Lower taxable profit",
+     "No effect",
+     "Higher tax"
+    ],
+    "a": 1,
+    "why": "They are deducted from accounting profit.",
+    "whyopt": [
+     "Wrong direction.",
+     "Correct.",
+     "There is an effect.",
+     "They reduce it."
+    ]
+   },
+   {
+    "q": "The indirect operating cash flow starts from:",
+    "opts": [
+     "Sales",
+     "Profit before tax",
+     "Cash",
+     "Depreciation"
+    ],
+    "a": 1,
+    "why": "It starts from profit before tax.",
+    "whyopt": [
+     "Not the start.",
+     "Correct.",
+     "That is the result.",
+     "An adjustment."
+    ]
+   },
+   {
+    "q": "Inventory days are computed on:",
+    "opts": [
+     "Sales",
+     "Cost of sales",
+     "Assets",
+     "Purchases"
+    ],
+    "a": 1,
+    "why": "On cost of sales.",
+    "whyopt": [
+     "Inflates the figure.",
+     "Correct.",
+     "Not correct.",
+     "Not accurate."
+    ]
+   },
+   {
+    "q": "Deferred tax arises from:",
+    "opts": [
+     "Losses",
+     "Timing differences",
+     "Sales",
+     "Inventory only"
+    ],
+    "a": 1,
+    "why": "The difference between carrying amount and tax base.",
+    "whyopt": [
+     "Reduces taxable profit.",
+     "Correct.",
+     "Unrelated.",
+     "Only partly."
+    ]
+   },
+   {
+    "q": "Discounting receivables is:",
+    "opts": [
+     "Long-term finance",
+     "Short-term finance",
+     "An expense",
+     "Revenue"
+    ],
+    "a": 1,
+    "why": "A short-term finance tool.",
+    "whyopt": [
+     "Long-term.",
+     "Correct.",
+     "A finance cost.",
+     "Not revenue."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

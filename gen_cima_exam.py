@@ -8,7 +8,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__)); SITE = 'https://cima.itqan-if
 esc = B.esc
 
 GROUPS = {'ba': (['ba1','ba2','ba3','ba4'], 120, 60, 'شهادة الأعمال — ساعتان / ٦٠ سؤالًا'),
-          'op': (['e1','p1','f1'], 90, 60, 'Operational — ٩٠ دقيقة / ٦٠ سؤالًا')}
+          'op': (['e1','p1','f1'], 90, 60, 'Operational — ٩٠ دقيقة / ٦٠ سؤالًا'),
+          'mg': (['e2','p2','f2'], 90, 60, 'Management — ٩٠ دقيقة / ٦٠ سؤالًا'),
+          'st': (['e3','p3','f3'], 90, 60, 'Strategic — ٩٠ دقيقة / ٦٠ سؤالًا')}
 
 def load(slugs):
     qs = []
@@ -24,8 +26,8 @@ def load(slugs):
 
 def build():
     body = ['<h1><span class="ar">الامتحان التجريبي بالوقت</span><span class="en">Timed mock exam</span></h1>',
-            '<p class="sub"><span class="ar">اختر الامتحان: شهادة الأعمال (ساعتان / ٦٠ سؤالًا) أو Operational (٩٠ دقيقة / ٦٠ سؤالًا). الأسئلة تُسحب من بنك الموقع لكل المواد المتاحة، والتصحيح آلي مع تفسير كل إجابة.</span>'
-            '<span class="en">Choose the exam: Certificate (two hours, 60 questions) or Operational (90 minutes, 60 questions). Questions are drawn from the site bank across the subjects available, marked automatically with an explanation for every answer.</span></p>']
+            '<p class="sub"><span class="ar">اختر الامتحان: شهادة الأعمال (ساعتان / ٦٠ سؤالًا)، أو Operational أو Management أو Strategic (٩٠ دقيقة / ٦٠ سؤالًا لكل منها). الأسئلة تُسحب من بنك الموقع لكل المواد المتاحة، والتصحيح آلي مع تفسير كل إجابة.</span>'
+            '<span class="en">Choose the exam: Certificate (two hours, 60 questions), or Operational, Management or Strategic (90 minutes, 60 questions each). Questions are drawn from the site bank across the subjects available, marked automatically with an explanation for every answer.</span></p>']
     blocks = {}
     for key, (slugs, mins, count, label) in GROUPS.items():
         qs = load(slugs)
@@ -41,8 +43,10 @@ def build():
                        '<button class="b" id="submit-%s" style="margin-inline-start:auto"><span class="ar">سلّم</span><span class="en">Submit</span></button></div>'
                        '%s<div class="out" id="out-%s"></div><script>var BANK_%s=%s;</script></section>'
                        % (key, esc(label), key, mins // 60, key, ''.join(items), key, key, bank))
-    body.append('<p><button class="b" data-start="ba"><span class="ar">ابدأ شهادة الأعمال</span><span class="en">Start Certificate</span></button>'
-                '<button class="b" data-start="op"><span class="ar">ابدأ Operational</span><span class="en">Start Operational</span></button></p>')
+    body.append('<p><button class="b" data-start="ba" data-mins="120"><span class="ar">ابدأ شهادة الأعمال</span><span class="en">Start Certificate</span></button>'
+                '<button class="b" data-start="op" data-mins="90"><span class="ar">ابدأ Operational</span><span class="en">Start Operational</span></button>'
+                '<button class="b" data-start="mg" data-mins="90"><span class="ar">ابدأ Management</span><span class="en">Start Management</span></button>'
+                '<button class="b" data-start="st" data-mins="90"><span class="ar">ابدأ Strategic</span><span class="en">Start Strategic</span></button></p>')
     body.extend(blocks.values())
     body.append('''<style>.q{padding:14px 0;border-bottom:1px solid #e6edf3}.qn{font-weight:700;margin:0 0 6px;line-height:1.8}
 .o{display:block;padding:4px 0;cursor:pointer}.tag{font-size:12px;color:#6b7a8d;font-weight:700;border:1px solid #dbe4ee;border-radius:6px;padding:1px 6px}
@@ -61,7 +65,7 @@ def build():
     timers[key]=setInterval(function(){left--;el.textContent=fmt(Math.max(0,left));if(left<=0){clearInterval(timers[key]);grade(key);}},1000);
     sec.scrollIntoView();
   }
-  document.querySelectorAll('[data-start]').forEach(function(b){b.addEventListener('click',function(){start(b.getAttribute('data-start'), b.getAttribute('data-start')==='ba'?120:90);});});
+  document.querySelectorAll('[data-start]').forEach(function(b){b.addEventListener('click',function(){start(b.getAttribute('data-start'), +(b.getAttribute('data-mins')||90));});});
   function grade(key){
     var bank=window['BANK_'+key], right=0, sec=document.getElementById('ex-'+key), out=document.getElementById('out-'+key);
     bank.forEach(function(q,i){
