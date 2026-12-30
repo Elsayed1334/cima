@@ -638,6 +638,91 @@
      "عدد ساعات العمل",
      "المكان"
     ]
+   },
+   {
+    "q": "مؤشر الأداء الرائد في فريق مبيعات:",
+    "opts": [
+     "عدد العملاء الجدد",
+     "الإيراد الشهري",
+     "صافي الربح",
+     "عدد الفواتير"
+    ],
+    "a": 0,
+    "why": "العملاء الجدد يقودون الإيراد.",
+    "whyopt": [
+     "صحيح",
+     "متأخر",
+     "متأخر",
+     "متأخر"
+    ]
+   },
+   {
+    "q": "الهيكل التنظيمي المسطح يزيد:",
+    "opts": [
+     "مستويات الإدارة",
+     "سرعة القرار",
+     "التكلفة الإدارية",
+     "الرقابة المركزية"
+    ],
+    "a": 1,
+    "why": "مستويات أقل = قرار أسرع.",
+    "whyopt": [
+     "العكس",
+     "صحيح",
+     "غالبًا أقل",
+     "أقل مركزية"
+    ]
+   },
+   {
+    "q": "تقييم ٣٦٠ درجة يعني:",
+    "opts": [
+     "من المدير فقط",
+     "من المدير والزملاء والمرؤوسين والعميل",
+     "من العميل فقط",
+     "من الذات فقط"
+    ],
+    "a": 1,
+    "why": "تقييم من كل الاتجاهات.",
+    "whyopt": [
+     "جزئي",
+     "صحيح",
+     "جزئي",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "لو الهدف ١٢٠ والفعلي ٩٦، نسبة الإنجاز:",
+    "opts": [
+     "٨٠٪",
+     "٩٦٪",
+     "١٢٠٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "٩٦ ÷ ١٢٠ = ٨٠٪.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل رد على فجوة مهارة في الفريق:",
+    "opts": [
+     "زيادة الهدف",
+     "تدريب وخطة تطوير",
+     "خصم المكافأة",
+     "تجاهل الفجوة"
+    ],
+    "a": 1,
+    "why": "الفجوة مهارية تُعالج بالتدريب.",
+    "whyopt": [
+     "يزيد الفجوة",
+     "صحيح",
+     "لا يعالج السبب",
+     "لا يعالج"
+    ]
    }
   ],
   "essay": [
@@ -944,6 +1029,91 @@
      "Correct",
      "Hours worked",
      "Location"
+    ]
+   },
+   {
+    "q": "A leading indicator for a sales team is:",
+    "opts": [
+     "Number of new customers",
+     "Monthly revenue",
+     "Net profit",
+     "Invoice count"
+    ],
+    "a": 0,
+    "why": "New customers drive revenue.",
+    "whyopt": [
+     "Correct",
+     "Lagging",
+     "Lagging",
+     "Lagging"
+    ]
+   },
+   {
+    "q": "A flat structure increases:",
+    "opts": [
+     "Management layers",
+     "Decision speed",
+     "Administrative cost",
+     "Central control"
+    ],
+    "a": 1,
+    "why": "Fewer layers mean faster decisions.",
+    "whyopt": [
+     "The opposite",
+     "Correct",
+     "Usually lower",
+     "Less central"
+    ]
+   },
+   {
+    "q": "A 360-degree appraisal means feedback from:",
+    "opts": [
+     "The manager only",
+     "Manager, peers, reports and customers",
+     "The customer only",
+     "The self only"
+    ],
+    "a": 1,
+    "why": "Feedback from all directions.",
+    "whyopt": [
+     "Partial",
+     "Correct",
+     "Partial",
+     "Partial"
+    ]
+   },
+   {
+    "q": "With a target of 120 and an actual of 96, achievement is:",
+    "opts": [
+     "80%",
+     "96%",
+     "120%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "96 / 120 = 80%.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best response to a team skill gap is:",
+    "opts": [
+     "Raising the target",
+     "Training and a development plan",
+     "Cutting the bonus",
+     "Ignoring it"
+    ],
+    "a": 1,
+    "why": "A skill gap is fixed with training.",
+    "whyopt": [
+     "Widens the gap",
+     "Correct",
+     "Does not fix the cause",
+     "Ignores it"
     ]
    }
   ],

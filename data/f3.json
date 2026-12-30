@@ -671,6 +671,91 @@
      "إيراد",
      "ضريبة"
     ]
+   },
+   {
+    "q": "معدل الخصم في التقييم يعكس:",
+    "opts": [
+     "التضخم فقط",
+     "مخاطرة التدفق",
+     "الضريبة",
+     "العمولة"
+    ],
+    "a": 1,
+    "why": "مخاطرة التدفق.",
+    "whyopt": [
+     "جزئي",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نمو ٣٪ وخصم ١١٪ وتدفق ١٬٢٠٠٬٠٠٠ يعطي قيمة نهائية:",
+    "opts": [
+     "١٥٬٤٥٠٬٠٠٠",
+     "١٣٬٩١٩٬٠٠٠",
+     "١٬٠٨١٬٠٠٠",
+     "٧٬٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٬٢٠٠٬٠٠٠ × ١٫٠٣ ÷ ٠٫٠٨.",
+    "whyopt": [
+     "صحيح",
+     "بعد الخصم",
+     "هذه السنة الأولى",
+     "هذه بالمضاعف"
+    ]
+   },
+   {
+    "q": "التعهدات في عقود الدين قد تمنع:",
+    "opts": [
+     "زيادة التوزيعات",
+     "البيع النقدي",
+     "شراء المخزون",
+     "التوظيف"
+    ],
+    "a": 0,
+    "why": "تقييد سياسة التوزيع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "السندات طويلة الأجل تُصنَّف كـ:",
+    "opts": [
+     "حقوق ملكية",
+     "دين",
+     "إيراد مؤجل",
+     "مصروف"
+    ],
+    "a": 1,
+    "why": "دين.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل وصف للتقييم:",
+    "opts": [
+     "حقيقة واحدة",
+     "تقدير بنطاق وافتراضات",
+     "توقع مضمون",
+     "رقم ثابت"
+    ],
+    "a": 1,
+    "why": "تقدير بافتراضات.",
+    "whyopt": [
+     "غير صحيح",
+     "صحيح",
+     "غير صحيح",
+     "غير صحيح"
+    ]
    }
   ],
   "essay": [
@@ -986,6 +1071,91 @@
      "Correct",
      "Revenue",
      "Tax"
+    ]
+   },
+   {
+    "q": "The discount rate in valuation reflects:",
+    "opts": [
+     "Inflation only",
+     "The risk of the flow",
+     "Tax",
+     "Commission"
+    ],
+    "a": 1,
+    "why": "The risk of the cash flow.",
+    "whyopt": [
+     "Partial",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Growth 3%, discount 11% and a flow of 1,200,000 give a terminal value of:",
+    "opts": [
+     "15,450,000",
+     "13,919,000",
+     "1,081,000",
+     "7,200,000"
+    ],
+    "a": 0,
+    "why": "1,200,000 x 1.03 / 0.08.",
+    "whyopt": [
+     "Correct",
+     "After discounting",
+     "That is year one",
+     "That is on a multiple"
+    ]
+   },
+   {
+    "q": "Debt covenants may restrict:",
+    "opts": [
+     "Raising distributions",
+     "Cash sales",
+     "Buying inventory",
+     "Hiring"
+    ],
+    "a": 0,
+    "why": "They constrain distribution policy.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Long-term bonds are classified as:",
+    "opts": [
+     "Equity",
+     "Debt",
+     "Deferred revenue",
+     "An expense"
+    ],
+    "a": 1,
+    "why": "Debt.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Valuation is best described as:",
+    "opts": [
+     "A single fact",
+     "An estimate with a range and assumptions",
+     "A guaranteed forecast",
+     "A fixed number"
+    ],
+    "a": 1,
+    "why": "An estimate with assumptions.",
+    "whyopt": [
+     "Untrue",
+     "Correct",
+     "Untrue",
+     "Untrue"
     ]
    }
   ],

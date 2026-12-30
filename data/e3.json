@@ -717,6 +717,91 @@
      "تعادل",
      "قرار عشوائي"
     ]
+   },
+   {
+    "q": "PESTEL يشمل:",
+    "opts": [
+     "البيئة الكلية",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "سياسي واقتصادي واجتماعي وتقني وبيئي وقانوني.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التكامل الرأسي يعني:",
+    "opts": [
+     "شراء منافس",
+     "التحكم في مرحلة سابقة أو لاحقة",
+     "بيع فرع",
+     "تغيير الشعار"
+    ],
+    "a": 1,
+    "why": "مرحلة في السلسلة.",
+    "whyopt": [
+     "هذا أفقي",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أول خطوة في عملية الاستراتيجية:",
+    "opts": [
+     "اختيار البديل",
+     "تحليل الوضع",
+     "التنفيذ",
+     "الرقابة"
+    ],
+    "a": 1,
+    "why": "تحليل الوضع أولًا.",
+    "whyopt": [
+     "لاحقًا",
+     "صحيح",
+     "لاحقًا",
+     "لاحقًا"
+    ]
+   },
+   {
+    "q": "منظور العميل في بطاقة الأداء يقيس:",
+    "opts": [
+     "الرضا والاحتفاظ والحصة",
+     "التكلفة",
+     "السيولة",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "مقاييس العميل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستحواذ يعطي:",
+    "opts": [
+     "سرعة في السوق ومخاطرة دمج",
+     "مرونة كاملة",
+     "لا مخاطرة",
+     "تكلفة صفرية"
+    ],
+    "a": 0,
+    "why": "سرعة مع مخاطرة اندماج.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "غير صحيح",
+     "غير صحيح"
+    ]
    }
   ],
   "essay": [
@@ -1044,6 +1129,91 @@
      "Correct",
      "Breaks even",
      "Is arbitrary"
+    ]
+   },
+   {
+    "q": "PESTEL covers:",
+    "opts": [
+     "The macro environment",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Political, economic, social, technological, environmental and legal.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Vertical integration means:",
+    "opts": [
+     "Buying a competitor",
+     "Controlling an earlier or later stage",
+     "Selling a branch",
+     "Changing the logo"
+    ],
+    "a": 1,
+    "why": "A stage in the chain.",
+    "whyopt": [
+     "That is horizontal",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The first step in the strategy process is:",
+    "opts": [
+     "Choosing an option",
+     "Situation analysis",
+     "Implementation",
+     "Control"
+    ],
+    "a": 1,
+    "why": "Situation analysis comes first.",
+    "whyopt": [
+     "Later",
+     "Correct",
+     "Later",
+     "Later"
+    ]
+   },
+   {
+    "q": "The customer perspective measures:",
+    "opts": [
+     "Satisfaction, retention and share",
+     "Cost",
+     "Liquidity",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Customer measures.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An acquisition gives:",
+    "opts": [
+     "Market speed with integration risk",
+     "Full flexibility",
+     "No risk",
+     "Zero cost"
+    ],
+    "a": 0,
+    "why": "Speed with integration risk.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "Untrue",
+     "Untrue"
     ]
    }
   ],

@@ -670,6 +670,91 @@
      "المخزون",
      "السمعة فقط"
     ]
+   },
+   {
+    "q": "أول خطوة في إدارة المخاطر:",
+    "opts": [
+     "المعالجة",
+     "التحديد",
+     "النقل",
+     "القبول"
+    ],
+    "a": 1,
+    "why": "تُحدد أولًا.",
+    "whyopt": [
+     "لاحقًا",
+     "صحيح",
+     "لاحقًا",
+     "لاحقًا"
+    ]
+   },
+   {
+    "q": "أثر ٥٬٠٠٠٬٠٠٠ واحتمال ١٠٪ يعطي خسارة متوقعة:",
+    "opts": [
+     "٥٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٪ × ٥٬٠٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الأثر",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الفصل بين المهام ضابط من نوع:",
+    "opts": [
+     "رقابة وقائية",
+     "رقابة اكتشافية",
+     "تصحيحية",
+     "لا رقابة"
+    ],
+    "a": 0,
+    "why": "يمنع الحدوث.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التصيد يبدأ عادة بـ:",
+    "opts": [
+     "رسالة أو رابط مزيف",
+     "نسخ احتياطي",
+     "جرد",
+     "تشفير"
+    ],
+    "a": 0,
+    "why": "هندسة اجتماعية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة استراتيجية منخفضة الاحتمال عالية الأثر تُدار بـ:",
+    "opts": [
+     "القبول",
+     "خطة استمرارية ومرونة",
+     "تجاهل",
+     "خفض السعر"
+    ],
+    "a": 1,
+    "why": "استعداد ومرونة.",
+    "whyopt": [
+     "غير كافٍ",
+     "صحيح",
+     "خطأ",
+     "لا علاقة"
+    ]
    }
   ],
   "essay": [
@@ -984,6 +1069,91 @@
      "Financing",
      "Inventory",
      "Reputation only"
+    ]
+   },
+   {
+    "q": "The first step in risk management is:",
+    "opts": [
+     "Treatment",
+     "Identification",
+     "Transfer",
+     "Acceptance"
+    ],
+    "a": 1,
+    "why": "Identify first.",
+    "whyopt": [
+     "Later",
+     "Correct",
+     "Later",
+     "Later"
+    ]
+   },
+   {
+    "q": "An impact of 5,000,000 at 10% probability gives an expected loss of:",
+    "opts": [
+     "500,000",
+     "5,000,000",
+     "50,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "10% x 5,000,000.",
+    "whyopt": [
+     "Correct",
+     "That is the impact",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Segregation of duties is which type of control:",
+    "opts": [
+     "Preventive",
+     "Detective",
+     "Corrective",
+     "No control"
+    ],
+    "a": 0,
+    "why": "It prevents occurrence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Phishing usually starts with:",
+    "opts": [
+     "A fake message or link",
+     "A backup",
+     "A stock count",
+     "Encryption"
+    ],
+    "a": 0,
+    "why": "Social engineering.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A low-probability high-impact strategic risk is managed by:",
+    "opts": [
+     "Acceptance",
+     "A continuity plan and flexibility",
+     "Ignoring it",
+     "Cutting price"
+    ],
+    "a": 1,
+    "why": "Preparedness and flexibility.",
+    "whyopt": [
+     "Not enough",
+     "Correct",
+     "Wrong",
+     "Unrelated"
     ]
    }
   ],

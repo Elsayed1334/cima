@@ -693,6 +693,91 @@
      "الجرد",
      "التأمين"
     ]
+   },
+   {
+    "q": "مصروف الإهلاك في قائمة التدفقات:",
+    "opts": [
+     "تدفق خارج",
+     "يُضاف للربح كبند غير نقدي",
+     "إيراد",
+     "ضريبة"
+    ],
+    "a": 1,
+    "why": "غير نقدي فيُضاف.",
+    "whyopt": [
+     "لا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انخفاض المخزون يحسّن:",
+    "opts": [
+     "السيولة",
+     "الرفع",
+     "الإهلاك",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "يحرر نقدًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الالتزام المحتمل يُعترف به إذا كان:",
+    "opts": [
+     "محتملًا وقابلًا للقياس",
+     "ممكنًا فقط",
+     "بعيدًا",
+     "غير قابل للقياس"
+    ],
+    "a": 0,
+    "why": "محتمل وقابل للقياس.",
+    "whyopt": [
+     "صحيح",
+     "يُفصح فقط",
+     "لا يُعترف",
+     "يُفصح فقط"
+    ]
+   },
+   {
+    "q": "نسبة التداول ٠٫٨ تعني:",
+    "opts": [
+     "سيولة جيدة",
+     "التزامات متداولة أكبر من الأصول المتداولة",
+     "ربح مرتفع",
+     "رفع منخفض"
+    ],
+    "a": 1,
+    "why": "أقل من ١ = ضغط سيولة.",
+    "whyopt": [
+     "العكس",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستدامة في التقارير تشمل:",
+    "opts": [
+     "الانبعاثات والمخاطر المناخية",
+     "الأرباح فقط",
+     "الرواتب فقط",
+     "الضرائب فقط"
+    ],
+    "a": 0,
+    "why": "بيئي واجتماعي وحوكمة.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "جزئي",
+     "جزئي"
+    ]
    }
   ],
   "essay": [
@@ -1014,6 +1099,91 @@
      "Correct",
      "Stock count",
      "Insurance"
+    ]
+   },
+   {
+    "q": "Depreciation in a cash flow statement is:",
+    "opts": [
+     "An outflow",
+     "Added back as a non-cash item",
+     "Revenue",
+     "Tax"
+    ],
+    "a": 1,
+    "why": "Non-cash, so it is added back.",
+    "whyopt": [
+     "No",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Lower inventory improves:",
+    "opts": [
+     "Liquidity",
+     "Gearing",
+     "Depreciation",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "It releases cash.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A contingent liability is recognised when it is:",
+    "opts": [
+     "Probable and measurable",
+     "Only possible",
+     "Remote",
+     "Not measurable"
+    ],
+    "a": 0,
+    "why": "Probable and measurable.",
+    "whyopt": [
+     "Correct",
+     "Disclosed only",
+     "Not recognised",
+     "Disclosed only"
+    ]
+   },
+   {
+    "q": "A current ratio of 0.8 means:",
+    "opts": [
+     "Good liquidity",
+     "Current liabilities exceed current assets",
+     "High profit",
+     "Low gearing"
+    ],
+    "a": 1,
+    "why": "Below 1 signals liquidity pressure.",
+    "whyopt": [
+     "The opposite",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sustainability reporting covers:",
+    "opts": [
+     "Emissions and climate risk",
+     "Profit only",
+     "Salaries only",
+     "Tax only"
+    ],
+    "a": 0,
+    "why": "Environmental, social and governance.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "Partial",
+     "Partial"
     ]
    }
   ],

@@ -660,6 +660,91 @@
      "يساوي التكلفة",
      "يزيد التدفق"
     ]
+   },
+   {
+    "q": "تكلفة رأس المال المستخدم في الدخل المتبقي هي:",
+    "opts": [
+     "صفر",
+     "تكلفة رأس مال المنشأة",
+     "سعر الفائدة البنكية",
+     "الهامش"
+    ],
+    "a": 1,
+    "why": "تُستخدم تكلفة رأس المال.",
+    "whyopt": [
+     "خطأ",
+     "صحيح",
+     "ليست المعيار",
+     "ليست المعيار"
+    ]
+   },
+   {
+    "q": "مشروع بقيمة حالية ١٬٢٠٠٬٠٠٠ واستثمار ١٬٠٠٠٬٠٠٠، مؤشر الربحية:",
+    "opts": [
+     "١٫٢",
+     "٠٫٨٣",
+     "٢٠٠٬٠٠٠",
+     "١٢٠٪"
+    ],
+    "a": 0,
+    "why": "١٬٢٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ١٫٢.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "هذا الصافي",
+     "ليس المؤشر"
+    ]
+   },
+   {
+    "q": "تكلفة الجودة تشمل:",
+    "opts": [
+     "الوقاية والتقييم والفشل",
+     "الإيجار",
+     "الإهلاك",
+     "الفوائد"
+    ],
+    "a": 0,
+    "why": "أربعة عناصر للجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سعر تحويل بالسعر السوقي يفيد:",
+    "opts": [
+     "حفظ حافز الوحدة البائعة",
+     "خفض التكلفة",
+     "زيادة الإهلاك",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "يحفظ حافز البائع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحليل الحساسية يجيب عن:",
+    "opts": [
+     "هل المشروع مربح",
+     "ماذا يحدث لو تغير متغير",
+     "من ينفذ",
+     "متى يبدأ"
+    ],
+    "a": 1,
+    "why": "أثر تغير متغير على النتيجة.",
+    "whyopt": [
+     "هذا الصافي",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -972,6 +1057,91 @@
      "Correct",
      "Equals cost",
      "Increases the flow"
+    ]
+   },
+   {
+    "q": "The capital charge in residual income uses:",
+    "opts": [
+     "Zero",
+     "The organisation cost of capital",
+     "The bank rate",
+     "The margin"
+    ],
+    "a": 1,
+    "why": "The cost of capital is applied.",
+    "whyopt": [
+     "Wrong",
+     "Correct",
+     "Not the benchmark",
+     "Not the benchmark"
+    ]
+   },
+   {
+    "q": "A project with a present value of 1,200,000 and an investment of 1,000,000 has an index of:",
+    "opts": [
+     "1.2",
+     "0.83",
+     "200,000",
+     "120%"
+    ],
+    "a": 0,
+    "why": "1,200,000 / 1,000,000 = 1.2.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "That is the NPV",
+     "Not the index"
+    ]
+   },
+   {
+    "q": "Cost of quality includes:",
+    "opts": [
+     "Prevention, appraisal and failure",
+     "Rent",
+     "Depreciation",
+     "Interest"
+    ],
+    "a": 0,
+    "why": "The four quality elements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A market-based transfer price:",
+    "opts": [
+     "Preserves the selling unit incentive",
+     "Lowers cost",
+     "Raises depreciation",
+     "Cuts inventory"
+    ],
+    "a": 0,
+    "why": "It keeps the seller motivated.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sensitivity analysis answers:",
+    "opts": [
+     "Whether the project is profitable",
+     "What happens if a variable changes",
+     "Who executes",
+     "When it starts"
+    ],
+    "a": 1,
+    "why": "The effect of a variable change on the result.",
+    "whyopt": [
+     "That is NPV",
+     "Correct",
+     "No",
+     "No"
     ]
    }
   ],
