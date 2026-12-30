@@ -1304,6 +1304,91 @@
      "هذه نقدية",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة الفرصة البديلة في الاقتصاد تعني:",
+    "opts": [
+     "قيمة أفضل بديل متروك",
+     "التكلفة النقدية",
+     "السعر",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "أفضل بديل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الطلب مع ثبات العرض تؤدي إلى:",
+    "opts": [
+     "سعر أعلى",
+     "سعر أقل",
+     "ثبات",
+     "فائض"
+    ],
+    "a": 0,
+    "why": "سعر أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الدعم على الصادرات يهدف إلى:",
+    "opts": [
+     "زيادة تنافسيتها",
+     "خفض الإنتاج",
+     "زيادة الواردات",
+     "رفع الضرائب"
+    ],
+    "a": 0,
+    "why": "تنافسية أعلى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ارتفاع البطالة يؤثر على:",
+    "opts": [
+     "الطلب الكلي",
+     "العرض فقط",
+     "الأسعار فقط",
+     "الصادرات فقط"
+    ],
+    "a": 0,
+    "why": "الطلب الكلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "السوق الاحتكاري يقلل:",
+    "opts": [
+     "الكفاءة والاختيار",
+     "السعر",
+     "الأرباح",
+     "الحواجز"
+    ],
+    "a": 0,
+    "why": "الكفاءة والاختيار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2213,6 +2298,91 @@
      "Correct",
      "That is monetary",
      "That is monetary",
+     "No"
+    ]
+   },
+   {
+    "q": "Economic opportunity cost means:",
+    "opts": [
+     "The value of the best alternative given up",
+     "Cash cost",
+     "Price",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Best alternative forgone.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher demand with fixed supply leads to:",
+    "opts": [
+     "A higher price",
+     "A lower price",
+     "Stability",
+     "A surplus"
+    ],
+    "a": 0,
+    "why": "Higher price.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An export subsidy aims to:",
+    "opts": [
+     "Raise competitiveness",
+     "Cut output",
+     "Raise imports",
+     "Raise taxes"
+    ],
+    "a": 0,
+    "why": "Competitiveness.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher unemployment affects:",
+    "opts": [
+     "Aggregate demand",
+     "Supply only",
+     "Prices only",
+     "Exports only"
+    ],
+    "a": 0,
+    "why": "Aggregate demand.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A monopoly reduces:",
+    "opts": [
+     "Efficiency and choice",
+     "Price",
+     "Profits",
+     "Barriers"
+    ],
+    "a": 0,
+    "why": "Efficiency and choice.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
      "No"
     ]
    }

@@ -1303,6 +1303,91 @@
      "هذه الأصول",
      "جمع خاطئ"
     ]
+   },
+   {
+    "q": "قيد إيداع نقد في البنك:",
+    "opts": [
+     "مدين بنك / دائن نقد",
+     "مدين نقد / دائن بنك",
+     "لا قيد",
+     "مدين مصروف"
+    ],
+    "a": 0,
+    "why": "بنك يزيد ونقد يقل.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أصل بقيمة ٥٠٬٠٠٠ وإهلاك متراكم ٢٠٬٠٠٠، القيمة الدفترية:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٧٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠ − ٢٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الإهلاك",
+     "هذه التكلفة",
+     "جمع خاطئ"
+    ]
+   },
+   {
+    "q": "قيد سداد قرض:",
+    "opts": [
+     "مدين قرض / دائن نقد",
+     "مدين نقد",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "نقص التزام ونقص نقد.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إغفال مصروف مستحق يؤدي إلى:",
+    "opts": [
+     "مبالغة في الربح",
+     "خفض الربح",
+     "لا أثر",
+     "خفض الأصول"
+    ],
+    "a": 0,
+    "why": "مبالغة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حقوق الملكية تتغير بـ:",
+    "opts": [
+     "الربح والتوزيعات وإصدار الأسهم",
+     "المخزون",
+     "النقد فقط",
+     "الالتزامات"
+    ],
+    "a": 0,
+    "why": "ربح وتوزيع وإصدار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2212,6 +2297,91 @@
      "That is equity",
      "That is assets",
      "Wrong sum"
+    ]
+   },
+   {
+    "q": "The entry for banking cash is:",
+    "opts": [
+     "Dr Bank / Cr Cash",
+     "Dr Cash / Cr Bank",
+     "No entry",
+     "Dr Expense"
+    ],
+    "a": 0,
+    "why": "Bank up, cash down.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An asset of 50,000 with accumulated depreciation of 20,000 has a carrying value of:",
+    "opts": [
+     "30,000",
+     "20,000",
+     "50,000",
+     "70,000"
+    ],
+    "a": 0,
+    "why": "50 - 20.",
+    "whyopt": [
+     "Correct",
+     "That is depreciation",
+     "That is cost",
+     "Wrong sum"
+    ]
+   },
+   {
+    "q": "The entry for repaying a loan is:",
+    "opts": [
+     "Dr Loan / Cr Cash",
+     "Dr Cash",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Liability down, cash down.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Omitting an accrued expense leads to:",
+    "opts": [
+     "Overstated profit",
+     "Lower profit",
+     "No effect",
+     "Lower assets"
+    ],
+    "a": 0,
+    "why": "Overstatement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Equity changes through:",
+    "opts": [
+     "Profit, dividends and share issues",
+     "Inventory",
+     "Cash only",
+     "Liabilities"
+    ],
+    "a": 0,
+    "why": "Profit, dividends, issues.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

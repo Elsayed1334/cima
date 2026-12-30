@@ -1247,6 +1247,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الموضوعية تعني:",
+    "opts": [
+     "عدم تحيز الرأي المهني",
+     "السرعة",
+     "الربح",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "عدم التحيز.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قبول هدية قد يضر بـ:",
+    "opts": [
+     "الاستقلال والحكم المهني",
+     "التكلفة",
+     "المخزون",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "الاستقلال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لجنة الترشيحات تختص بـ:",
+    "opts": [
+     "اختيار أعضاء المجلس",
+     "المراجعة المالية",
+     "المخاطر فقط",
+     "المبيعات"
+    ],
+    "a": 0,
+    "why": "اختيار الأعضاء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإبلاغ عن مخالفة داخلية يجب أن يكون:",
+    "opts": [
+     "عبر قناة رسمية محمية",
+     "عبر الصحافة",
+     "بشكل مجهول دائمًا",
+     "بعد التقاعد"
+    ],
+    "a": 0,
+    "why": "قناة رسمية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "القانون التجاري يحدد:",
+    "opts": [
+     "شكل الشركة ومسؤوليات الشركاء",
+     "أسعار الفائدة",
+     "الطقس",
+     "التقنية"
+    ],
+    "a": 0,
+    "why": "الشكل والمسؤوليات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2149,6 +2234,91 @@
     ],
     "a": 0,
     "why": "Processing controls.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Objectivity means:",
+    "opts": [
+     "An unbiased professional view",
+     "Speed",
+     "Profit",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "No bias.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Accepting a gift may harm:",
+    "opts": [
+     "Independence and professional judgement",
+     "Cost",
+     "Inventory",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Independence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The nomination committee handles:",
+    "opts": [
+     "Board appointments",
+     "Financial audit",
+     "Risk only",
+     "Sales"
+    ],
+    "a": 0,
+    "why": "Board appointments.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Reporting an internal breach should be:",
+    "opts": [
+     "Through a protected official channel",
+     "Through the press",
+     "Always anonymously",
+     "After retirement"
+    ],
+    "a": 0,
+    "why": "Official channel.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Commercial law sets:",
+    "opts": [
+     "Company form and partner liability",
+     "Interest rates",
+     "Weather",
+     "Technology"
+    ],
+    "a": 0,
+    "why": "Form and liability.",
     "whyopt": [
      "Correct",
      "No",
