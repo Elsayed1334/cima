@@ -1,0 +1,819 @@
+{
+ "slug": "cs-op",
+ "crumb_ar": "إتقان CIMA · Operational · Case Study",
+ "crumb_en": "Itqan CIMA · Operational · Case Study",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الـCase Study امتحان مختلف عن الموضوعية: لا يسألك عن حساب بل عن قرار. تُعطى لك شركة (pre-seen) قبل الامتحان بنحو ٦ أسابيع، ثم في الامتحان تُعطى مهامَّ دورية (role simulation) عليك أن تجيب عنها كتابةً في ٣ ساعات. والمهارة المطلوبة هي الربط: بيانات الحالة + أدوات المستوى + توصية واضحة."
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة التي تحكم التصحيح: الإجابة الجيدة تبدأ بالتوصية أو بالتحليل المطلوب، وتُسند كل نقطة إلى رقم من الحالة أو إلى أداة من المنهج، وتنتهي بأثر وحدود. والإجابة العامة بلا أرقام لا تأخذ درجات مهما كانت لغتها جيدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The case study is a different exam from the objective tests: it does not ask for a calculation but for a decision. You receive a company (the pre-seen) about six weeks before the exam, then in the exam you get role-based tasks to answer in writing within three hours. The skill demanded is connection: case data plus level tools plus a clear recommendation."
+    },
+    {
+     "type": "p",
+     "t": "The marking rule: a good answer opens with the recommendation or the required analysis, supports every point with a number from the case or a tool from the syllabus, and closes with impact and limitations. A general answer with no numbers earns nothing however polished the language."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) شكل الامتحان"
+    },
+    {
+     "type": "p",
+     "t": "٣ ساعات، محاكاة دور، أربع نوافذ سنويًا، وpre-seen يُنشر قبل أول نافذة بنحو ٦ أسابيع ويُستخدم لنافذتين. والنتيجة تظهر بعد ٦–٨ أسابيع، والنجاح شرط للانتقال للمستوى التالي. والمهام عادة ٣–٤ مهام، لكل مهمة وزن ووقت مقترح."
+    },
+    {
+     "type": "h",
+     "t": "ب) كيف تُقرأ الحالة"
+    },
+    {
+     "type": "p",
+     "t": "اقرأ الـpre-seen مرتين: الأولى لفهم النشاط والمنافسة والأرقام الرئيسية، والثانية لاستخراج نقاط الضعف والقرارات المعلقة. واصنع ورقة واحدة: النشاط، الأهداف، المؤشرات، المخاطر، وأصحاب المصلحة. وفي الامتحان تُضاف المعلومات الجديدة (unseen) فتعدّل تحليلك لا تبدأ من الصفر."
+    },
+    {
+     "type": "h",
+     "t": "ج) بناء الإجابة"
+    },
+    {
+     "type": "p",
+     "t": "لكل مهمة: حدد المطلوب بدقة (تحليل؟ تقييم؟ توصية؟)، ثم اختر الأداة المناسبة من المستوى (تحليل تعادل، تقييم استثمار، تقييم أداء، مخاطر)، ثم اكتب بالهيكل: توصية ← أسباب مرقّمة ← أثر مالي ← مخاطر وحدود ← خطوة تنفيذ. والجداول القصيرة أفضل من الفقرات الطويلة، والأرقام تُذكر بالوحدة والعملة."
+    },
+    {
+     "type": "h",
+     "t": "د) الأخطاء التي تُفقد الدرجات"
+    },
+    {
+     "type": "p",
+     "t": "الإجابة النظرية عن أداة بدل تطبيقها، وتجاهل المعلومات الجديدة، وإغفال الجانب المالي، والتوصية بلا سبب، وعدم إدارة الوقت (٣ ساعات لأربع مهام تعني ٤٥ دقيقة للمهمة). والخطأ الأخطر: الجلوس على مهمة واحدة حتى تنتهي، فتخسر مهمة كاملة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Exam format"
+    },
+    {
+     "type": "p",
+     "t": "Three hours, a role simulation, four windows a year, and a pre-seen published about six weeks before the first window and used for two windows. Results appear after six to eight weeks, and passing is required to move to the next level. There are usually three or four tasks, each with a weight and a suggested time."
+    },
+    {
+     "type": "h",
+     "t": "B) Reading the case"
+    },
+    {
+     "type": "p",
+     "t": "Read the pre-seen twice: first for the business, competition and headline numbers, then for weaknesses and open decisions. Build one sheet: activity, objectives, indicators, risks and stakeholders. In the exam, new unseen information is added, so it modifies your analysis rather than restarting it."
+    },
+    {
+     "type": "h",
+     "t": "C) Building the answer"
+    },
+    {
+     "type": "p",
+     "t": "For each task: identify the requirement precisely (analysis, evaluation, recommendation), pick the right level tool (breakeven, investment appraisal, performance evaluation, risk), then write in a structure: recommendation, numbered reasons, financial impact, risks and limits, implementation step. Short tables beat long paragraphs, and numbers carry their unit and currency."
+    },
+    {
+     "type": "h",
+     "t": "D) What loses marks"
+    },
+    {
+     "type": "p",
+     "t": "Answering theory about a tool instead of applying it, ignoring the new information, omitting the financial side, recommending without reasons, and poor time management (three hours for four tasks means about 45 minutes each). The worst error is sitting on one task until it is finished and losing a whole task."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، هذا هو شكل تقرير الإدارة: توصية في أول سطرين، ثم أسباب مرقّمة، ثم أثر بالأرقام، ثم مخاطر. والمدير لا يقرأ صفحتين ليعرف رأيك. والتدريب العملي: خذ قرارًا واحدًا من شركتك واكتبه بهذا الهيكل في صفحة واحدة — هذه أفضل تحضير للـCase Study."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice this is the shape of a management paper: the recommendation in the first two lines, then numbered reasons, then the impact in numbers, then the risks. A manager will not read two pages to find your view. The practical drill: take one real decision from your company and write it in that structure on a single page; it is the best preparation for the case study."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال مصغّر على مهمة تقييم: شركة في الحالة تبيع ٤٠٬٠٠٠ وحدة بسعر ٢٥ وتكلفة متغيرة ١٥ وتكاليف ثابتة ٣٠٠٬٠٠٠، وتدرس خفض السعر ١٠٪ مع توقع زيادة الحجم ٢٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "التحليل",
+     "lines": [
+      [
+       "المساهمة الحالية = (٢٥ − ١٥) × ٤٠٬٠٠٠",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "الربح الحالي = ٤٠٠٬٠٠٠ − ٣٠٠٬٠٠٠",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "السعر الجديد ٢٢٫٥ والحجم ٤٨٬٠٠٠",
+       "المساهمة = ١٢٫٥ × ٤٨٬٠٠٠ = ٦٠٠٬٠٠٠"
+      ],
+      [
+       "الربح الجديد = ٦٠٠٬٠٠٠ − ٣٠٠٬٠٠٠",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "زيادة الربح",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "لكن الطاقة المتاحة ٤٥٬٠٠٠ فقط",
+       "فالزيادة الممكنة ٥٬٠٠٠ وحدة = مساهمة ٦٢٬٥٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الصياغة التي تأخذ درجات: «التوصية: الخفض مجدٍ لكن بحدود الطاقة. الأثر: بزيادة ٢٠٪ يزيد الربح ٢٠٠٬٠٠٠، وبالطاقة المتاحة (٤٥٬٠٠٠ وحدة) يزيد ٦٢٬٥٠٠ فقط. المخاطر: حساسية الطلب للمرونة وتأثير الخفض على العملاء الحاليين. الخطوة: تجربة على سوق محدود قبل التعميم.»"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A miniature evaluation task: a company in the case sells 40,000 units at 25 with variable cost 15 and fixed cost 300,000, and considers a 10% price cut with expected volume growth of 20%."
+    },
+    {
+     "type": "calc",
+     "title": "The analysis",
+     "lines": [
+      [
+       "Current contribution = (25 - 15) x 40,000",
+       "400,000"
+      ],
+      [
+       "Current profit = 400,000 - 300,000",
+       "100,000"
+      ],
+      [
+       "New price 22.5 and volume 48,000",
+       "Contribution = 12.5 x 48,000 = 600,000"
+      ],
+      [
+       "New profit = 600,000 - 300,000",
+       "300,000"
+      ],
+      [
+       "Increase in profit",
+       "200,000"
+      ],
+      [
+       "But capacity is only 45,000 units",
+       "So the feasible gain is 5,000 units = contribution 62,500"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The wording that earns marks: recommendation is that the cut pays but only within capacity; the impact is a 200,000 profit increase at 20% growth, but only 62,500 at available capacity of 45,000 units; the risks are demand elasticity and the effect on existing customers; the next step is a limited market trial before full rollout."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الـCase Study قرار لا حساب: توصية ثم أسباب ثم أثر ثم مخاطر.",
+      "pre-seen قبل الامتحان بنحو ٦ أسابيع ويُستخدم لنافذتين، والامتحان ٣ ساعات في ٤ نوافذ سنويًا.",
+      "المعلومات الجديدة في الامتحان تُعدّل التحليل ولا تبدأه من الصفر.",
+      "كل نقطة تُسند إلى رقم من الحالة أو أداة من المنهج.",
+      "٤٥ دقيقة لكل مهمة؛ لا تترك مهمة كاملة من أجل أخرى.",
+      "خطأ شائع: شرح الأداة بدل تطبيقها على أرقام الحالة.",
+      "خطأ شائع: توصية بلا أثر مالي أو بلا مخاطر.",
+      "خطأ شائع: إغفال قيود الطاقة والتمويل عند اقتراح خطة نمو."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A case study is a decision, not a calculation: recommendation, reasons, impact, risks.",
+      "The pre-seen comes about six weeks ahead and serves two windows; the exam is three hours in four windows a year.",
+      "New information in the exam modifies the analysis rather than restarting it.",
+      "Every point is tied to a case number or a syllabus tool.",
+      "About 45 minutes per task; never abandon a whole task for another.",
+      "Common error: explaining the tool instead of applying it to the case numbers.",
+      "Common error: a recommendation with no financial impact and no risks.",
+      "Common error: ignoring capacity and funding constraints when proposing growth."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الـCase Study يجمع كل مواد المستوى في قرار واحد: توصية واضحة، أسباب مرقّمة مسندة بأرقام الحالة، أثر مالي، مخاطر وحدود، وخطوة تنفيذ. والتدريب عليه بكتابة قرارات حقيقية بهذا الهيكل، لا بقراءة نصائح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The case study gathers a whole level into one decision: a clear recommendation, numbered reasons tied to case numbers, financial impact, risks and limits, and an implementation step. It is trained by writing real decisions in that structure, not by reading tips."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "المساهمة",
+       "(السعر − المتغيرة) × الحجم",
+       "تقييم قرار"
+      ],
+      [
+       "الأثر على الربح",
+       "المساهمة بعد − المساهمة قبل",
+       "مقارنة بدائل"
+      ],
+      [
+       "الطاقة القابلة للاستخدام",
+       "الطاقة − الحجم الحالي",
+       "حدود الخطة"
+      ],
+      [
+       "فترة الاسترداد",
+       "الاستثمار ÷ التدفق السنوي",
+       "قرار استثماري"
+      ],
+      [
+       "هامش الأمان",
+       "(المبيعات − التعادل) ÷ المبيعات",
+       "حساسية"
+      ]
+     ],
+     "title": "أدوات الـCase Study"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Contribution",
+       "(Price - variable) x volume",
+       "Evaluating a decision"
+      ],
+      [
+       "Profit impact",
+       "Contribution after - contribution before",
+       "Comparing options"
+      ],
+      [
+       "Available capacity",
+       "Capacity - current volume",
+       "Plan limits"
+      ],
+      [
+       "Payback",
+       "Investment / annual cash flow",
+       "Investment decision"
+      ],
+      [
+       "Margin of safety",
+       "(Sales - breakeven) / sales",
+       "Sensitivity"
+      ]
+     ],
+     "title": "Case study tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "Case Study — Operational",
+  "sub": "كيف تُدار الـ٣ ساعات: شكل الامتحان، قراءة الـpre-seen، بناء الإجابة، وإدارة الوقت — مع مثال مهمة تقييم محلول بالكامل.",
+  "tree": [
+   {
+    "t": "الشكل",
+    "kids": [
+     "٣ ساعات",
+     "٤ نوافذ",
+     "pre-seen"
+    ]
+   },
+   {
+    "t": "القراءة",
+    "kids": [
+     "النشاط",
+     "المؤشرات",
+     "المخاطر"
+    ]
+   },
+   {
+    "t": "الإجابة",
+    "kids": [
+     "التوصية",
+     "الأسباب",
+     "الأثر",
+     "المخاطر"
+    ]
+   },
+   {
+    "t": "الوقت",
+    "kids": [
+     "٤٥ دقيقة للمهمة",
+     "لا تترك مهمة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مدة امتحان الـCase Study:",
+    "opts": [
+     "ساعتان",
+     "٣ ساعات",
+     "٩٠ دقيقة",
+     "٤ ساعات"
+    ],
+    "a": 1,
+    "why": "٣ ساعات محاكاة دور.",
+    "whyopt": [
+     "هذه شهادة الأعمال.",
+     "صحيح.",
+     "هذا الامتحان الموضوعي.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "pre-seen يُنشر قبل الامتحان بنحو:",
+    "opts": [
+     "أسبوع",
+     "٦ أسابيع",
+     "٣ أشهر",
+     "لا يُنشر"
+    ],
+    "a": 1,
+    "why": "نحو ٦ أسابيع ويُستخدم لنافذتين.",
+    "whyopt": [
+     "مبكر جدًا.",
+     "صحيح.",
+     "متأخر جدًا.",
+     "يُنشر."
+    ]
+   },
+   {
+    "q": "عدد نوافذ الـCase Study سنويًا:",
+    "opts": [
+     "٢",
+     "٤",
+     "١٢",
+     "مستمر"
+    ],
+    "a": 1,
+    "why": "أربع نوافذ في السنة.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير صحيح.",
+     "الموضوعية مستمرة."
+    ]
+   },
+   {
+    "q": "أفضل بداية لإجابة المهمة:",
+    "opts": [
+     "مقدمة نظرية",
+     "التوصية أو التحليل المطلوب",
+     "سرد الحالة",
+     "تعريف الأداة"
+    ],
+    "a": 1,
+    "why": "التصحيح يعطي الدرجات للتحليل والتوصية.",
+    "whyopt": [
+     "لا درجات عليها.",
+     "صحيح.",
+     "مضيعة وقت.",
+     "لا تُسأل عنها."
+    ]
+   },
+   {
+    "q": "المعلومات الجديدة في الامتحان:",
+    "opts": [
+     "تُهمل",
+     "تُدمج في التحليل",
+     "تُلغي pre-seen",
+     "تُذكر فقط"
+    ],
+    "a": 1,
+    "why": "الـunseen يعدّل التحليل.",
+    "whyopt": [
+     "خطأ.",
+     "صحيح.",
+     "لا تُلغي.",
+     "لا يكفي."
+    ]
+   },
+   {
+    "q": "الوقت المقترح لكل مهمة مع ٤ مهام:",
+    "opts": [
+     "٢٠ دقيقة",
+     "٤٥ دقيقة",
+     "٩٠ دقيقة",
+     "لا يهم"
+    ],
+    "a": 1,
+    "why": "٣ ساعات ÷ ٤ ≈ ٤٥ دقيقة.",
+    "whyopt": [
+     "قليل جدًا.",
+     "صحيح.",
+     "يستهلك المهمة الأولى.",
+     "إدارة الوقت أساسية."
+    ]
+   },
+   {
+    "q": "أي عنصر يُفقد الدرجات أكثر؟",
+    "opts": [
+     "الأرقام",
+     "الشرح النظري بدل التطبيق",
+     "المخاطر",
+     "التوصية"
+    ],
+    "a": 1,
+    "why": "التطبيق هو المطلوب لا التعريف.",
+    "whyopt": [
+     "الأرقام ترفع الدرجات.",
+     "صحيح.",
+     "ضرورية.",
+     "مطلوبة."
+    ]
+   },
+   {
+    "q": "الطاقة المتاحة تحدّد:",
+    "opts": [
+     "السعر",
+     "حجم الزيادة الممكنة",
+     "الضرائب",
+     "التمويل"
+    ],
+    "a": 1,
+    "why": "الخطة لا تتجاوز الطاقة إلا باستثمار.",
+    "whyopt": [
+     "لا تحدد السعر.",
+     "صحيح.",
+     "لا علاقة.",
+     "قد تحتاج تمويلًا لكن الحد طاقة."
+    ]
+   },
+   {
+    "q": "النجاح في الـCase Study:",
+    "opts": [
+     "اختياري",
+     "شرط للانتقال للمستوى التالي",
+     "يعادل مادة",
+     "لا يؤثر"
+    ],
+    "a": 1,
+    "why": "مطلوب للانتقال.",
+    "whyopt": [
+     "إلزامي.",
+     "صحيح.",
+     "ليس مادة.",
+     "يؤثر."
+    ]
+   },
+   {
+    "q": "نتيجة الـCase Study تظهر بعد:",
+    "opts": [
+     "فورًا",
+     "٤٨ ساعة",
+     "٦–٨ أسابيع",
+     "٣ أشهر"
+    ],
+    "a": 2,
+    "why": "المدة الرسمية ٦–٨ أسابيع.",
+    "whyopt": [
+     "هذا الموضوعي.",
+     "هذا تأكيد الموضوعي.",
+     "صحيح.",
+     "أطول من الواقع."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "كيف تُبنى إجابة مهمة تقييم في الـCase Study؟",
+    "a": [
+     "حدد المطلوب: تحليل أم تقييم أم توصية، واختر الأداة المناسبة من المستوى.",
+     "اكتب بالهيكل: توصية ← أسباب مرقّمة مسندة بأرقام الحالة ← أثر مالي ← مخاطر وحدود ← خطوة تنفيذ.",
+     "ووزّع الوقت (نحو ٤٥ دقيقة للمهمة)، ولا تترك مهمة كاملة من أجل إتقان أخرى."
+    ]
+   },
+   {
+    "q": "كيف تستخدم pre-seen قبل الامتحان؟",
+    "a": [
+     "اقرأه مرتين: الأولى لفهم النشاط والمنافسة والأرقام، والثانية لاستخراج نقاط الضعف والقرارات المعلقة.",
+     "اصنع ورقة واحدة: النشاط، الأهداف، المؤشرات، المخاطر، أصحاب المصلحة، وأي حساب جاهز.",
+     "وفي الامتحان أضف المعلومات الجديدة وعدّل التحليل، ولا تبدأ من الصفر."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Operational Case Study",
+  "sub": "How the three hours are run: the format, reading the pre-seen, building the answer and managing time, with a fully worked evaluation task.",
+  "tree": [
+   {
+    "t": "Format",
+    "kids": [
+     "Three hours",
+     "Four windows",
+     "Pre-seen"
+    ]
+   },
+   {
+    "t": "Reading",
+    "kids": [
+     "Activity",
+     "Indicators",
+     "Risks"
+    ]
+   },
+   {
+    "t": "Answer",
+    "kids": [
+     "Recommendation",
+     "Reasons",
+     "Impact",
+     "Risks"
+    ]
+   },
+   {
+    "t": "Time",
+    "kids": [
+     "45 minutes a task",
+     "Never abandon a task"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The case study length is:",
+    "opts": [
+     "Two hours",
+     "Three hours",
+     "90 minutes",
+     "Four hours"
+    ],
+    "a": 1,
+    "why": "Three hours of role simulation.",
+    "whyopt": [
+     "That is the Certificate.",
+     "Correct.",
+     "That is the objective test.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "The pre-seen is published about:",
+    "opts": [
+     "One week before",
+     "Six weeks before",
+     "Three months before",
+     "It is not published"
+    ],
+    "a": 1,
+    "why": "About six weeks, used for two windows.",
+    "whyopt": [
+     "Too late.",
+     "Correct.",
+     "Too early.",
+     "It is published."
+    ]
+   },
+   {
+    "q": "How many case study windows a year?",
+    "opts": [
+     "2",
+     "4",
+     "12",
+     "Continuous"
+    ],
+    "a": 1,
+    "why": "Four windows a year.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Untrue.",
+     "Objective tests are continuous."
+    ]
+   },
+   {
+    "q": "The best opening of a task answer:",
+    "opts": [
+     "A theory introduction",
+     "The recommendation or required analysis",
+     "Retelling the case",
+     "Defining the tool"
+    ],
+    "a": 1,
+    "why": "Marks go to analysis and recommendation.",
+    "whyopt": [
+     "No marks.",
+     "Correct.",
+     "Wastes time.",
+     "Not asked."
+    ]
+   },
+   {
+    "q": "New information in the exam is:",
+    "opts": [
+     "Ignored",
+     "Integrated into the analysis",
+     "Replaces the pre-seen",
+     "Merely noted"
+    ],
+    "a": 1,
+    "why": "The unseen modifies the analysis.",
+    "whyopt": [
+     "Wrong.",
+     "Correct.",
+     "It does not.",
+     "Not enough."
+    ]
+   },
+   {
+    "q": "Suggested time per task with four tasks:",
+    "opts": [
+     "20 minutes",
+     "45 minutes",
+     "90 minutes",
+     "It does not matter"
+    ],
+    "a": 1,
+    "why": "Three hours over four tasks is about 45 minutes each.",
+    "whyopt": [
+     "Too little.",
+     "Correct.",
+     "Consumes the first task.",
+     "Time management is essential."
+    ]
+   },
+   {
+    "q": "Which element loses the most marks?",
+    "opts": [
+     "Numbers",
+     "Theory instead of application",
+     "Risks",
+     "Recommendation"
+    ],
+    "a": 1,
+    "why": "Application is what is marked, not definitions.",
+    "whyopt": [
+     "Numbers earn marks.",
+     "Correct.",
+     "Necessary.",
+     "Required."
+    ]
+   },
+   {
+    "q": "Available capacity limits:",
+    "opts": [
+     "The price",
+     "The feasible volume increase",
+     "Tax",
+     "Funding"
+    ],
+    "a": 1,
+    "why": "A plan cannot exceed capacity without investment.",
+    "whyopt": [
+     "It does not set price.",
+     "Correct.",
+     "Unrelated.",
+     "Funding may be needed but capacity binds."
+    ]
+   },
+   {
+    "q": "Passing the case study is:",
+    "opts": [
+     "Optional",
+     "Required to progress to the next level",
+     "Equivalent to one subject",
+     "Without effect"
+    ],
+    "a": 1,
+    "why": "It is required to progress.",
+    "whyopt": [
+     "Mandatory.",
+     "Correct.",
+     "Not a subject.",
+     "It has an effect."
+    ]
+   },
+   {
+    "q": "Case study results appear after:",
+    "opts": [
+     "Immediately",
+     "48 hours",
+     "Six to eight weeks",
+     "Three months"
+    ],
+    "a": 2,
+    "why": "The official window is six to eight weeks.",
+    "whyopt": [
+     "That is the objective test.",
+     "That is objective confirmation.",
+     "Correct.",
+     "Longer than reality."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "How is an evaluation task answer built in the case study?",
+    "a": [
+     "Identify the requirement (analysis, evaluation or recommendation) and pick the right level tool.",
+     "Write in a structure: recommendation, numbered reasons tied to case numbers, financial impact, risks and limits, implementation step.",
+     "Allocate the time (about 45 minutes per task) and never abandon a whole task to perfect another."
+    ]
+   },
+   {
+    "q": "How do you use the pre-seen before the exam?",
+    "a": [
+     "Read it twice: first for the business, competition and numbers, then for weaknesses and open decisions.",
+     "Build one sheet: activity, objectives, indicators, risks, stakeholders and any ready calculations.",
+     "In the exam add the new information and adjust the analysis rather than starting over."
+    ]
+   }
+  ]
+ }
+}
