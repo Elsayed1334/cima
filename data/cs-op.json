@@ -737,6 +737,74 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، قرار شراء آلة يُبرر بـ:",
+    "opts": [
+     "الاسترداد والعائد",
+     "سعر الآلة فقط",
+     "رأي المورد",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "استرداد وعائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انخفاض الطاقة المتاحة مع طلب مرتفع يعني:",
+    "opts": [
+     "قيد على القرار",
+     "لا أثر",
+     "زيادة الطاقة",
+     "خفض التكلفة"
+    ],
+    "a": 0,
+    "why": "قيد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٢٤٠٬٠٠٠ وهامش مساهمة ٦٠٬٠٠٠ وثابتة ٥٠٬٠٠٠، الربح:",
+    "opts": [
+     "١٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠٬٠٠٠ − ٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الهامش",
+     "حساب خاطئ",
+     "هذه الثابتة"
+    ]
+   },
+   {
+    "q": "أفضل ختام لإجابة OCS:",
+    "opts": [
+     "توصية صريحة مع سبب",
+     "سؤال للممتحن",
+     "قائمة أرقام",
+     "تعريف"
+    ],
+    "a": 0,
+    "why": "توصية بسبب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1129,6 +1197,74 @@
     ],
     "a": 0,
     "why": "By marks.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the OCS a machine purchase is justified by:",
+    "opts": [
+     "Payback and return",
+     "The price alone",
+     "The supplier view",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Payback and return.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Low capacity with high demand means:",
+    "opts": [
+     "A constraint on the decision",
+     "No effect",
+     "More capacity",
+     "Lower cost"
+    ],
+    "a": 0,
+    "why": "A constraint.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 240,000, contribution 60,000 and fixed costs 50,000 give profit of:",
+    "opts": [
+     "10,000",
+     "60,000",
+     "180,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "60,000 - 50,000.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "Wrong",
+     "That is fixed cost"
+    ]
+   },
+   {
+    "q": "The best close to an OCS answer is:",
+    "opts": [
+     "An explicit recommendation with a reason",
+     "A question to the marker",
+     "A list of numbers",
+     "A definition"
+    ],
+    "a": 0,
+    "why": "A recommendation with reason.",
     "whyopt": [
      "Correct",
      "No",

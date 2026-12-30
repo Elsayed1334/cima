@@ -721,6 +721,74 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في MCS، تقييم وحدة يُفضّل بـ:",
+    "opts": [
+     "الدخل المتبقي",
+     "الإيراد",
+     "عدد الفروع",
+     "عمر الأصول"
+    ],
+    "a": 0,
+    "why": "الدخل المتبقي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المكافأة على الإيراد فقط تؤدي إلى:",
+    "opts": [
+     "خصومات تضر الهامش",
+     "تحسن الهامش",
+     "خفض التكلفة",
+     "زيادة الجودة"
+    ],
+    "a": 0,
+    "why": "سلوك ضار بالهامش.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بتكلفة ٦٠٠٬٠٠٠ وتدفق ٢٠٠٬٠٠٠، الاسترداد:",
+    "opts": [
+     "٣ سنوات",
+     "٢ سنوات",
+     "٤ سنوات",
+     "٥ سنوات"
+    ],
+    "a": 0,
+    "why": "٦٠٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل رد على متطلب «قيّم قرار تسعير»:",
+    "opts": [
+     "هامش المساهمة والأثر على الحجم",
+     "السعر فقط",
+     "رأي",
+     "مقارنة بالمنافس فقط"
+    ],
+    "a": 0,
+    "why": "هامش وأثر الحجم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
    }
   ],
   "essay": [
@@ -1128,6 +1196,74 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "In the MCS a unit is best appraised by:",
+    "opts": [
+     "Residual income",
+     "Revenue",
+     "Branch count",
+     "Asset age"
+    ],
+    "a": 0,
+    "why": "Residual income.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A bonus on revenue alone leads to:",
+    "opts": [
+     "Discounting that harms margin",
+     "Better margin",
+     "Lower cost",
+     "Better quality"
+    ],
+    "a": 0,
+    "why": "Margin-damaging behaviour.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 600,000 project with a 200,000 flow has a payback of:",
+    "opts": [
+     "3 years",
+     "2 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "600,000 / 200,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best answer to \"appraise a pricing decision\" is:",
+    "opts": [
+     "Contribution margin and the volume effect",
+     "Price only",
+     "Opinion",
+     "Competitor comparison only"
+    ],
+    "a": 0,
+    "why": "Margin and volume effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
     ]
    }
   ],

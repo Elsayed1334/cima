@@ -713,6 +713,74 @@
      "حساب خاطئ",
      "لا"
     ]
+   },
+   {
+    "q": "في SCS، الاستحواذ يُبرر بـ:",
+    "opts": [
+     "قيمة إضافية تفوق السعر",
+     "حجم الشركة",
+     "عدد الموظفين",
+     "اسم العلامة"
+    ],
+    "a": 0,
+    "why": "قيمة فوق السعر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تحوط بلا غرض محدد:",
+    "opts": [
+     "مضاربة",
+     "تحوط",
+     "تأمين",
+     "استثمار"
+    ],
+    "a": 0,
+    "why": "يصبح مضاربة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قيمة ٤ ملايين وتكلفة رأس مال ١٠٪ وربح دائم ٥٠٠٬٠٠٠:",
+    "opts": [
+     "تخلق قيمة",
+     "تستهلك قيمة",
+     "تعادل",
+     "لا حكم"
+    ],
+    "a": 0,
+    "why": "٥٠٠٬٠٠٠ = ١٢٫٥٪ فوق ١٠٪.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مخرج من SCS:",
+    "opts": [
+     "قرار مبرر بخطة",
+     "تحليل بلا قرار",
+     "قائمة خيارات",
+     "وصف الحالة"
+    ],
+    "a": 0,
+    "why": "قرار بخطة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1119,6 +1187,74 @@
      "Correct",
      "Wrong",
      "Wrong",
+     "No"
+    ]
+   },
+   {
+    "q": "In the SCS an acquisition is justified by:",
+    "opts": [
+     "Added value above the price",
+     "Company size",
+     "Headcount",
+     "Brand name"
+    ],
+    "a": 0,
+    "why": "Value above price.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A hedge with no stated purpose becomes:",
+    "opts": [
+     "Speculation",
+     "Hedging",
+     "Insurance",
+     "Investment"
+    ],
+    "a": 0,
+    "why": "Speculation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Value of 4 million, a 10% cost of capital and a perpetual profit of 500,000:",
+    "opts": [
+     "Creates value",
+     "Consumes value",
+     "Break-even",
+     "No judgement"
+    ],
+    "a": 0,
+    "why": "500,000 is 12.5%, above 10%.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key output of the SCS is:",
+    "opts": [
+     "A justified decision with a plan",
+     "Analysis with no decision",
+     "A list of options",
+     "A description of the case"
+    ],
+    "a": 0,
+    "why": "A decision with a plan.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
      "No"
     ]
    }
