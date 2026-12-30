@@ -1763,6 +1763,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قائمة المركز المالي تعرض:",
+    "opts": [
+     "الأصول والالتزامات وحقوق الملكية",
+     "الإيراد",
+     "المصروف",
+     "النقد فقط"
+    ],
+    "a": 0,
+    "why": "المركز المالي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاعتراف بالإيراد يتطلب:",
+    "opts": [
+     "انتقال السيطرة",
+     "التحصيل",
+     "الفاتورة",
+     "الشحن"
+    ],
+    "a": 0,
+    "why": "انتقال السيطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة أيام الدائنين تحسن:",
+    "opts": [
+     "النقد قصير الأجل",
+     "الجودة",
+     "الربح",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "النقد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٥٤٧٬٥٠٠ ومدينون ٧٥٬٠٠٠، أيام المدينين (٣٦٥):",
+    "opts": [
+     "٥٠ يومًا",
+     "٤٠ يومًا",
+     "٦٠ يومًا",
+     "٣٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٧٥٬٠٠٠ ÷ ١٥٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الإفصاح عن المخاطر يساعد في:",
+    "opts": [
+     "تقدير الاستثمار",
+     "زيادة الإيراد",
+     "خفض الضريبة",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "تقدير الاستثمار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -3035,6 +3120,91 @@
     ],
     "a": 0,
     "why": "Profit and assets.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The statement of financial position shows:",
+    "opts": [
+     "Assets, liabilities and equity",
+     "Revenue",
+     "Expense",
+     "Cash only"
+    ],
+    "a": 0,
+    "why": "Financial position.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Revenue recognition requires:",
+    "opts": [
+     "Transfer of control",
+     "Collection",
+     "An invoice",
+     "Shipment"
+    ],
+    "a": 0,
+    "why": "Transfer of control.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher payable days improve:",
+    "opts": [
+     "Short-term cash",
+     "Quality",
+     "Profit",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Short-term cash.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 547,500 with receivables of 75,000 give receivable days of:",
+    "opts": [
+     "50",
+     "40",
+     "60",
+     "30"
+    ],
+    "a": 0,
+    "why": "75,000 / 1,500.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Risk disclosure helps with:",
+    "opts": [
+     "Investment assessment",
+     "Higher revenue",
+     "Lower tax",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Investment assessment.",
     "whyopt": [
      "Correct",
      "No",

@@ -1639,6 +1639,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أهم مخرج من تقييم المخاطر:",
+    "opts": [
+     "ترتيب بأولوية واضحة",
+     "قائمة طويلة",
+     "رأي",
+     "تقرير"
+    ],
+    "a": 0,
+    "why": "ترتيب بأولوية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على الرواتب تشمل:",
+    "opts": [
+     "اعتماد وموظفين فعليين",
+     "الدفع السريع",
+     "التفويض الكامل",
+     "لا رقابة"
+    ],
+    "a": 0,
+    "why": "اعتماد وموظفين فعليين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة الفشل في استمرارية العمل تُدار بـ:",
+    "opts": [
+     "موقع بديل واختبار",
+     "تجاهل",
+     "تأجيل",
+     "نقل فقط"
+    ],
+    "a": 0,
+    "why": "موقع واختبار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٢٠٬٠٠٠ خسارة متوقعة و٢٠٬٠٠٠ ضابط يخفضها ٢٥٪، الوفر:",
+    "opts": [
+     "١٠٬٠٠٠",
+     "٣٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٩٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٠ − ٢٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه التكلفة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "ثقافة المخاطر القوية تنتج:",
+    "opts": [
+     "إبلاغًا مبكرًا",
+     "إخفاء",
+     "تأجيل",
+     "تجاهل"
+    ],
+    "a": 0,
+    "why": "إبلاغ مبكر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2917,6 +3002,91 @@
     ],
     "a": 0,
     "why": "Effectiveness.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key output of risk assessment is:",
+    "opts": [
+     "A clear priority ranking",
+     "A long list",
+     "Opinion",
+     "A report"
+    ],
+    "a": 0,
+    "why": "Priority ranking.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Payroll control includes:",
+    "opts": [
+     "Approval and real employees",
+     "Fast payment",
+     "Full delegation",
+     "No control"
+    ],
+    "a": 0,
+    "why": "Approval and validity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Business continuity risk is managed with:",
+    "opts": [
+     "An alternate site and testing",
+     "Neglect",
+     "Delay",
+     "Transfer only"
+    ],
+    "a": 0,
+    "why": "Alternate site and testing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 120,000 and a 20,000 control cutting it 25% give a net saving of:",
+    "opts": [
+     "10,000",
+     "30,000",
+     "20,000",
+     "90,000"
+    ],
+    "a": 0,
+    "why": "30 - 20.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A strong risk culture produces:",
+    "opts": [
+     "Early reporting",
+     "Concealment",
+     "Delay",
+     "Neglect"
+    ],
+    "a": 0,
+    "why": "Early reporting.",
     "whyopt": [
      "Correct",
      "No",

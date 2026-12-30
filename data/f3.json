@@ -1640,6 +1640,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيمة نهائية بنمو ٢٪ وخصم ١٠٪ وتدفق ٤٠٠٬٠٠٠:",
+    "opts": [
+     "٥٫١ مليون",
+     "٤ ملايين",
+     "٥ ملايين",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٠٠ × ١٫٠٢ ÷ ٠٫٠٨.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "هذا التدفق"
+    ]
+   },
+   {
+    "q": "مزيج تمويل عالي الدين يزيد:",
+    "opts": [
+     "مخاطرة الإفلاس",
+     "المرونة",
+     "السيولة",
+     "الأرباح"
+    ],
+    "a": 0,
+    "why": "مخاطرة إفلاس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم شركة بخسارة مؤقتة يعتمد على:",
+    "opts": [
+     "التدفق المستقبلي المتوقع",
+     "الخسارة",
+     "صفر",
+     "الأصول فقط"
+    ],
+    "a": 0,
+    "why": "تدفق مستقبلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٠ ملايين قيمة و٥٠٠٬٠٠٠ ربح، المضاعف:",
+    "opts": [
+     "٢٠",
+     "١٠",
+     "١٢",
+     "٢٥"
+    ],
+    "a": 0,
+    "why": "١٠ ÷ ٠٫٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مخاطر الفائدة على دين ثابت:",
+    "opts": [
+     "لا تتأثر بتغير السوق",
+     "تزيد",
+     "تنخفض",
+     "تلغى"
+    ],
+    "a": 0,
+    "why": "ثابت لا يتأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2927,6 +3012,91 @@
     ],
     "a": 0,
     "why": "Raises risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A terminal value with 2% growth, a 10% rate and a 400,000 flow is:",
+    "opts": [
+     "5.1 million",
+     "4 million",
+     "5 million",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "400 x 1.02 / 0.08.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "That is the flow"
+    ]
+   },
+   {
+    "q": "A high-debt mix raises:",
+    "opts": [
+     "Bankruptcy risk",
+     "Flexibility",
+     "Liquidity",
+     "Profit"
+    ],
+    "a": 0,
+    "why": "Bankruptcy risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Valuing a company with a temporary loss relies on:",
+    "opts": [
+     "Expected future flow",
+     "The loss",
+     "Zero",
+     "Assets only"
+    ],
+    "a": 0,
+    "why": "Future flow.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A value of 10 million on a profit of 500,000 implies a multiple of:",
+    "opts": [
+     "20",
+     "10",
+     "12",
+     "25"
+    ],
+    "a": 0,
+    "why": "10 / 0.5.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Fixed-rate debt interest:",
+    "opts": [
+     "Is unaffected by market moves",
+     "Rises",
+     "Falls",
+     "Is cancelled"
+    ],
+    "a": 0,
+    "why": "Unaffected.",
     "whyopt": [
      "Correct",
      "No",

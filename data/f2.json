@@ -1662,6 +1662,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "التجميع يشمل استبعاد:",
+    "opts": [
+     "المعاملات البينية",
+     "الشهرة",
+     "الأقلية",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "المعاملات البينية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الشهرة مع اختبار اضمحلال سلبي:",
+    "opts": [
+     "لا خسارة",
+     "خسارة",
+     "زيادة أصول",
+     "إيراد"
+    ],
+    "a": 0,
+    "why": "لا خسارة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نسبة الدين إلى الأصول ٥٠٪ تعني:",
+    "opts": [
+     "نصف الأصول بدين",
+     "لا دين",
+     "كل الأصول دين",
+     "ربع"
+    ],
+    "a": 0,
+    "why": "نصف الأصول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة حقوق الملكية تُقدَّر بـ:",
+    "opts": [
+     "نموذج تسعير الأصول أو التوزيعات",
+     "سعر الفائدة البنكية",
+     "الهامش",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "نموذج تسعير أو توزيعات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٥٠٬٠٠٠ دين و٧٥٠٬٠٠٠ حقوق، الرفع:",
+    "opts": [
+     "٣٣٪",
+     "٢٥٪",
+     "٧٥٪",
+     "٥٠٪"
+    ],
+    "a": 0,
+    "why": "٢٥٠ ÷ ٧٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه حصة الدين",
+     "هذه حصة الحقوق",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2952,6 +3037,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Consolidation eliminates:",
+    "opts": [
+     "Intragroup transactions",
+     "Goodwill",
+     "Minority",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Intragroup items.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher goodwill with a negative impairment test means:",
+    "opts": [
+     "No loss",
+     "A loss",
+     "Higher assets",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "No loss.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A debt-to-assets ratio of 50% means:",
+    "opts": [
+     "Half of assets funded by debt",
+     "No debt",
+     "All assets debt",
+     "A quarter"
+    ],
+    "a": 0,
+    "why": "Half funded by debt.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cost of equity is estimated with:",
+    "opts": [
+     "An asset pricing or dividend model",
+     "The bank rate",
+     "The margin",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "A pricing or dividend model.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Debt of 250,000 and equity of 750,000 give gearing of:",
+    "opts": [
+     "33%",
+     "25%",
+     "75%",
+     "50%"
+    ],
+    "a": 0,
+    "why": "250 / 750.",
+    "whyopt": [
+     "Correct",
+     "That is the debt share",
+     "That is the equity share",
+     "Wrong"
     ]
    }
   ],
