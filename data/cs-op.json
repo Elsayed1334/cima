@@ -1162,6 +1162,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، قرار تحسين الجودة يُبرر بـ:",
+    "opts": [
+     "وفر الفشل مقابل تكلفة الوقاية",
+     "السعر",
+     "رأي العميل",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "وفر مقابل تكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة أيام الدائنين بلا تفاوض:",
+    "opts": [
+     "قد تضر السمعة",
+     "تحسن السيولة دائمًا",
+     "لا أثر",
+     "تخفض التكلفة"
+    ],
+    "a": 0,
+    "why": "ضرر بالسمعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٢٠٬٠٠٠ تكلفة و٤٠٬٠٠٠ توفير، الاسترداد:",
+    "opts": [
+     "٣ سنوات",
+     "٢ سنوات",
+     "٤ سنوات",
+     "٥ سنوات"
+    ],
+    "a": 0,
+    "why": "١٢٠ ÷ ٤٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل معالجة لأرقام غير مؤكدة في الحالة:",
+    "opts": [
+     "افتراض معلن ومبرر",
+     "تجاهل",
+     "تخمين صامت",
+     "رفض المتطلب"
+    ],
+    "a": 0,
+    "why": "افتراض معلن.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الطاقة غير المستغلة تُحمّل على:",
+    "opts": [
+     "المنشأة لا على المنتج",
+     "المنتج",
+     "العميل",
+     "المورد"
+    ],
+    "a": 0,
+    "why": "على المنشأة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1979,6 +2064,91 @@
     ],
     "a": 0,
     "why": "External failure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the OCS a quality improvement is justified by:",
+    "opts": [
+     "Failure savings against prevention cost",
+     "Price",
+     "Customer opinion",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "Savings against cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Stretching payable days without agreement:",
+    "opts": [
+     "May harm reputation",
+     "Always improves liquidity",
+     "No effect",
+     "Lowers cost"
+    ],
+    "a": 0,
+    "why": "Reputation harm.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 120,000 cost with a 40,000 annual saving has a payback of:",
+    "opts": [
+     "3 years",
+     "2 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "120 / 40.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best treatment of uncertain numbers in the case is:",
+    "opts": [
+     "A stated and justified assumption",
+     "Ignoring them",
+     "A silent guess",
+     "Refusing the requirement"
+    ],
+    "a": 0,
+    "why": "A stated assumption.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Idle capacity cost is charged to:",
+    "opts": [
+     "The organisation, not the product",
+     "The product",
+     "The customer",
+     "The supplier"
+    ],
+    "a": 0,
+    "why": "The organisation.",
     "whyopt": [
      "Correct",
      "No",

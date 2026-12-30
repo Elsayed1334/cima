@@ -1129,6 +1129,91 @@
      "حساب خاطئ",
      "هذه التكلفة"
     ]
+   },
+   {
+    "q": "في MCS، قرار ترقية نظام معلوماتي يحتاج:",
+    "opts": [
+     "قيمة ومخاطرة وتكلفة انتقال",
+     "سعر الترخيص فقط",
+     "اسم المورد",
+     "عدد المستخدمين"
+    ],
+    "a": 0,
+    "why": "قيمة ومخاطرة وتكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الإنتاجية ١٠٪ مع ثبات الأجور تخفض:",
+    "opts": [
+     "تكلفة العمالة للوحدة",
+     "الجودة",
+     "الإيراد",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "تكلفة الوحدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في التدريب يحتاج:",
+    "opts": [
+     "قياس الأثر",
+     "عدد الساعات",
+     "رأي المدرب",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "قياس الأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر الاحتفاظ بالموظفين يقيس:",
+    "opts": [
+     "استقرار الفريق",
+     "الربح",
+     "المخزون",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "استقرار الفريق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٥٪ زيادة في الهامش على مبيعات ٢ مليون تعني:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٫٥ مليون"
+    ],
+    "a": 0,
+    "why": "١٥٪ × ٢ مليون.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1944,6 +2029,91 @@
      "Wrong",
      "Wrong",
      "That is the cost"
+    ]
+   },
+   {
+    "q": "In the MCS a system upgrade needs:",
+    "opts": [
+     "Value, risk and transition cost",
+     "Licence price only",
+     "Supplier name",
+     "User count"
+    ],
+    "a": 0,
+    "why": "Value, risk, cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 10% productivity gain with fixed wages lowers:",
+    "opts": [
+     "Labour cost per unit",
+     "Quality",
+     "Revenue",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Unit labour cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A training investment needs:",
+    "opts": [
+     "Impact measurement",
+     "Hour count",
+     "The trainer view",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Impact measurement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Staff retention measures:",
+    "opts": [
+     "Team stability",
+     "Profit",
+     "Inventory",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Stability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 15% margin gain on sales of 2 million means:",
+    "opts": [
+     "300,000",
+     "150,000",
+     "200,000",
+     "1.5 million"
+    ],
+    "a": 0,
+    "why": "15% x 2 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

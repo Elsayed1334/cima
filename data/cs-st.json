@@ -1121,6 +1121,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في SCS، قرار الاستحواذ على منافس يحتاج:",
+    "opts": [
+     "قيمة إضافية ومخاطرة دمج",
+     "سعره فقط",
+     "عدد موظفيه",
+     "اسمه"
+    ],
+    "a": 0,
+    "why": "قيمة ومخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل رد على تهديد تقني جديد:",
+    "opts": [
+     "تقييم الأثر وخطة استجابة",
+     "تجاهل",
+     "خفض السعر",
+     "زيادة الإعلان"
+    ],
+    "a": 0,
+    "why": "تقييم وخطة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "مؤشر التبني الرقمي المنخفض يعني:",
+    "opts": [
+     "القيمة المتوقعة غير محققة",
+     "نجاحًا",
+     "كفاءة",
+     "استقرارًا"
+    ],
+    "a": 0,
+    "why": "قيمة غير محققة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الخروج من سوق يحتاج:",
+    "opts": [
+     "تكلفة الخروج والقيمة البديلة",
+     "سعر السهم",
+     "عدد الفروع",
+     "اسم العلامة"
+    ],
+    "a": 0,
+    "why": "تكلفة وقيمة بديلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٥٪ زيادة في السعر مع ثبات الحجم على مبيعات ٤ ملايين تعني:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٪ × ٤ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1931,6 +2016,91 @@
     ],
     "a": 0,
     "why": "2% x 15 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the SCS acquiring a rival needs:",
+    "opts": [
+     "Added value and integration risk",
+     "Its price only",
+     "Its headcount",
+     "Its name"
+    ],
+    "a": 0,
+    "why": "Value and integration risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best response to a new technology threat is:",
+    "opts": [
+     "Impact assessment and a response plan",
+     "Ignoring it",
+     "A price cut",
+     "More ads"
+    ],
+    "a": 0,
+    "why": "Assessment and plan.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
+    ]
+   },
+   {
+    "q": "Low digital adoption means:",
+    "opts": [
+     "Expected value not realised",
+     "Success",
+     "Efficiency",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Value not realised.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An exit decision needs:",
+    "opts": [
+     "Exit cost and the alternative value",
+     "Share price",
+     "Branch count",
+     "Brand name"
+    ],
+    "a": 0,
+    "why": "Exit cost and alternative.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 5% price rise with flat volume on sales of 4 million means:",
+    "opts": [
+     "200,000",
+     "100,000",
+     "400,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "5% x 4 million.",
     "whyopt": [
      "Correct",
      "Wrong",
