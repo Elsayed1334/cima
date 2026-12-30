@@ -818,6 +818,91 @@
      "تصنيف لا فصل.",
      "ليست وظيفتها."
     ]
+   },
+   {
+    "q": "التكلفة الحدية تُستخدم في:",
+    "opts": [
+     "القرارات قصيرة الأجل",
+     "تقييم المخزون",
+     "التقارير الخارجية",
+     "حساب الإهلاك"
+    ],
+    "a": 0,
+    "why": "قرارات قصيرة الأجل.",
+    "whyopt": [
+     "صحيح",
+     "هذه الكاملة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار طلب خاص يُقبل إذا كان السعر:",
+    "opts": [
+     "أعلى من التكلفة الحدية",
+     "أعلى من التكلفة الكاملة",
+     "مساويًا للسعر العادي",
+     "أقل من التكلفة"
+    ],
+    "a": 0,
+    "why": "فوق الحدية وبدون أثر على السوق.",
+    "whyopt": [
+     "صحيح",
+     "شرط زائد",
+     "لا",
+     "غير صحيح"
+    ]
+   },
+   {
+    "q": "انحراف السعر للمواد يقيس الفرق بين:",
+    "opts": [
+     "السعر الفعلي والمعياري",
+     "الكمية الفعلية والمعيارية",
+     "الإيراد والتكلفة",
+     "الربح والخسارة"
+    ],
+    "a": 0,
+    "why": "فرق السعر.",
+    "whyopt": [
+     "صحيح",
+     "هذا انحراف الكمية",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الفرصة البديلة تُهمل في:",
+    "opts": [
+     "القرارات",
+     "التقارير المالية",
+     "الموازنات",
+     "التقييم"
+    ],
+    "a": 1,
+    "why": "لا تُسجل محاسبيًا.",
+    "whyopt": [
+     "تُستخدم فيها",
+     "صحيح",
+     "تُستخدم",
+     "تُستخدم"
+    ]
+   },
+   {
+    "q": "مبيعات ١٠٠٬٠٠٠ وتكاليف متغيرة ٦٠٬٠٠٠، هامش المساهمة:",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٢٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٠٬٠٠٠ − ٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المتغيرة",
+     "هذه المبيعات",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1146,6 +1231,91 @@
      "Correct.",
      "A classification, not a separation.",
      "Not its job."
+    ]
+   },
+   {
+    "q": "Marginal cost is used for:",
+    "opts": [
+     "Short-term decisions",
+     "Inventory valuation",
+     "External reports",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Short-term decisions.",
+    "whyopt": [
+     "Correct",
+     "That is full cost",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A special order is accepted if the price is:",
+    "opts": [
+     "Above marginal cost",
+     "Above full cost",
+     "Equal to the normal price",
+     "Below cost"
+    ],
+    "a": 0,
+    "why": "Above marginal cost, with no market effect.",
+    "whyopt": [
+     "Correct",
+     "Too strict",
+     "No",
+     "Untrue"
+    ]
+   },
+   {
+    "q": "A material price variance measures the difference between:",
+    "opts": [
+     "Actual and standard price",
+     "Actual and standard quantity",
+     "Revenue and cost",
+     "Profit and loss"
+    ],
+    "a": 0,
+    "why": "A price difference.",
+    "whyopt": [
+     "Correct",
+     "That is the quantity variance",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Opportunity cost is ignored in:",
+    "opts": [
+     "Decisions",
+     "Financial statements",
+     "Budgets",
+     "Appraisal"
+    ],
+    "a": 1,
+    "why": "It is not recorded in the accounts.",
+    "whyopt": [
+     "It is used there",
+     "Correct",
+     "It is used",
+     "It is used"
+    ]
+   },
+   {
+    "q": "Sales of 100,000 with variable costs of 60,000 give a contribution of:",
+    "opts": [
+     "40,000",
+     "60,000",
+     "100,000",
+     "25,000"
+    ],
+    "a": 0,
+    "why": "100,000 - 60,000.",
+    "whyopt": [
+     "Correct",
+     "That is variable cost",
+     "That is sales",
+     "Wrong"
     ]
    }
   ],

@@ -708,6 +708,91 @@
      "أصل.",
      "أصل."
     ]
+   },
+   {
+    "q": "قاعدة القيد المزدوج تعني:",
+    "opts": [
+     "مدين = دائن",
+     "مدين أكبر",
+     "دائن أكبر",
+     "لا قاعدة"
+    ],
+    "a": 0,
+    "why": "تساوي الطرفين.",
+    "whyopt": [
+     "صحيح",
+     "غير صحيح",
+     "غير صحيح",
+     "غير صحيح"
+    ]
+   },
+   {
+    "q": "ميزان المراجعة يكشف:",
+    "opts": [
+     "أخطاء عدم التساوي",
+     "كل الأخطاء",
+     "أخطاء التصنيف",
+     "أخطاء الإغفال المزدوج"
+    ],
+    "a": 0,
+    "why": "يكشف عدم التساوي فقط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإهلاك السنوي بطريقة القسط الثابت =",
+    "opts": [
+     "(التكلفة − المتبقي) ÷ العمر",
+     "التكلفة ÷ السعر",
+     "التكلفة × النسبة",
+     "المتبقي ÷ العمر"
+    ],
+    "a": 0,
+    "why": "صافي التكلفة على العمر.",
+    "whyopt": [
+     "صحيح",
+     "صيغة خاطئة",
+     "صيغة خاطئة",
+     "صيغة خاطئة"
+    ]
+   },
+   {
+    "q": "الأصل ١٢٠٬٠٠٠ ومتبقٍ ٢٠٬٠٠٠ وعمر ٥ سنوات، الإهلاك السنوي:",
+    "opts": [
+     "٢٠٬٠٠٠",
+     "٢٤٬٠٠٠",
+     "٤٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٠٬٠٠٠ ÷ ٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "هذا صافي التكلفة"
+    ]
+   },
+   {
+    "q": "الميزانية تعرض:",
+    "opts": [
+     "الأصول والالتزامات وحقوق الملكية",
+     "الإيراد والمصروف فقط",
+     "النقد فقط",
+     "المخزون فقط"
+    ],
+    "a": 0,
+    "why": "مركز مالي في تاريخ.",
+    "whyopt": [
+     "صحيح",
+     "هذه قائمة الدخل",
+     "هذه التدفقات",
+     "جزئي"
+    ]
    }
   ],
   "essay": [
@@ -1022,6 +1107,91 @@
      "Correct.",
      "Asset.",
      "Asset."
+    ]
+   },
+   {
+    "q": "Double entry means:",
+    "opts": [
+     "Debit equals credit",
+     "Debit exceeds credit",
+     "Credit exceeds debit",
+     "No rule"
+    ],
+    "a": 0,
+    "why": "Both sides are equal.",
+    "whyopt": [
+     "Correct",
+     "Untrue",
+     "Untrue",
+     "Untrue"
+    ]
+   },
+   {
+    "q": "A trial balance reveals:",
+    "opts": [
+     "Errors of non-agreement",
+     "All errors",
+     "Classification errors",
+     "Complete omission errors"
+    ],
+    "a": 0,
+    "why": "Only unequal debits and credits.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Straight-line depreciation equals:",
+    "opts": [
+     "(Cost - residual) / life",
+     "Cost / price",
+     "Cost x rate",
+     "Residual / life"
+    ],
+    "a": 0,
+    "why": "Net cost over the life.",
+    "whyopt": [
+     "Correct",
+     "Wrong formula",
+     "Wrong formula",
+     "Wrong formula"
+    ]
+   },
+   {
+    "q": "An asset of 120,000 with a residual of 20,000 over five years gives annual depreciation of:",
+    "opts": [
+     "20,000",
+     "24,000",
+     "4,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "100,000 / 5.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "That is the net cost"
+    ]
+   },
+   {
+    "q": "The statement of financial position shows:",
+    "opts": [
+     "Assets, liabilities and equity",
+     "Revenue and expense only",
+     "Cash only",
+     "Inventory only"
+    ],
+    "a": 0,
+    "why": "The financial position at a date.",
+    "whyopt": [
+     "Correct",
+     "That is the income statement",
+     "That is cash flow",
+     "Partial"
     ]
    }
   ],

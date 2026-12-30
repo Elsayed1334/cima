@@ -794,6 +794,91 @@
      "يوجد فرق.",
      "ليست خسارة بالضرورة."
     ]
+   },
+   {
+    "q": "نقطة التعادل بالوحدات =",
+    "opts": [
+     "التكاليف الثابتة ÷ هامش المساهمة للوحدة",
+     "التكاليف الثابتة ÷ السعر",
+     "الربح ÷ السعر",
+     "المبيعات ÷ التكلفة"
+    ],
+    "a": 0,
+    "why": "ثابتة ÷ هامش المساهمة.",
+    "whyopt": [
+     "صحيح",
+     "صيغة خاطئة",
+     "صيغة خاطئة",
+     "صيغة خاطئة"
+    ]
+   },
+   {
+    "q": "تكاليف ثابتة ٦٠٬٠٠٠ وهامش مساهمة ٢٠ للوحدة، التعادل:",
+    "opts": [
+     "٣٬٠٠٠ وحدة",
+     "١٬٢٠٠ وحدة",
+     "٦٠٠ وحدة",
+     "٣٠٬٠٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "٦٠٬٠٠٠ ÷ ٢٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "الموازنة الثابتة تُقارن بـ:",
+    "opts": [
+     "الفعلي على نفس المستوى",
+     "الموازنة المرنة",
+     "السوق",
+     "القطاع"
+    ],
+    "a": 0,
+    "why": "مقارنة مباشرة بالفعلي.",
+    "whyopt": [
+     "صحيح",
+     "هذه المرنة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة متغيرة لكل وحدة تبقى:",
+    "opts": [
+     "ثابتة لكل وحدة",
+     "متغيرة لكل وحدة مع الحجم",
+     "صفرية",
+     "متزايدة دائمًا"
+    ],
+    "a": 0,
+    "why": "ثابتة لكل وحدة ومتغيرة إجمالًا.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الطاقة العاطلة تكلفتها:",
+    "opts": [
+     "لا تُحمّل على المنتج",
+     "تُحمّل بالكامل",
+     "تُهمل",
+     "تُضاعف"
+    ],
+    "a": 0,
+    "why": "تكلفة طاقة غير مستغلة.",
+    "whyopt": [
+     "صحيح",
+     "غير صحيح",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1106,6 +1191,91 @@
      "The reverse.",
      "There is a difference.",
      "Not necessarily a loss."
+    ]
+   },
+   {
+    "q": "Break-even units equal:",
+    "opts": [
+     "Fixed cost / contribution per unit",
+     "Fixed cost / price",
+     "Profit / price",
+     "Sales / cost"
+    ],
+    "a": 0,
+    "why": "Fixed cost over contribution.",
+    "whyopt": [
+     "Correct",
+     "Wrong formula",
+     "Wrong formula",
+     "Wrong formula"
+    ]
+   },
+   {
+    "q": "Fixed costs of 60,000 with a contribution of 20 per unit give break-even of:",
+    "opts": [
+     "3,000 units",
+     "1,200 units",
+     "600 units",
+     "30,000 units"
+    ],
+    "a": 0,
+    "why": "60,000 / 20.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A fixed budget is compared with:",
+    "opts": [
+     "Actual at the same level",
+     "The flexible budget",
+     "The market",
+     "The sector"
+    ],
+    "a": 0,
+    "why": "A direct comparison with actual.",
+    "whyopt": [
+     "Correct",
+     "That is the flexible",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A variable cost per unit stays:",
+    "opts": [
+     "Constant per unit",
+     "Changing per unit with volume",
+     "Zero",
+     "Always rising"
+    ],
+    "a": 0,
+    "why": "Constant per unit, variable in total.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Idle capacity cost is:",
+    "opts": [
+     "Not charged to the product",
+     "Charged in full",
+     "Ignored",
+     "Doubled"
+    ],
+    "a": 0,
+    "why": "It is the cost of unused capacity.",
+    "whyopt": [
+     "Correct",
+     "Untrue",
+     "No",
+     "No"
     ]
    }
   ],

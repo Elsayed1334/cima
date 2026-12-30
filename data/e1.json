@@ -745,6 +745,91 @@
      "ليست ضرائب.",
      "ليست مراجعة."
     ]
+   },
+   {
+    "q": "البيانات الكبيرة تفيد في:",
+    "opts": [
+     "قرار أسرع وأدق",
+     "زيادة التكلفة فقط",
+     "تعقيد العمل",
+     "إلغاء التقارير"
+    ],
+    "a": 0,
+    "why": "قرار مبني على بيانات.",
+    "whyopt": [
+     "صحيح",
+     "ليست الفائدة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الأتمتة تخفض:",
+    "opts": [
+     "العمل اليدوي المتكرر",
+     "المخاطرة إلى صفر",
+     "الحاجة للرقابة",
+     "جودة البيانات"
+    ],
+    "a": 0,
+    "why": "تخفض العمل المتكرر لا المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "غير صحيح",
+     "العكس",
+     "قد تخفضها"
+    ]
+   },
+   {
+    "q": "الحوسبة السحابية تعني:",
+    "opts": [
+     "خدمات تقنية عند الطلب",
+     "شراء أجهزة",
+     "توظيف فريق",
+     "إلغاء الأمن"
+    ],
+    "a": 0,
+    "why": "خدمات عند الطلب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مخاطر الاعتماد على مورد تقني واحد:",
+    "opts": [
+     "انقطاع الخدمة",
+     "زيادة الربح",
+     "خفض التكلفة",
+     "تحسين الجودة"
+    ],
+    "a": 0,
+    "why": "تركيز المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو التوفير السنوي ٩٠٬٠٠٠ والاستثمار ٣٦٠٬٠٠٠، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "سنتان"
+    ],
+    "a": 0,
+    "why": "٣٦٠٬٠٠٠ ÷ ٩٠٬٠٠٠ = ٤.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1066,6 +1151,91 @@
      "Correct.",
      "Not tax.",
      "Not audit."
+    ]
+   },
+   {
+    "q": "Big data helps with:",
+    "opts": [
+     "Faster and better decisions",
+     "Cost only",
+     "Complexity",
+     "Removing reports"
+    ],
+    "a": 0,
+    "why": "Decisions grounded in data.",
+    "whyopt": [
+     "Correct",
+     "Not the benefit",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Automation reduces:",
+    "opts": [
+     "Repetitive manual work",
+     "Risk to zero",
+     "The need for control",
+     "Data quality"
+    ],
+    "a": 0,
+    "why": "It cuts repetitive work, not risk.",
+    "whyopt": [
+     "Correct",
+     "Untrue",
+     "The opposite",
+     "It may reduce it"
+    ]
+   },
+   {
+    "q": "Cloud computing means:",
+    "opts": [
+     "Technology services on demand",
+     "Buying hardware",
+     "Hiring a team",
+     "Removing security"
+    ],
+    "a": 0,
+    "why": "On-demand services.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main risk of one technology supplier is:",
+    "opts": [
+     "Service interruption",
+     "Higher profit",
+     "Lower cost",
+     "Better quality"
+    ],
+    "a": 0,
+    "why": "Concentrated risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An annual saving of 90,000 on a 360,000 investment gives payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "360,000 / 90,000 = 4.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

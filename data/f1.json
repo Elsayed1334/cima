@@ -794,6 +794,91 @@
      "تكلفة تمويل.",
      "ليس إيرادًا."
     ]
+   },
+   {
+    "q": "قائمة الدخل تعرض:",
+    "opts": [
+     "الإيراد والمصروف والربح",
+     "النقد",
+     "الأصول",
+     "حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "الأداء خلال فترة.",
+    "whyopt": [
+     "صحيح",
+     "هذه التدفقات",
+     "هذه الميزانية",
+     "هذه الميزانية"
+    ]
+   },
+   {
+    "q": "الاعتراف بالإيراد يكون عند:",
+    "opts": [
+     "انتقال المخاطر والمنافع أو السيطرة",
+     "التحصيل",
+     "التعاقد",
+     "الشحن دائمًا"
+    ],
+    "a": 0,
+    "why": "انتقال السيطرة.",
+    "whyopt": [
+     "صحيح",
+     "ليس شرطًا",
+     "جزئي",
+     "ليس دائمًا"
+    ]
+   },
+   {
+    "q": "الضريبة المؤجلة تنشأ من:",
+    "opts": [
+     "فروق مؤقتة بين المحاسبي والضريبي",
+     "فرق السعر",
+     "فرق العملة",
+     "فرق المخزون فقط"
+    ],
+    "a": 0,
+    "why": "فروق مؤقتة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "نسبة السيولة السريعة تستبعد:",
+    "opts": [
+     "المخزون",
+     "النقد",
+     "المدينين",
+     "الاستثمارات"
+    ],
+    "a": 0,
+    "why": "تستبعد المخزون.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التدفق النقدي الحر =",
+    "opts": [
+     "التشغيلي − الاستثماري",
+     "الإيراد − المصروف",
+     "الربح + الإهلاك",
+     "النقد − الضريبة"
+    ],
+    "a": 0,
+    "why": "تشغيلي ناقص استثماري.",
+    "whyopt": [
+     "صحيح",
+     "هذا الربح",
+     "جزئي",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1102,6 +1187,91 @@
      "Correct.",
      "A finance cost.",
      "Not revenue."
+    ]
+   },
+   {
+    "q": "The income statement shows:",
+    "opts": [
+     "Revenue, expense and profit",
+     "Cash",
+     "Assets",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "Performance over a period.",
+    "whyopt": [
+     "Correct",
+     "That is cash flow",
+     "That is the position",
+     "That is the position"
+    ]
+   },
+   {
+    "q": "Revenue is recognised when:",
+    "opts": [
+     "Risks and rewards or control pass",
+     "Cash is collected",
+     "The contract is signed",
+     "Always on shipment"
+    ],
+    "a": 0,
+    "why": "When control passes.",
+    "whyopt": [
+     "Correct",
+     "Not the condition",
+     "Partial",
+     "Not always"
+    ]
+   },
+   {
+    "q": "Deferred tax arises from:",
+    "opts": [
+     "Temporary differences between accounting and tax",
+     "A price difference",
+     "A currency difference",
+     "Inventory only"
+    ],
+    "a": 0,
+    "why": "Temporary differences.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
+    ]
+   },
+   {
+    "q": "The quick ratio excludes:",
+    "opts": [
+     "Inventory",
+     "Cash",
+     "Receivables",
+     "Investments"
+    ],
+    "a": 0,
+    "why": "It excludes inventory.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Free cash flow equals:",
+    "opts": [
+     "Operating less investing flow",
+     "Revenue less expense",
+     "Profit plus depreciation",
+     "Cash less tax"
+    ],
+    "a": 0,
+    "why": "Operating minus investing.",
+    "whyopt": [
+     "Correct",
+     "That is profit",
+     "Partial",
+     "No"
     ]
    }
   ],

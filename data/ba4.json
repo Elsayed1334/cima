@@ -652,6 +652,91 @@
      "سلوك سليم.",
      "سلوك سليم."
     ]
+   },
+   {
+    "q": "تعارض المصالح يُعالج بـ:",
+    "opts": [
+     "الإفصاح والتنحي",
+     "الإخفاء",
+     "التصويت",
+     "التأجيل"
+    ],
+    "a": 0,
+    "why": "إفصاح وتنحٍ.",
+    "whyopt": [
+     "صحيح",
+     "غير صحيح",
+     "غير صحيح",
+     "غير صحيح"
+    ]
+   },
+   {
+    "q": "الرشوة تُصنف كـ:",
+    "opts": [
+     "سلوك غير قانوني وغير أخلاقي",
+     "هدية مقبولة",
+     "عمولة مشروعة",
+     "مكافأة أداء"
+    ],
+    "a": 0,
+    "why": "غير قانونية.",
+    "whyopt": [
+     "صحيح",
+     "غير صحيح",
+     "غير صحيح",
+     "غير صحيح"
+    ]
+   },
+   {
+    "q": "الحوكمة الرشيدة تشمل:",
+    "opts": [
+     "استقلال المجلس ولجنة المراجعة",
+     "إخفاء القوائم",
+     "تركيز السلطة",
+     "إلغاء المراجعة"
+    ],
+    "a": 0,
+    "why": "استقلال ورقابة.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "العكس",
+     "العكس"
+    ]
+   },
+   {
+    "q": "العقد يُلزم إذا توافرت:",
+    "opts": [
+     "الإيجاب والقبول والمقابل والأهلية",
+     "النية فقط",
+     "التوقيع فقط",
+     "الشهادة فقط"
+    ],
+    "a": 0,
+    "why": "أركان العقد.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "جزئي",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "المسؤولية الاجتماعية تعني:",
+    "opts": [
+     "التزام تجاه الأطراف المتأثرة",
+     "الربح فقط",
+     "الإعلان فقط",
+     "الضرائب فقط"
+    ],
+    "a": 0,
+    "why": "التزام تجاه المجتمع.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -964,6 +1049,91 @@
      "Sound.",
      "Sound.",
      "Sound."
+    ]
+   },
+   {
+    "q": "A conflict of interest is handled by:",
+    "opts": [
+     "Disclosure and recusal",
+     "Concealment",
+     "Voting",
+     "Delay"
+    ],
+    "a": 0,
+    "why": "Disclose and step aside.",
+    "whyopt": [
+     "Correct",
+     "Untrue",
+     "Untrue",
+     "Untrue"
+    ]
+   },
+   {
+    "q": "Bribery is classified as:",
+    "opts": [
+     "Illegal and unethical",
+     "An acceptable gift",
+     "A lawful commission",
+     "A performance bonus"
+    ],
+    "a": 0,
+    "why": "It is illegal.",
+    "whyopt": [
+     "Correct",
+     "Untrue",
+     "Untrue",
+     "Untrue"
+    ]
+   },
+   {
+    "q": "Good governance includes:",
+    "opts": [
+     "Board independence and an audit committee",
+     "Hiding statements",
+     "Concentrating power",
+     "Abolishing audit"
+    ],
+    "a": 0,
+    "why": "Independence and oversight.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "The opposite",
+     "The opposite"
+    ]
+   },
+   {
+    "q": "A contract binds when there is:",
+    "opts": [
+     "Offer, acceptance, consideration and capacity",
+     "Intention only",
+     "A signature only",
+     "A witness only"
+    ],
+    "a": 0,
+    "why": "The elements of a contract.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "Partial",
+     "Partial"
+    ]
+   },
+   {
+    "q": "Social responsibility means:",
+    "opts": [
+     "An obligation to affected stakeholders",
+     "Profit only",
+     "Advertising only",
+     "Tax only"
+    ],
+    "a": 0,
+    "why": "An obligation to society.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
     ]
    }
   ],

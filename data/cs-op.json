@@ -567,6 +567,91 @@
      "صحيح.",
      "أطول من الواقع."
     ]
+   },
+   {
+    "q": "في OCS، المطلوب الأساسي هو:",
+    "opts": [
+     "التحليل بالأرقام",
+     "سرد النظرية",
+     "الوصف العام",
+     "التعريفات"
+    ],
+    "a": 0,
+    "why": "أرقام وتحليل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل هيكل للإجابة:",
+    "opts": [
+     "مقدمة قصيرة ثم أرقام ثم توصية",
+     "توصية بلا أرقام",
+     "تعريفات",
+     "قائمة"
+    ],
+    "a": 0,
+    "why": "هيكل واضح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الافتراض غير المعلن:",
+    "opts": [
+     "يفقد درجات",
+     "لا يؤثر",
+     "مطلوب",
+     "يزيد الدرجات"
+    ],
+    "a": 0,
+    "why": "أعلن افتراضاتك.",
+    "whyopt": [
+     "صحيح",
+     "يؤثر",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إهمال الوحدة أو الفترة الزمنية في الرقم:",
+    "opts": [
+     "خطأ يُفقد درجات",
+     "مقبول",
+     "مطلوب",
+     "لا يهم"
+    ],
+    "a": 0,
+    "why": "الوحدة والزمن أساسيان.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إذا طُلب تقييم بديلين، فالإجابة تشمل:",
+    "opts": [
+     "مقارنة صريحة وتوصية",
+     "وصف البديلين فقط",
+     "رأيًا عامًا",
+     "سعرًا"
+    ],
+    "a": 0,
+    "why": "مقارنة ثم توصية.",
+    "whyopt": [
+     "صحيح",
+     "ناقص",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -794,6 +879,91 @@
      "That is objective confirmation.",
      "Correct.",
      "Longer than reality."
+    ]
+   },
+   {
+    "q": "In the OCS the core requirement is:",
+    "opts": [
+     "Analysis with numbers",
+     "Reciting theory",
+     "General description",
+     "Definitions"
+    ],
+    "a": 0,
+    "why": "Numbers and analysis.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best answer structure is:",
+    "opts": [
+     "Short intro, numbers, then a recommendation",
+     "A recommendation with no numbers",
+     "Definitions",
+     "A list"
+    ],
+    "a": 0,
+    "why": "A clear structure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An unstated assumption:",
+    "opts": [
+     "Loses marks",
+     "Has no effect",
+     "Is required",
+     "Gains marks"
+    ],
+    "a": 0,
+    "why": "State your assumptions.",
+    "whyopt": [
+     "Correct",
+     "It does",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Omitting the unit or period of a number is:",
+    "opts": [
+     "An error that loses marks",
+     "Acceptable",
+     "Required",
+     "Irrelevant"
+    ],
+    "a": 0,
+    "why": "Unit and period are essential.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Asked to appraise two options, the answer includes:",
+    "opts": [
+     "An explicit comparison and a recommendation",
+     "Describing both only",
+     "A general opinion",
+     "A price"
+    ],
+    "a": 0,
+    "why": "Compare then recommend.",
+    "whyopt": [
+     "Correct",
+     "Incomplete",
+     "No",
+     "No"
     ]
    }
   ],

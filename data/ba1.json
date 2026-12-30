@@ -709,6 +709,91 @@
      "الأفضل هو الأحدث الملائم.",
      "تُستخدم مع الحذر."
     ]
+   },
+   {
+    "q": "الطلب المرن يعني:",
+    "opts": [
+     "استجابة كبيرة لتغير السعر",
+     "استجابة صفرية",
+     "استجابة ضعيفة",
+     "سعرًا ثابتًا"
+    ],
+    "a": 0,
+    "why": "مرونة عالية.",
+    "whyopt": [
+     "صحيح",
+     "هذا عديم المرونة",
+     "العكس",
+     "لا"
+    ]
+   },
+   {
+    "q": "التضخم يؤثر على القرار بـ:",
+    "opts": [
+     "انخفاض القوة الشرائية",
+     "زيادة القوة الشرائية",
+     "لا أثر",
+     "خفض الأسعار"
+    ],
+    "a": 0,
+    "why": "القوة الشرائية تنخفض.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "غير صحيح",
+     "ليس لازمًا"
+    ]
+   },
+   {
+    "q": "سياسة نقدية توسعية تعني:",
+    "opts": [
+     "خفض الفائدة",
+     "رفع الضرائب",
+     "خفض الإنفاق الحكومي",
+     "رفع الفائدة"
+    ],
+    "a": 0,
+    "why": "خفض الفائدة يوسع.",
+    "whyopt": [
+     "صحيح",
+     "هذه مالية",
+     "هذه مالية",
+     "هذه انكماشية"
+    ]
+   },
+   {
+    "q": "المنفعة الحدية تتناقص مع:",
+    "opts": [
+     "زيادة الاستهلاك",
+     "انخفاض السعر",
+     "زيادة الدخل",
+     "انخفاض الجودة"
+    ],
+    "a": 0,
+    "why": "كل وحدة إضافية أقل منفعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزان المدفوعات يسجل:",
+    "opts": [
+     "التجارة والتحويلات الرأسمالية",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "تدفقات خارجية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1024,6 +1109,91 @@
      "Correct.",
      "The best is the most relevant current data.",
      "It is used with caution."
+    ]
+   },
+   {
+    "q": "Elastic demand means:",
+    "opts": [
+     "A large response to a price change",
+     "No response",
+     "A weak response",
+     "A fixed price"
+    ],
+    "a": 0,
+    "why": "High elasticity.",
+    "whyopt": [
+     "Correct",
+     "That is inelastic",
+     "The opposite",
+     "No"
+    ]
+   },
+   {
+    "q": "Inflation affects decisions by:",
+    "opts": [
+     "Reducing purchasing power",
+     "Raising purchasing power",
+     "No effect",
+     "Cutting prices"
+    ],
+    "a": 0,
+    "why": "Purchasing power falls.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "Untrue",
+     "Not necessarily"
+    ]
+   },
+   {
+    "q": "Expansionary monetary policy means:",
+    "opts": [
+     "Lower interest rates",
+     "Higher taxes",
+     "Lower government spending",
+     "Higher rates"
+    ],
+    "a": 0,
+    "why": "Lower rates expand.",
+    "whyopt": [
+     "Correct",
+     "That is fiscal",
+     "That is fiscal",
+     "That is contractionary"
+    ]
+   },
+   {
+    "q": "Marginal utility falls with:",
+    "opts": [
+     "Higher consumption",
+     "Lower price",
+     "Higher income",
+     "Lower quality"
+    ],
+    "a": 0,
+    "why": "Each extra unit adds less.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The balance of payments records:",
+    "opts": [
+     "Trade and capital flows",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "External flows.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
