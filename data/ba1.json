@@ -794,6 +794,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "عرض وطلب: زيادة العرض مع ثبات الطلب تؤدي إلى:",
+    "opts": [
+     "انخفاض السعر",
+     "ارتفاع السعر",
+     "ثبات السعر",
+     "اختفاء السوق"
+    ],
+    "a": 0,
+    "why": "زيادة العرض تخفض السعر.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الناتج المحلي الإجمالي يقيس:",
+    "opts": [
+     "قيمة السلع والخدمات النهائية",
+     "المخزون",
+     "الأسهم",
+     "الصادرات فقط"
+    ],
+    "a": 0,
+    "why": "النهائي داخل البلد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "سعر الصرف المرتفع للعملة يجعل:",
+    "opts": [
+     "الصادرات أغلى",
+     "الصادرات أرخص",
+     "الواردات أغلى",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "يغلي الصادرات.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "العكس",
+     "غير صحيح"
+    ]
+   },
+   {
+    "q": "الاقتصاد الكلي يدرس:",
+    "opts": [
+     "المتغيرات الكلية كالتضخم والبطالة",
+     "قرار فرد",
+     "منتج واحد",
+     "سعر سهم"
+    ],
+    "a": 0,
+    "why": "مستوى الاقتصاد.",
+    "whyopt": [
+     "صحيح",
+     "هذا جزئي",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المنافسة الاحتكارية تعني:",
+    "opts": [
+     "منتجات متمايزة ومنافسون كثيرون",
+     "منتج واحد",
+     "منتجان",
+     "لا منافسة"
+    ],
+    "a": 0,
+    "why": "تمايز مع كثرة المنافسين.",
+    "whyopt": [
+     "صحيح",
+     "هذا احتكار",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1192,6 +1277,91 @@
     "whyopt": [
      "Correct",
      "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "More supply with unchanged demand leads to:",
+    "opts": [
+     "A lower price",
+     "A higher price",
+     "An unchanged price",
+     "No market"
+    ],
+    "a": 0,
+    "why": "More supply lowers price.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "GDP measures:",
+    "opts": [
+     "The value of final goods and services",
+     "Inventory",
+     "Shares",
+     "Exports only"
+    ],
+    "a": 0,
+    "why": "Final output within the country.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
+    ]
+   },
+   {
+    "q": "A stronger currency makes:",
+    "opts": [
+     "Exports dearer",
+     "Exports cheaper",
+     "Imports dearer",
+     "No difference"
+    ],
+    "a": 0,
+    "why": "It makes exports dearer.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "The opposite",
+     "Untrue"
+    ]
+   },
+   {
+    "q": "Macroeconomics studies:",
+    "opts": [
+     "Aggregates such as inflation and unemployment",
+     "One individual decision",
+     "One product",
+     "A share price"
+    ],
+    "a": 0,
+    "why": "The economy-wide level.",
+    "whyopt": [
+     "Correct",
+     "That is micro",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Monopolistic competition means:",
+    "opts": [
+     "Differentiated products with many competitors",
+     "One product",
+     "Two products",
+     "No competition"
+    ],
+    "a": 0,
+    "why": "Differentiation with many rivals.",
+    "whyopt": [
+     "Correct",
+     "That is monopoly",
      "No",
      "No"
     ]

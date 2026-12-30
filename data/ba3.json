@@ -793,6 +793,91 @@
      "هذه التدفقات",
      "جزئي"
     ]
+   },
+   {
+    "q": "قيد شراء مخزون نقدًا:",
+    "opts": [
+     "مدين مخزون / دائن نقد",
+     "مدين نقد / دائن مخزون",
+     "مدين مصروف / دائن نقد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "زيادة أصل ونقص نقد.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "غير صحيح",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصروف مستحق يعني:",
+    "opts": [
+     "مصروف حدث ولم يُدفع",
+     "دفع مقدّم",
+     "إيراد مقدّم",
+     "خسارة"
+    ],
+    "a": 0,
+    "why": "التزام مقابل مصروف.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإيراد المقدّم يُصنف كـ:",
+    "opts": [
+     "التزام",
+     "أصل",
+     "حقوق ملكية",
+     "مصروف"
+    ],
+    "a": 0,
+    "why": "خدمة لم تُقدَّم بعد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٢٠٠٬٠٠٠ وتكلفة المبيعات ١٢٠٬٠٠٠، إجمالي الربح:",
+    "opts": [
+     "٨٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٣٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ − ١٢٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه التكلفة",
+     "هذه المبيعات",
+     "جمع خاطئ"
+    ]
+   },
+   {
+    "q": "مخصص الديون المشكوك فيها يُعترف به وفق مبدأ:",
+    "opts": [
+     "الحيطة والحذر",
+     "الاستمرارية",
+     "المقابلة فقط",
+     "النقدية"
+    ],
+    "a": 0,
+    "why": "مبدأ الحذر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جزئي",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1192,6 +1277,91 @@
      "That is the income statement",
      "That is cash flow",
      "Partial"
+    ]
+   },
+   {
+    "q": "The entry for buying inventory for cash is:",
+    "opts": [
+     "Dr Inventory / Cr Cash",
+     "Dr Cash / Cr Inventory",
+     "Dr Expense / Cr Cash",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "An asset rises and cash falls.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "Untrue",
+     "No"
+    ]
+   },
+   {
+    "q": "An accrued expense means:",
+    "opts": [
+     "An expense incurred but unpaid",
+     "A prepayment",
+     "Deferred income",
+     "A loss"
+    ],
+    "a": 0,
+    "why": "A liability for an incurred expense.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Deferred income is classified as:",
+    "opts": [
+     "A liability",
+     "An asset",
+     "Equity",
+     "An expense"
+    ],
+    "a": 0,
+    "why": "A service not yet delivered.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 200,000 with cost of sales of 120,000 give a gross profit of:",
+    "opts": [
+     "80,000",
+     "120,000",
+     "200,000",
+     "320,000"
+    ],
+    "a": 0,
+    "why": "200,000 - 120,000.",
+    "whyopt": [
+     "Correct",
+     "That is the cost",
+     "That is sales",
+     "Wrong sum"
+    ]
+   },
+   {
+    "q": "A doubtful debt allowance follows the principle of:",
+    "opts": [
+     "Prudence",
+     "Going concern",
+     "Matching only",
+     "Cash basis"
+    ],
+    "a": 0,
+    "why": "Prudence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Partial",
+     "No"
     ]
    }
   ],

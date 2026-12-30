@@ -737,6 +737,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "السرية في العمل تعني:",
+    "opts": [
+     "عدم إفشاء معلومات العمل",
+     "إخفاء الأخطاء",
+     "تضليل المراجع",
+     "إتلاف السجلات"
+    ],
+    "a": 0,
+    "why": "حماية المعلومات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبدأ النزاهة يرفض:",
+    "opts": [
+     "تضليلًا في التقارير",
+     "الإفصاح",
+     "المراجعة",
+     "التدريب"
+    ],
+    "a": 0,
+    "why": "لا تضليل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتيال في التقارير يشمل:",
+    "opts": [
+     "تضخيم الإيراد عمدًا",
+     "خطأ حسابيًا بسيطًا",
+     "تأجيل اجتماع",
+     "تغيير المورد"
+    ],
+    "a": 0,
+    "why": "تضليل متعمد.",
+    "whyopt": [
+     "صحيح",
+     "هذا خطأ",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خط الأخلاقيات (Whistleblowing) يهدف إلى:",
+    "opts": [
+     "الإبلاغ الآمن عن المخالفات",
+     "الانتقام",
+     "الإخفاء",
+     "التسريب"
+    ],
+    "a": 0,
+    "why": "إبلاغ آمن.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "العكس",
+     "لا"
+    ]
+   },
+   {
+    "q": "القانون الذي يحمي المستهلك يهدف إلى:",
+    "opts": [
+     "جودة وأمان المنتج",
+     "زيادة السعر",
+     "تقليل المنافسة",
+     "إلغاء الضمان"
+    ],
+    "a": 0,
+    "why": "حماية المستهلك.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1132,6 +1217,91 @@
     "whyopt": [
      "Correct",
      "Partial",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Confidentiality at work means:",
+    "opts": [
+     "Not disclosing work information",
+     "Hiding errors",
+     "Misleading the auditor",
+     "Destroying records"
+    ],
+    "a": 0,
+    "why": "Protecting information.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The integrity principle rejects:",
+    "opts": [
+     "Misleading reporting",
+     "Disclosure",
+     "Audit",
+     "Training"
+    ],
+    "a": 0,
+    "why": "No misleading.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fraudulent reporting includes:",
+    "opts": [
+     "Deliberately inflating revenue",
+     "A minor arithmetic error",
+     "Postponing a meeting",
+     "Changing a supplier"
+    ],
+    "a": 0,
+    "why": "Deliberate misstatement.",
+    "whyopt": [
+     "Correct",
+     "That is an error",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A whistleblowing line exists to:",
+    "opts": [
+     "Report wrongdoing safely",
+     "Retaliate",
+     "Conceal",
+     "Leak"
+    ],
+    "a": 0,
+    "why": "Safe reporting.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "The opposite",
+     "No"
+    ]
+   },
+   {
+    "q": "Consumer protection law aims at:",
+    "opts": [
+     "Product quality and safety",
+     "Higher prices",
+     "Less competition",
+     "Removing warranties"
+    ],
+    "a": 0,
+    "why": "Consumer protection.",
+    "whyopt": [
+     "Correct",
+     "No",
      "No",
      "No"
     ]

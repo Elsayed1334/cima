@@ -879,6 +879,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكاليف ثابتة ٩٠٬٠٠٠ وهامش مساهمة ٣٠٪ من مبيعات، تعادل المبيعات:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٢٧٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "٤٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٬٠٠٠ ÷ ٠٫٣.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "نظام التكاليف على أساس الأنشطة يعالج:",
+    "opts": [
+     "تحميل التكاليف غير المباشرة بدقة أكبر",
+     "الإهلاك",
+     "المخزون",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "تحميل أدق للغير مباشرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف الاستخدام للمواد =",
+    "opts": [
+     "(الكمية الفعلية − المعيارية) × السعر المعياري",
+     "(السعر الفعلي − المعياري) × الكمية",
+     "الفرق في الربح",
+     "الفرق في الإيراد"
+    ],
+    "a": 0,
+    "why": "فرق كمية بسعر معياري.",
+    "whyopt": [
+     "صحيح",
+     "هذا انحراف السعر",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الاستيعابية تحمّل المنتج:",
+    "opts": [
+     "التكاليف الثابتة والمتغيرة",
+     "المتغيرة فقط",
+     "الثابتة فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تحمّل الاثنين.",
+    "whyopt": [
+     "صحيح",
+     "هذا الحدية",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المخزون في نظام الاستيعابية مع الإنتاج فوق البيع تؤدي إلى:",
+    "opts": [
+     "ربح أعلى من الحدية",
+     "ربح أقل",
+     "نفس الربح",
+     "خسارة"
+    ],
+    "a": 0,
+    "why": "تأجيل تكلفة ثابتة للمخزون.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1274,6 +1359,91 @@
     "whyopt": [
      "Correct",
      "Untrue",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fixed costs of 90,000 with a 30% contribution margin give break-even sales of:",
+    "opts": [
+     "300,000",
+     "270,000",
+     "90,000",
+     "450,000"
+    ],
+    "a": 0,
+    "why": "90,000 / 0.3.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "That is the fixed cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Activity-based costing improves:",
+    "opts": [
+     "The accuracy of overhead absorption",
+     "Depreciation",
+     "Inventory",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "More accurate overhead charging.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The material usage variance equals:",
+    "opts": [
+     "(Actual - standard quantity) x standard price",
+     "(Actual - standard price) x quantity",
+     "The profit difference",
+     "The revenue difference"
+    ],
+    "a": 0,
+    "why": "A quantity difference at standard price.",
+    "whyopt": [
+     "Correct",
+     "That is the price variance",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Absorption costing charges the product with:",
+    "opts": [
+     "Fixed and variable costs",
+     "Variable only",
+     "Fixed only",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "It charges both.",
+    "whyopt": [
+     "Correct",
+     "That is marginal",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "Rising inventory under absorption costing with production above sales gives:",
+    "opts": [
+     "Higher profit than marginal costing",
+     "Lower profit",
+     "The same profit",
+     "A loss"
+    ],
+    "a": 0,
+    "why": "Fixed cost is deferred in inventory.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
      "No",
      "No"
     ]
