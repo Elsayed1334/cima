@@ -907,6 +907,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، قرار توظيف إضافي يُبرر بـ:",
+    "opts": [
+     "الطاقة الإضافية والمساهمة",
+     "عدد الموظفين",
+     "رأي الإدارة",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "طاقة ومساهمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "عجز نقدي متوقع في شهر:",
+    "opts": [
+     "يُعالج بتمويل أو تأجيل التزام",
+     "يُتجاهل",
+     "يُسجل إيرادًا",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "تمويل أو تأجيل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٠٪ من المبيعات مردودات، الأثر على الهامش:",
+    "opts": [
+     "سلبي",
+     "إيجابي",
+     "لا أثر",
+     "يضاعف"
+    ],
+    "a": 0,
+    "why": "سلبي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل معالجة لتكلفة غير مباشرة كبيرة:",
+    "opts": [
+     "توزيعها على أساس مناسب",
+     "تجاهلها",
+     "تحميلها على منتج واحد",
+     "حذفها"
+    ],
+    "a": 0,
+    "why": "أساس توزيع مناسب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو طُلب تحليل قرار بيع أو إصلاح أصل:",
+    "opts": [
+     "قارن تكلفة الإصلاح بقيمة البيع",
+     "اختر الإصلاح دائمًا",
+     "اختر البيع دائمًا",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "مقارنة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1469,6 +1554,91 @@
     ],
     "a": 0,
     "why": "Linkage to the recommendation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the OCS an extra hire is justified by:",
+    "opts": [
+     "Added capacity and contribution",
+     "Headcount",
+     "Management view",
+     "Market price"
+    ],
+    "a": 0,
+    "why": "Capacity and contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A forecast cash shortfall in a month is:",
+    "opts": [
+     "Handled with funding or delaying a payment",
+     "Ignored",
+     "Booked as revenue",
+     "Cancelled"
+    ],
+    "a": 0,
+    "why": "Funding or deferral.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Returns of 20% of sales affect the margin:",
+    "opts": [
+     "Negatively",
+     "Positively",
+     "No effect",
+     "Doubling it"
+    ],
+    "a": 0,
+    "why": "Negatively.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best treatment of a large overhead is:",
+    "opts": [
+     "Allocate it on a suitable base",
+     "Ignore it",
+     "Charge one product",
+     "Delete it"
+    ],
+    "a": 0,
+    "why": "A suitable allocation base.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Asked to analyse a repair-or-sell decision:",
+    "opts": [
+     "Compare repair cost with sale value",
+     "Always repair",
+     "Always sell",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Compare.",
     "whyopt": [
      "Correct",
      "No",

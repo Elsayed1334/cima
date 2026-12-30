@@ -874,6 +874,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في MCS، أثر قرار على رأس المال العامل يُقاس بـ:",
+    "opts": [
+     "التغير في النقد والمخزون والمدينين",
+     "سعر السهم",
+     "عدد الفروع",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "مكونات رأس المال العامل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار زيادة الطاقة الإنتاجية يحتاج:",
+    "opts": [
+     "تقييم الطلب والعائد",
+     "مقارنة بالمنافس فقط",
+     "رأي الإنتاج",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "طلب وعائد.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر دوران العمالة المرتفع يشير إلى:",
+    "opts": [
+     "مشكلة في الاحتفاظ",
+     "استقرار",
+     "جودة",
+     "كفاءة"
+    ],
+    "a": 0,
+    "why": "مشكلة احتفاظ.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت التكلفة الثابتة ٢٠٪ بلا زيادة الحجم:",
+    "opts": [
+     "التعادل يرتفع",
+     "ينخفض",
+     "ثابت",
+     "الربح يزيد"
+    ],
+    "a": 0,
+    "why": "تعادل أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحسين أيام التحصيل ٥ أيام على مبيعات ٧٣٠٬٠٠٠ يحرر نقدًا:",
+    "opts": [
+     "١٠٬٠٠٠",
+     "٥٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٣٠٬٠٠٠ ÷ ٣٦٥ × ٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1434,6 +1519,91 @@
      "The opposite",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "In the MCS the effect on working capital is measured by:",
+    "opts": [
+     "The change in cash, inventory and receivables",
+     "Share price",
+     "Branch count",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "Working capital components.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A capacity expansion needs:",
+    "opts": [
+     "Demand and return appraisal",
+     "Competitor comparison only",
+     "The production view",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Demand and return.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "High staff turnover suggests:",
+    "opts": [
+     "A retention problem",
+     "Stability",
+     "Quality",
+     "Efficiency"
+    ],
+    "a": 0,
+    "why": "A retention problem.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If fixed cost rises 20% with no volume increase:",
+    "opts": [
+     "Break-even rises",
+     "It falls",
+     "It is unchanged",
+     "Profit rises"
+    ],
+    "a": 0,
+    "why": "Higher break-even.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cutting collection days by 5 on sales of 730,000 releases cash of:",
+    "opts": [
+     "10,000",
+     "5,000",
+     "20,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "730,000 / 365 x 5.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

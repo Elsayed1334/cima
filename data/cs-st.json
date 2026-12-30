@@ -866,6 +866,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في SCS، خطة التحول الرقمي تُقيَّم بـ:",
+    "opts": [
+     "قيمة قابلة للقياس وتبني",
+     "عدد التطبيقات",
+     "حجم الميزانية",
+     "اسم المورد"
+    ],
+    "a": 0,
+    "why": "قيمة وتبني.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في سوق ناشئ يحتاج:",
+    "opts": [
+     "معدل خصم يعكس مخاطرة الدولة",
+     "نفس معدل السوق المحلي",
+     "لا خصم",
+     "سعر المنافس"
+    ],
+    "a": 0,
+    "why": "خصم يعكس المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة قائمة على براءة اختراع تنتهي قريبًا:",
+    "opts": [
+     "غير مستدامة",
+     "مستدامة",
+     "قوية",
+     "نادرة دائمًا"
+    ],
+    "a": 0,
+    "why": "غير مستدامة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم عنصر في تقييم المخاطرة الاستراتيجية:",
+    "opts": [
+     "الاحتمال والأثر على القيمة",
+     "عدد المنافسين",
+     "حجم الشركة",
+     "عمرها"
+    ],
+    "a": 0,
+    "why": "احتمال وأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قيمة ١٠ ملايين وعائد ٩٪ وتكلفة ١١٪، خسارة القيمة السنوية:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "٢٪ × ١٠ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1425,6 +1510,91 @@
      "Correct",
      "No",
      "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the SCS a digital plan is judged by:",
+    "opts": [
+     "Measurable value and adoption",
+     "App count",
+     "Budget size",
+     "Supplier name"
+    ],
+    "a": 0,
+    "why": "Value and adoption.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Investing in an emerging market requires:",
+    "opts": [
+     "A discount rate reflecting country risk",
+     "The local rate",
+     "No discount",
+     "The competitor price"
+    ],
+    "a": 0,
+    "why": "A risk-reflecting rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An advantage based on a patent expiring soon is:",
+    "opts": [
+     "Not sustainable",
+     "Sustainable",
+     "Strong",
+     "Always rare"
+    ],
+    "a": 0,
+    "why": "Not sustainable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key element in strategic risk assessment is:",
+    "opts": [
+     "Probability and value impact",
+     "Competitor count",
+     "Company size",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Probability and impact.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Value of 10 million, a 9% return and an 11% cost destroy value yearly of:",
+    "opts": [
+     "200,000",
+     "100,000",
+     "500,000",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "2% x 10 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
      "No"
     ]
    }
