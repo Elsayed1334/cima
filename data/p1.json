@@ -1073,6 +1073,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تسعير بأقل من التكلفة الكاملة وفوق الحدية يُقبل إذا:",
+    "opts": [
+     "لا يضر بالسوق الحالي وهناك طاقة",
+     "دائمًا",
+     "إذا كان العميل كبيرًا",
+     "إذا كان العقد طويلًا"
+    ],
+    "a": 0,
+    "why": "بشرطين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف الكفاءة في العمالة يقيس:",
+    "opts": [
+     "فرق الساعات بسعر معياري",
+     "فرق الأجر",
+     "فرق الإيراد",
+     "فرق المخزون"
+    ],
+    "a": 0,
+    "why": "فرق ساعات.",
+    "whyopt": [
+     "صحيح",
+     "هذا انحراف المعدل",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة التزايدية تُبنى على:",
+    "opts": [
+     "السنة السابقة مع تعديل",
+     "الصفر",
+     "الحدس",
+     "السوق فقط"
+    ],
+    "a": 0,
+    "why": "السابقة مع تعديل.",
+    "whyopt": [
+     "صحيح",
+     "هذه الصفرية",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار إضافة منتج جديد يعتمد على:",
+    "opts": [
+     "هامش مساهمته والطاقة",
+     "التكلفة الكاملة",
+     "سعر المنافس",
+     "عمر الشركة"
+    ],
+    "a": 0,
+    "why": "هامش وطاقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٤٠٠٬٠٠٠ وتكلفة متغيرة ٢٤٠٬٠٠٠ وثابتة ١٢٠٬٠٠٠، هامش الأمان بالقيمة:",
+    "opts": [
+     "٨٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "١٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٠٠٬٠٠٠ − ٣٢٠٬٠٠٠ تعادل.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "هذه الثابتة",
+     "هذا الهامش"
+    ]
    }
   ],
   "essay": [
@@ -1656,6 +1741,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Pricing below full cost but above marginal cost is accepted if:",
+    "opts": [
+     "It does not harm the existing market and capacity exists",
+     "Always",
+     "The customer is large",
+     "The contract is long"
+    ],
+    "a": 0,
+    "why": "Two conditions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The labour efficiency variance measures:",
+    "opts": [
+     "A hours difference at standard rate",
+     "A wage rate difference",
+     "A revenue difference",
+     "An inventory difference"
+    ],
+    "a": 0,
+    "why": "A hours difference.",
+    "whyopt": [
+     "Correct",
+     "That is the rate variance",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Incremental budgeting builds on:",
+    "opts": [
+     "Last year with an adjustment",
+     "Zero",
+     "Intuition",
+     "The market only"
+    ],
+    "a": 0,
+    "why": "Last year plus adjustment.",
+    "whyopt": [
+     "Correct",
+     "That is zero-based",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Adding a new product depends on:",
+    "opts": [
+     "Its contribution and available capacity",
+     "Full cost",
+     "The competitor price",
+     "Company age"
+    ],
+    "a": 0,
+    "why": "Contribution and capacity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 400,000, variable cost 240,000 and fixed cost 120,000 give a margin of safety of:",
+    "opts": [
+     "80,000",
+     "40,000",
+     "120,000",
+     "160,000"
+    ],
+    "a": 0,
+    "why": "400,000 - 320,000 break-even.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "That is fixed cost",
+     "That is contribution"
     ]
    }
   ],

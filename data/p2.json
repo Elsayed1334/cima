@@ -915,6 +915,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مؤشر الربحية يساعد عند:",
+    "opts": [
+     "ترشيد رأس المال المحدود",
+     "غياب التكلفة",
+     "زيادة المخزون",
+     "خفض السعر"
+    ],
+    "a": 0,
+    "why": "ترتيب تحت قيد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة تكلفة رأس المال تؤدي إلى:",
+    "opts": [
+     "رفض مشروعات كانت مقبولة",
+     "قبول أكثر",
+     "لا أثر",
+     "خفض المخاطرة"
+    ],
+    "a": 0,
+    "why": "معيار أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مقياس أداء الوحدة يجب أن:",
+    "opts": [
+     "يُقرن بمؤشر جودة وخدمة",
+     "يقيس الربح فقط",
+     "يتجاهل رأس المال",
+     "يُحدد سنويًا فقط"
+    ],
+    "a": 0,
+    "why": "قرن بمؤشرات أخرى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار بيع وحدة خاسرة يعتمد على:",
+    "opts": [
+     "التكاليف المتجنبة والمساهمة",
+     "الخسارة المحاسبية فقط",
+     "عمر الوحدة",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "تكاليف متجنبة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بقيمة حالية ٩٠٠٬٠٠٠ واستثمار ٧٥٠٬٠٠٠، الصافي:",
+    "opts": [
+     "١٥٠٬٠٠٠",
+     "٧٥٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "٦٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٠٬٠٠٠ − ٧٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الاستثمار",
+     "هذه القيمة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1482,6 +1567,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "The profitability index helps with:",
+    "opts": [
+     "Ranking under capital rationing",
+     "Missing cost",
+     "Higher inventory",
+     "Lower price"
+    ],
+    "a": 0,
+    "why": "Ranking under a constraint.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher cost of capital means:",
+    "opts": [
+     "Projects previously accepted are rejected",
+     "More acceptances",
+     "No effect",
+     "Lower risk"
+    ],
+    "a": 0,
+    "why": "A higher hurdle.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A unit performance measure should be:",
+    "opts": [
+     "Paired with quality and service measures",
+     "Profit only",
+     "Ignore capital",
+     "Set annually only"
+    ],
+    "a": 0,
+    "why": "Paired with other measures.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Selling a loss-making unit depends on:",
+    "opts": [
+     "Avoidable costs and contribution",
+     "The accounting loss only",
+     "Unit age",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "Avoidable costs.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A present value of 900,000 on a 750,000 investment gives an NPV of:",
+    "opts": [
+     "150,000",
+     "750,000",
+     "900,000",
+     "650,000"
+    ],
+    "a": 0,
+    "why": "900,000 - 750,000.",
+    "whyopt": [
+     "Correct",
+     "That is the investment",
+     "That is the present value",
+     "Wrong"
     ]
    }
   ],

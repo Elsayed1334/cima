@@ -925,6 +925,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "إطار الرقابة الداخلية يشمل:",
+    "opts": [
+     "بيئة وتقييم مخاطر وأنشطة ومعلومات ومتابعة",
+     "الأرباح فقط",
+     "المخزون فقط",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "خمسة عناصر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة تشغيلية مثال:",
+    "opts": [
+     "توقف نظام الإنتاج",
+     "تغير سعر الصرف",
+     "تغير التنظيم",
+     "دخول منافس"
+    ],
+    "a": 0,
+    "why": "تشغيلية.",
+    "whyopt": [
+     "صحيح",
+     "مالية",
+     "استراتيجية",
+     "استراتيجية"
+    ]
+   },
+   {
+    "q": "الاحتيال الثلاثي الأضلاع يشمل:",
+    "opts": [
+     "ضغط وفرصة وتبرير",
+     "سعر وتكلفة وربح",
+     "مخزون ونقد ودين",
+     "خطة وتنفيذ ومراجعة"
+    ],
+    "a": 0,
+    "why": "ضغط وفرصة وتبرير.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة عالية الأثر عالية الاحتمال:",
+    "opts": [
+     "تُعالج فورًا أو يُوقف النشاط",
+     "تُقبل",
+     "تُؤجل",
+     "تُنقل فقط"
+    ],
+    "a": 0,
+    "why": "معالجة فورية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خسارة متوقعة ٦٠٠٬٠٠٠ وتكلفة ضابط ١٠٠٬٠٠٠ يخفضها ٥٠٪، الوفر الصافي:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ − ١٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه التكلفة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1494,6 +1579,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "The internal control framework includes:",
+    "opts": [
+     "Environment, risk assessment, activities, information and monitoring",
+     "Profit only",
+     "Inventory only",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Five elements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An operational risk example is:",
+    "opts": [
+     "A production system outage",
+     "A currency move",
+     "A regulatory change",
+     "A new entrant"
+    ],
+    "a": 0,
+    "why": "Operational.",
+    "whyopt": [
+     "Correct",
+     "Financial",
+     "Strategic",
+     "Strategic"
+    ]
+   },
+   {
+    "q": "The fraud triangle includes:",
+    "opts": [
+     "Pressure, opportunity and rationalisation",
+     "Price, cost and profit",
+     "Inventory, cash and debt",
+     "Plan, execution and review"
+    ],
+    "a": 0,
+    "why": "Pressure, opportunity, rationalisation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A high-impact high-probability risk is:",
+    "opts": [
+     "Treated at once or the activity stops",
+     "Accepted",
+     "Deferred",
+     "Only transferred"
+    ],
+    "a": 0,
+    "why": "Immediate treatment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 600,000 and a 100,000 control halving it gives a net saving of:",
+    "opts": [
+     "200,000",
+     "300,000",
+     "100,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "300,000 - 100,000.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the cost",
+     "Wrong"
     ]
    }
   ],
