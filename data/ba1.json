@@ -1678,6 +1678,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الطلب المرن يعني حساسية:",
+    "opts": [
+     "عالية للسعر",
+     "منخفضة",
+     "صفرية",
+     "سالبة"
+    ],
+    "a": 0,
+    "why": "حساسية عالية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الدورة الاقتصادية تؤثر على:",
+    "opts": [
+     "الطلب والتوظيف",
+     "الأسعار فقط",
+     "الصادرات فقط",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "الطلب والتوظيف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "السياسة النقدية تدير:",
+    "opts": [
+     "عرض النقود والفائدة",
+     "الإنفاق الحكومي",
+     "الضرائب",
+     "الرسوم"
+    ],
+    "a": 0,
+    "why": "نقود وفائدة.",
+    "whyopt": [
+     "صحيح",
+     "هذه مالية",
+     "هذه مالية",
+     "لا"
+    ]
+   },
+   {
+    "q": "المنافسة ترفع:",
+    "opts": [
+     "الكفاءة",
+     "السعر",
+     "الحواجز",
+     "الاحتكار"
+    ],
+    "a": 0,
+    "why": "الكفاءة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انخفاض الطلب الكلي يؤدي إلى:",
+    "opts": [
+     "ضعف النمو",
+     "تضخم",
+     "زيادة التوظيف",
+     "ارتفاع الأسعار"
+    ],
+    "a": 0,
+    "why": "ضعف النمو.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2957,6 +3042,91 @@
     ],
     "a": 0,
     "why": "Inflation with weak growth.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Elastic demand means:",
+    "opts": [
+     "High price sensitivity",
+     "Low",
+     "Zero",
+     "Negative"
+    ],
+    "a": 0,
+    "why": "High sensitivity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The business cycle affects:",
+    "opts": [
+     "Demand and employment",
+     "Prices only",
+     "Exports only",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Demand and employment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Monetary policy manages:",
+    "opts": [
+     "Money supply and interest",
+     "Government spending",
+     "Taxes",
+     "Fees"
+    ],
+    "a": 0,
+    "why": "Money and interest.",
+    "whyopt": [
+     "Correct",
+     "That is fiscal",
+     "That is fiscal",
+     "No"
+    ]
+   },
+   {
+    "q": "Competition raises:",
+    "opts": [
+     "Efficiency",
+     "Price",
+     "Barriers",
+     "Monopoly"
+    ],
+    "a": 0,
+    "why": "Efficiency.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Falling aggregate demand leads to:",
+    "opts": [
+     "Weaker growth",
+     "Inflation",
+     "More employment",
+     "Higher prices"
+    ],
+    "a": 0,
+    "why": "Weaker growth.",
     "whyopt": [
      "Correct",
      "No",

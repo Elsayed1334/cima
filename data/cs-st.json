@@ -1580,6 +1580,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في SCS، قرار الاستحواذ يحتاج:",
+    "opts": [
+     "قيمة وتآزر ومخاطرة",
+     "السعر فقط",
+     "اسم الشركة",
+     "عمرها"
+    ],
+    "a": 0,
+    "why": "قيمة وتآزر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٤٪ خفض في التكلفة على ١٢ مليونًا يوفر:",
+    "opts": [
+     "٤٨٠٬٠٠٠",
+     "٢٤٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٦٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٤٪ × ١٢ مليونًا.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "ميزة تنافسية قابلة للتقليد سريعًا:",
+    "opts": [
+     "غير مستدامة",
+     "مستدامة",
+     "قوية",
+     "نادرة"
+    ],
+    "a": 0,
+    "why": "غير مستدامة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مخرج من SCS:",
+    "opts": [
+     "قرار مبرر وخطة تنفيذ",
+     "تحليل بلا قرار",
+     "قائمة خيارات",
+     "وصف"
+    ],
+    "a": 0,
+    "why": "قرار وخطة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة استراتيجية عالية الأثر تُدار بـ:",
+    "opts": [
+     "خطة بديلة ومرونة",
+     "تجاهل",
+     "تأجيل",
+     "خفض السعر"
+    ],
+    "a": 0,
+    "why": "خطة بديلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2849,6 +2934,91 @@
     ],
     "a": 0,
     "why": "Concentration risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the SCS an acquisition needs:",
+    "opts": [
+     "Value, synergy and risk",
+     "Price only",
+     "Company name",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Value, synergy, risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 4% cost cut on 12 million saves:",
+    "opts": [
+     "480,000",
+     "240,000",
+     "120,000",
+     "600,000"
+    ],
+    "a": 0,
+    "why": "4% x 12 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "An advantage easily imitated is:",
+    "opts": [
+     "Not sustainable",
+     "Sustainable",
+     "Strong",
+     "Rare"
+    ],
+    "a": 0,
+    "why": "Not sustainable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key SCS output is:",
+    "opts": [
+     "A justified decision and plan",
+     "Analysis with no decision",
+     "A list",
+     "A description"
+    ],
+    "a": 0,
+    "why": "Decision and plan.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A high-impact strategic risk is managed with:",
+    "opts": [
+     "A contingency plan and flexibility",
+     "Neglect",
+     "Delay",
+     "A price cut"
+    ],
+    "a": 0,
+    "why": "Contingency and flexibility.",
     "whyopt": [
      "Correct",
      "No",

@@ -1588,6 +1588,74 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في MCS، قرار الاستثمار في التدريب يُبرر بـ:",
+    "opts": [
+     "تحسن مؤشر أداء",
+     "عدد الأيام",
+     "رأي المدرب",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تحسن مؤشر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٥٪ خفض في التكلفة على ٢ مليون يوفر:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٪ × ٢ مليون.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار تعيين مدير مالي يحتاج:",
+    "opts": [
+     "كفاءة وخبرة وتكلفة",
+     "الأقدمية",
+     "الصداقة",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "كفاءة وتكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر الإنتاجية لكل موظف يقيس:",
+    "opts": [
+     "المخرجات ÷ عدد الموظفين",
+     "الإيراد فقط",
+     "المخزون",
+     "الديون"
+    ],
+    "a": 0,
+    "why": "مخرجات ÷ موظفين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2857,6 +2925,74 @@
     ],
     "a": 0,
     "why": "Cash cycle.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the MCS training investment is justified by:",
+    "opts": [
+     "A better performance measure",
+     "Day count",
+     "Trainer view",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Better measure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 5% cost cut on 2 million saves:",
+    "opts": [
+     "100,000",
+     "50,000",
+     "200,000",
+     "10,000"
+    ],
+    "a": 0,
+    "why": "5% x 2 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Appointing a finance manager needs:",
+    "opts": [
+     "Competence, experience and cost",
+     "Seniority",
+     "Friendship",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Competence and cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Productivity per employee measures:",
+    "opts": [
+     "Output / headcount",
+     "Revenue only",
+     "Inventory",
+     "Debt"
+    ],
+    "a": 0,
+    "why": "Output over headcount.",
     "whyopt": [
      "Correct",
      "No",

@@ -1677,6 +1677,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيد سداد مصروف مقدم:",
+    "opts": [
+     "مدين مصروف / دائن مصروف مقدم",
+     "مدين نقد",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "مصروف مقابل مقدم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إجمالي الأصول ١٫٢ مليون وحقوق ٤٠٠٬٠٠٠، الالتزامات:",
+    "opts": [
+     "٨٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "١٫٢ مليون",
+     "١٫٦ مليون"
+    ],
+    "a": 0,
+    "why": "١٢٠٠ − ٤٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الحقوق",
+     "هذه الأصول",
+     "جمع خاطئ"
+    ]
+   },
+   {
+    "q": "المصروف يُسجل عند:",
+    "opts": [
+     "استهلاك المنفعة",
+     "الدفع",
+     "الفاتورة",
+     "الطلب"
+    ],
+    "a": 0,
+    "why": "استهلاك المنفعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إيراد مُقدم يُصنف:",
+    "opts": [
+     "التزامًا",
+     "أصلًا",
+     "مصروفًا",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "التزامًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المخزون بلا بيع تؤثر على:",
+    "opts": [
+     "النقد والتكلفة",
+     "الإيراد",
+     "حقوق الملكية",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "النقد والتكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2955,6 +3040,91 @@
     ],
     "a": 0,
     "why": "Higher equity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The entry for using a prepayment is:",
+    "opts": [
+     "Dr Expense / Cr Prepayment",
+     "Dr Cash",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Expense against prepayment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Total assets 1.2 million and equity 400,000 give liabilities of:",
+    "opts": [
+     "800,000",
+     "400,000",
+     "1.2 million",
+     "1.6 million"
+    ],
+    "a": 0,
+    "why": "1200 - 400.",
+    "whyopt": [
+     "Correct",
+     "That is equity",
+     "That is assets",
+     "Wrong sum"
+    ]
+   },
+   {
+    "q": "An expense is recorded when:",
+    "opts": [
+     "The benefit is consumed",
+     "Paid",
+     "Invoiced",
+     "Ordered"
+    ],
+    "a": 0,
+    "why": "Benefit consumed.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Deferred income is:",
+    "opts": [
+     "A liability",
+     "An asset",
+     "An expense",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "A liability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Building inventory without sales affects:",
+    "opts": [
+     "Cash and cost",
+     "Revenue",
+     "Equity",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Cash and cost.",
     "whyopt": [
      "Correct",
      "No",

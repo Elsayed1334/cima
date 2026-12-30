@@ -1621,6 +1621,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الاستقلال في الحكم المهني يتطلب:",
+    "opts": [
+     "تجنب المصالح الشخصية",
+     "السرعة",
+     "العمولة",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "تجنب المصالح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المجلس يجب أن يشمل:",
+    "opts": [
+     "أعضاء غير تنفيذيين",
+     "تنفيذيين فقط",
+     "موردين",
+     "عملاء"
+    ],
+    "a": 0,
+    "why": "غير تنفيذيين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتيال في المخزون يكتشف بـ:",
+    "opts": [
+     "الجرد المفاجئ",
+     "الثقة",
+     "الحظ",
+     "التقارير الذاتية"
+    ],
+    "a": 0,
+    "why": "جرد مفاجئ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن المخالفات يجب أن يكون:",
+    "opts": [
+     "دقيقًا وبقناة رسمية",
+     "شاملًا للصحافة",
+     "مجهولًا دائمًا",
+     "مؤجلًا"
+    ],
+    "a": 0,
+    "why": "دقيق ورسمي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "العقد يُبطل إذا:",
+    "opts": [
+     "خالف النظام العام",
+     "كان مكتوبًا",
+     "كان طويلًا",
+     "كان بالعربية"
+    ],
+    "a": 0,
+    "why": "خالف النظام العام.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2897,6 +2982,91 @@
     ],
     "a": 0,
     "why": "Fines and litigation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Independence in professional judgement requires:",
+    "opts": [
+     "Avoiding personal interests",
+     "Speed",
+     "Commission",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Avoiding interests.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The board should include:",
+    "opts": [
+     "Non-executive members",
+     "Executives only",
+     "Suppliers",
+     "Customers"
+    ],
+    "a": 0,
+    "why": "Non-executives.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Inventory fraud is detected by:",
+    "opts": [
+     "Surprise counts",
+     "Trust",
+     "Luck",
+     "Self-reporting"
+    ],
+    "a": 0,
+    "why": "Surprise counts.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Reporting a breach should be:",
+    "opts": [
+     "Accurate and through an official channel",
+     "To the press",
+     "Always anonymous",
+     "Delayed"
+    ],
+    "a": 0,
+    "why": "Accurate and official.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A contract is void if it:",
+    "opts": [
+     "Breaches public order",
+     "Is written",
+     "Is long",
+     "Is in Arabic"
+    ],
+    "a": 0,
+    "why": "Breaches public order.",
     "whyopt": [
      "Correct",
      "No",

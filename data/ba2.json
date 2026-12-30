@@ -1763,6 +1763,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٨٨٬٠٠٠ ومساهمة ٢٢، التعادل:",
+    "opts": [
+     "٤٬٠٠٠ وحدة",
+     "٢٬٢٠٠",
+     "٨٬٨٠٠",
+     "٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٨٨ ÷ ٢٢.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التكلفة الكاملة تُستخدم في:",
+    "opts": [
+     "التقارير المالية",
+     "القرارات قصيرة الأجل",
+     "قرار الطلب الخاص",
+     "قرار الطاقة"
+    ],
+    "a": 0,
+    "why": "التقارير المالية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة المرنة تُبنى على:",
+    "opts": [
+     "مستوى نشاط فعلي",
+     "السنة السابقة",
+     "الحدس",
+     "المبيعات فقط"
+    ],
+    "a": 0,
+    "why": "نشاط فعلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٩٦٠٬٠٠٠ وتكلفة متغيرة ٥٧٦٬٠٠٠ وثابتة ٣٠٠٬٠٠٠، الربح:",
+    "opts": [
+     "٨٤٬٠٠٠",
+     "٣٨٤٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٨٤ − ٣٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار الاستعانة بمصدر خارجي يراعي:",
+    "opts": [
+     "التكلفة المتجنبة والجودة",
+     "السعر فقط",
+     "عدد الموردين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "تكلفة وجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -3039,6 +3124,91 @@
     ],
     "a": 0,
     "why": "Lowers unit cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Fixed cost 88,000 with a contribution of 22 gives break-even of:",
+    "opts": [
+     "4,000 units",
+     "2,200",
+     "8,800",
+     "5,000"
+    ],
+    "a": 0,
+    "why": "88 / 22.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Full costing is used in:",
+    "opts": [
+     "Financial reporting",
+     "Short-term decisions",
+     "Special orders",
+     "Capacity decisions"
+    ],
+    "a": 0,
+    "why": "Financial reporting.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A flexible budget is built on:",
+    "opts": [
+     "The actual activity level",
+     "Last year",
+     "Intuition",
+     "Sales only"
+    ],
+    "a": 0,
+    "why": "Actual activity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 960,000, variable 576,000 and fixed 300,000 give profit of:",
+    "opts": [
+     "84,000",
+     "384,000",
+     "300,000",
+     "60,000"
+    ],
+    "a": 0,
+    "why": "384 - 300.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Outsourcing considers:",
+    "opts": [
+     "Avoidable cost and quality",
+     "Price only",
+     "Supplier count",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Cost and quality.",
     "whyopt": [
      "Correct",
      "No",

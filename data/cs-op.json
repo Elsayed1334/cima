@@ -1621,6 +1621,74 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، قرار الاستعانة بمصدر خارجي يُبرر بـ:",
+    "opts": [
+     "التكلفة المتجنبة والجودة",
+     "السعر فقط",
+     "عدد الموردين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "تكلفة وجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٣٦٠٬٠٠٠ تكلفة و٩٠٬٠٠٠ توفير، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٢ سنوات"
+    ],
+    "a": 0,
+    "why": "٣٦٠ ÷ ٩٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل عرض لنتيجة تحليل:",
+    "opts": [
+     "جدول مع تعليق مختصر",
+     "نص طويل",
+     "أرقام فقط",
+     "رأي"
+    ],
+    "a": 0,
+    "why": "جدول وتعليق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار زيادة ساعات العمل يحتاج:",
+    "opts": [
+     "أثر على التكلفة والإنتاج",
+     "رأي الإنتاج",
+     "سعر السوق",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "تكلفة وإنتاج.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2897,6 +2965,74 @@
     ],
     "a": 0,
     "why": "Concentration risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the OCS outsourcing is justified by:",
+    "opts": [
+     "Avoidable cost and quality",
+     "Price only",
+     "Supplier count",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Cost and quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 360,000 cost with a 90,000 annual saving has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "360 / 90.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best presentation of analysis is:",
+    "opts": [
+     "A table with brief commentary",
+     "Long prose",
+     "Numbers only",
+     "Opinion"
+    ],
+    "a": 0,
+    "why": "Table with commentary.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Adding working hours needs:",
+    "opts": [
+     "The cost and output effect",
+     "The production view",
+     "Market price",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Cost and output.",
     "whyopt": [
      "Correct",
      "No",
