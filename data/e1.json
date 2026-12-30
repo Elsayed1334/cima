@@ -1170,6 +1170,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أهم فائدة من التكامل بين الأنظمة المالية والتشغيلية:",
+    "opts": [
+     "بيانات موحدة وقرار أسرع",
+     "خفض عدد الموظفين فقط",
+     "زيادة الأجهزة",
+     "تعقيد العمل"
+    ],
+    "a": 0,
+    "why": "بيانات موحدة.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتيال الإلكتروني غالبًا يبدأ بـ:",
+    "opts": [
+     "هندسة اجتماعية",
+     "خطأ في الإهلاك",
+     "زيادة المخزون",
+     "تغير المورد"
+    ],
+    "a": 0,
+    "why": "هندسة اجتماعية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "استثمار تقني بـ٥٠٠٬٠٠٠ يوفر ٢٠٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٢٫٥ سنة",
+     "٣ سنوات",
+     "٤ سنوات",
+     "٥ سنوات"
+    ],
+    "a": 0,
+    "why": "٥٠٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل ممارسة عند تحول رقمي:",
+    "opts": [
+     "تجربة صغيرة ثم توسيع",
+     "تحول شامل فوري",
+     "لا قياس",
+     "تجاهل المستخدم"
+    ],
+    "a": 0,
+    "why": "تجربة ثم توسيع.",
+    "whyopt": [
+     "صحيح",
+     "مخاطرة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "جودة البيانات الرديئة تؤدي إلى:",
+    "opts": [
+     "قرارات خاطئة",
+     "سرعة أعلى",
+     "خفض التكلفة",
+     "زيادة الثقة"
+    ],
+    "a": 0,
+    "why": "قرارات خاطئة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1911,6 +1996,91 @@
     ],
     "a": 0,
     "why": "Cost and benefit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main benefit of integrating finance and operating systems is:",
+    "opts": [
+     "Single data and faster decisions",
+     "Fewer staff only",
+     "More devices",
+     "Complexity"
+    ],
+    "a": 0,
+    "why": "Single source of data.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Online fraud usually starts with:",
+    "opts": [
+     "Social engineering",
+     "A depreciation error",
+     "Higher inventory",
+     "A supplier change"
+    ],
+    "a": 0,
+    "why": "Social engineering.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 500,000 technology investment saving 200,000 a year has a payback of:",
+    "opts": [
+     "2.5 years",
+     "3 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "500,000 / 200,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A best practice in digital transformation is:",
+    "opts": [
+     "A small pilot then scale",
+     "An immediate full rollout",
+     "No measurement",
+     "Ignoring users"
+    ],
+    "a": 0,
+    "why": "Pilot then scale.",
+    "whyopt": [
+     "Correct",
+     "Risky",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Poor data quality leads to:",
+    "opts": [
+     "Wrong decisions",
+     "More speed",
+     "Lower cost",
+     "More trust"
+    ],
+    "a": 0,
+    "why": "Wrong decisions.",
     "whyopt": [
      "Correct",
      "No",

@@ -1142,6 +1142,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تحليل SWOT يشمل:",
+    "opts": [
+     "قوة وضعف وفرص وتهديدات",
+     "سعر وتكلفة",
+     "نقد ودين",
+     "مخزون ومبيعات"
+    ],
+    "a": 0,
+    "why": "أربعة عناصر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار دخول سوق بقدرة إنتاجية ناقصة:",
+    "opts": [
+     "يُرفض أو يُؤجل",
+     "يُنفذ فورًا",
+     "لا يؤثر",
+     "يزيد الربح"
+    ],
+    "a": 0,
+    "why": "قدرة ناقصة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المنظومة تتيح للمنشأة:",
+    "opts": [
+     "الوصول لقدرات لا تملكها",
+     "إلغاء المنافسة",
+     "خفض الجودة",
+     "إلغاء العملاء"
+    ],
+    "a": 0,
+    "why": "قدرات خارجية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "استراتيجية بلا مؤشر رقابة:",
+    "opts": [
+     "لا تُكتشف أخطاؤها مبكرًا",
+     "تنجح دائمًا",
+     "لا تحتاج قياس",
+     "أفضل"
+    ],
+    "a": 0,
+    "why": "لا اكتشاف مبكر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت حصة السوق مع انخفاض الهامش:",
+    "opts": [
+     "النمو غير مربح",
+     "نمو ممتاز",
+     "كفاءة",
+     "استقرار"
+    ],
+    "a": 0,
+    "why": "نمو غير مربح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1889,6 +1974,91 @@
     ],
     "a": 0,
     "why": "Actual usage.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "SWOT analysis covers:",
+    "opts": [
+     "Strengths, weaknesses, opportunities and threats",
+     "Price and cost",
+     "Cash and debt",
+     "Inventory and sales"
+    ],
+    "a": 0,
+    "why": "Four elements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Entering a market with insufficient capacity should be:",
+    "opts": [
+     "Rejected or deferred",
+     "Executed at once",
+     "No effect",
+     "Profit raising"
+    ],
+    "a": 0,
+    "why": "Rejected or deferred.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The ecosystem lets an organisation:",
+    "opts": [
+     "Access capabilities it does not own",
+     "Eliminate competition",
+     "Lower quality",
+     "Remove customers"
+    ],
+    "a": 0,
+    "why": "Access external capabilities.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A strategy with no control indicator:",
+    "opts": [
+     "Has its errors discovered late",
+     "Always succeeds",
+     "Needs no measurement",
+     "Is better"
+    ],
+    "a": 0,
+    "why": "Errors found late.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Share rising while margin falls means:",
+    "opts": [
+     "Unprofitable growth",
+     "Excellent growth",
+     "Efficiency",
+     "Stability"
+    ],
+    "a": 0,
+    "why": "Unprofitable growth.",
     "whyopt": [
      "Correct",
      "No",

@@ -1063,6 +1063,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مراجعة الأداء بلا أهداف واضحة:",
+    "opts": [
+     "تنتج حكمًا غير عادل",
+     "تنتج دقة",
+     "تحسن الحافز",
+     "لا مشكلة"
+    ],
+    "a": 0,
+    "why": "حكم غير عادل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع كبير بلا تقسيم إلى مراحل:",
+    "opts": [
+     "يصعب ضبطه",
+     "ينجح أسرع",
+     "يقل خطره",
+     "ينخفض حجمه"
+    ],
+    "a": 0,
+    "why": "يصعب ضبطه.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل قائم على التكلفة المنخفضة يحتاج:",
+    "opts": [
+     "حجمًا وكفاءة",
+     "تمييزًا",
+     "علامة قوية",
+     "سعرًا مرتفعًا"
+    ],
+    "a": 0,
+    "why": "حجم وكفاءة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت المكافأة على رضا العميل فقط:",
+    "opts": [
+     "قد ترتفع التكلفة",
+     "تنخفض التكلفة",
+     "لا أثر",
+     "يقل الإيراد"
+    ],
+    "a": 0,
+    "why": "قد ترتفع التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر أداء الفريق يجب أن يكون:",
+    "opts": [
+     "قابلًا للقياس والتأثير",
+     "غامضًا",
+     "عامًا",
+     "خارجيًا فقط"
+    ],
+    "a": 0,
+    "why": "قابل للقياس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1789,6 +1874,91 @@
     ],
     "a": 0,
     "why": "Early involvement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An appraisal with no clear objectives:",
+    "opts": [
+     "Produces an unfair judgement",
+     "Is accurate",
+     "Improves motivation",
+     "Is fine"
+    ],
+    "a": 0,
+    "why": "Unfair judgement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A large project with no phasing:",
+    "opts": [
+     "Is hard to control",
+     "Succeeds faster",
+     "Carries less risk",
+     "Shrinks"
+    ],
+    "a": 0,
+    "why": "Hard to control.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A low-cost business model needs:",
+    "opts": [
+     "Volume and efficiency",
+     "Differentiation",
+     "A strong brand",
+     "A high price"
+    ],
+    "a": 0,
+    "why": "Volume and efficiency.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If the bonus rewards customer satisfaction only:",
+    "opts": [
+     "Cost may rise",
+     "Cost falls",
+     "No effect",
+     "Revenue falls"
+    ],
+    "a": 0,
+    "why": "Cost may rise.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A team measure should be:",
+    "opts": [
+     "Measurable and influenceable",
+     "Vague",
+     "General",
+     "External only"
+    ],
+    "a": 0,
+    "why": "Measurable and influenceable.",
     "whyopt": [
      "Correct",
      "No",
