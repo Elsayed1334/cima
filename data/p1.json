@@ -1668,6 +1668,125 @@
      "هذه الثابتة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قرار قبول عميل كبير بسعر أقل يحتاج:",
+    "opts": [
+     "أثر على الأسعار الحالية",
+     "حجم العميل",
+     "رأي المبيعات",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "أثر على الأسعار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة النقدية تُظهر:",
+    "opts": [
+     "توقيت التدفق لا الربح",
+     "الربح فقط",
+     "المخزون",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "توقيت التدفق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف الإنفاق في التكاليف الثابتة يقارن:",
+    "opts": [
+     "الفعلي بالموازن",
+     "الكمية بالسعر",
+     "الإيراد بالتكلفة",
+     "الربح بالخسارة"
+    ],
+    "a": 0,
+    "why": "فعلي بموازن.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تحسين الكفاءة يُبرر بـ:",
+    "opts": [
+     "وفر يفوق التكلفة",
+     "رأي الإنتاج",
+     "سعر المنافس",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "وفر يفوق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٤٨٠٬٠٠٠ مبيعات و٢٨٨٬٠٠٠ متغيرة و١٥٠٬٠٠٠ ثابتة، الربح:",
+    "opts": [
+     "٤٢٬٠٠٠",
+     "١٩٢٬٠٠٠",
+     "١٥٠٬٠٠٠",
+     "٣٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٩٢ − ١٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار تقليل عدد المنتجات يحتاج:",
+    "opts": [
+     "مساهمة كل منتج",
+     "عدد المنتجات",
+     "رأي المبيعات",
+     "سعر المنافس"
+    ],
+    "a": 0,
+    "why": "مساهمة كل منتج.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الجودة الوقائية تزيد عادة:",
+    "opts": [
+     "تنخفض معها تكلفة الفشل",
+     "تكلفة الفشل",
+     "لا أثر",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تخفض الفشل.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2846,6 +2965,125 @@
      "That is contribution",
      "That is fixed",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Accepting a large customer at a lower price needs:",
+    "opts": [
+     "The effect on existing prices",
+     "Customer size",
+     "The sales view",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Price effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A cash budget shows:",
+    "opts": [
+     "Flow timing, not profit",
+     "Profit only",
+     "Inventory",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Flow timing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A fixed overhead expenditure variance compares:",
+    "opts": [
+     "Actual with budget",
+     "Quantity with price",
+     "Revenue with cost",
+     "Profit with loss"
+    ],
+    "a": 0,
+    "why": "Actual against budget.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An efficiency improvement is justified by:",
+    "opts": [
+     "Savings above cost",
+     "The production view",
+     "Competitor price",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Savings above cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 480,000, variable 288,000 and fixed 150,000 give profit of:",
+    "opts": [
+     "42,000",
+     "192,000",
+     "150,000",
+     "30,000"
+    ],
+    "a": 0,
+    "why": "192 - 150.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Cutting product lines needs:",
+    "opts": [
+     "Each product contribution",
+     "Product count",
+     "The sales view",
+     "Competitor price"
+    ],
+    "a": 0,
+    "why": "Per-product contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher prevention cost usually:",
+    "opts": [
+     "Lowers failure cost",
+     "Raises failure cost",
+     "No effect",
+     "Raises price"
+    ],
+    "a": 0,
+    "why": "Lowers failure cost.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
     ]
    }
   ],

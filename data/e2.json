@@ -1488,6 +1488,125 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "هدف الفريق يجب أن يُراجع:",
+    "opts": [
+     "دوريًا مع تغير الظروف",
+     "مرة واحدة",
+     "بعد الفشل",
+     "لا يُراجع"
+    ],
+    "a": 0,
+    "why": "دوريًا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا مسار حرج محدد:",
+    "opts": [
+     "يصعب التنبؤ بمدة",
+     "ينجح",
+     "لا يتأثر",
+     "يقل خطره"
+    ],
+    "a": 0,
+    "why": "صعوبة التنبؤ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يعتمد على الابتكار يحتاج:",
+    "opts": [
+     "استثمارًا في البحث والتطوير",
+     "خفض التكلفة فقط",
+     "تقليل الفريق",
+     "إلغاء الجودة"
+    ],
+    "a": 0,
+    "why": "بحث وتطوير.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم الفريق يجب أن يشمل:",
+    "opts": [
+     "نتيجة وأسلوب عمل",
+     "النتيجة فقط",
+     "الحضور فقط",
+     "الأقدمية"
+    ],
+    "a": 0,
+    "why": "نتيجة وأسلوب.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت الساعات وانخفضت المخرجات:",
+    "opts": [
+     "تراجعت الإنتاجية",
+     "تحسنت",
+     "لا تغيير",
+     "زادت الجودة"
+    ],
+    "a": 0,
+    "why": "تراجع الإنتاجية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر دوران العملاء يقيس:",
+    "opts": [
+     "فقدان العملاء",
+     "عدد الموظفين",
+     "حجم المكتب",
+     "عدد الأجهزة"
+    ],
+    "a": 0,
+    "why": "فقدان العملاء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مكافأة على الاحتفاظ بالعملاء قد تخفض:",
+    "opts": [
+     "قبول عملاء جدد عالي المخاطرة",
+     "الجودة",
+     "الإيراد",
+     "الربح"
+    ],
+    "a": 0,
+    "why": "قد تخفض قبول المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2639,6 +2758,125 @@
     ],
     "a": 0,
     "why": "Cost with no return.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Team objectives should be reviewed:",
+    "opts": [
+     "Periodically as conditions change",
+     "Once",
+     "After failure",
+     "Never"
+    ],
+    "a": 0,
+    "why": "Periodically.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project without a defined critical path:",
+    "opts": [
+     "Has unpredictable duration",
+     "Succeeds",
+     "Is unaffected",
+     "Carries less risk"
+    ],
+    "a": 0,
+    "why": "Unpredictable duration.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An innovation-based model needs:",
+    "opts": [
+     "Investment in research and development",
+     "Cost cutting only",
+     "A smaller team",
+     "No quality"
+    ],
+    "a": 0,
+    "why": "R&D investment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Team appraisal should cover:",
+    "opts": [
+     "Outcome and how it was achieved",
+     "The outcome only",
+     "Attendance only",
+     "Seniority"
+    ],
+    "a": 0,
+    "why": "Outcome and behaviour.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If hours rise and output falls:",
+    "opts": [
+     "Productivity declined",
+     "It improved",
+     "No change",
+     "Quality rose"
+    ],
+    "a": 0,
+    "why": "Decline.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Customer churn measures:",
+    "opts": [
+     "Customer loss",
+     "Headcount",
+     "Office size",
+     "Device count"
+    ],
+    "a": 0,
+    "why": "Customer loss.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A bonus on customer retention may reduce:",
+    "opts": [
+     "Accepting risky new customers",
+     "Quality",
+     "Revenue",
+     "Profit"
+    ],
+    "a": 0,
+    "why": "Risky acquisition.",
     "whyopt": [
      "Correct",
      "No",

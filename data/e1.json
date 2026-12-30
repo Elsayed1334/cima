@@ -1595,6 +1595,125 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "لوحة مؤشرات مالية جيدة تعرض:",
+    "opts": [
+     "مؤشرات قليلة مرتبطة بالهدف",
+     "كل الأرقام",
+     "بيانات خام",
+     "رسومًا فقط"
+    ],
+    "a": 0,
+    "why": "قليلة ومرتبطة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقمنة تُقلل زمن الإقفال الشهري بـ:",
+    "opts": [
+     "أتمتة التسويات",
+     "زيادة الموظفين",
+     "إلغاء المراجعة",
+     "تأجيل القيود"
+    ],
+    "a": 0,
+    "why": "أتمتة التسويات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم ضابط على التقارير المخصصة للخارج:",
+    "opts": [
+     "مراجعة واعتماد قبل الإرسال",
+     "السرعة",
+     "السرية فقط",
+     "التصميم"
+    ],
+    "a": 0,
+    "why": "مراجعة واعتماد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحول الرقمي الفاشل غالبًا يبدأ بـ:",
+    "opts": [
+     "شراء تقنية قبل فهم العملية",
+     "تحليل العملية",
+     "تدريب",
+     "قياس"
+    ],
+    "a": 0,
+    "why": "تقنية قبل فهم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٧٠٠٬٠٠٠ استثمار يوفر ١٤٠٬٠٠٠، الاسترداد:",
+    "opts": [
+     "٥ سنوات",
+     "٤ سنوات",
+     "٣ سنوات",
+     "٦ سنوات"
+    ],
+    "a": 0,
+    "why": "٧٠٠ ÷ ١٤٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مخاطر فقدان البيانات تُعالج بـ:",
+    "opts": [
+     "نسخ احتياطي مشفر",
+     "إلغاء التقارير",
+     "تقليل المستخدمين",
+     "زيادة الأجهزة"
+    ],
+    "a": 0,
+    "why": "نسخ مشفر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم مقياس لتبني نظام جديد:",
+    "opts": [
+     "نسبة الاستخدام الفعلي اليومي",
+     "عدد التراخيص",
+     "سعر النظام",
+     "اسم المورد"
+    ],
+    "a": 0,
+    "why": "الاستخدام اليومي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2766,6 +2885,125 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "A good finance dashboard shows:",
+    "opts": [
+     "Few indicators tied to the goal",
+     "Every number",
+     "Raw data",
+     "Charts only"
+    ],
+    "a": 0,
+    "why": "Few tied measures.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Digitisation shortens the monthly close by:",
+    "opts": [
+     "Automating reconciliations",
+     "More staff",
+     "Removing review",
+     "Deferring entries"
+    ],
+    "a": 0,
+    "why": "Automated reconciliations.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key control over external reports is:",
+    "opts": [
+     "Review and approval before release",
+     "Speed",
+     "Confidentiality only",
+     "Design"
+    ],
+    "a": 0,
+    "why": "Review and approval.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A failed digital transformation often starts with:",
+    "opts": [
+     "Buying technology before understanding the process",
+     "Process analysis",
+     "Training",
+     "Measurement"
+    ],
+    "a": 0,
+    "why": "Technology first.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 700,000 investment saving 140,000 has a payback of:",
+    "opts": [
+     "5 years",
+     "4 years",
+     "3 years",
+     "6 years"
+    ],
+    "a": 0,
+    "why": "700 / 140.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Data loss risk is treated with:",
+    "opts": [
+     "Encrypted backups",
+     "Removing reports",
+     "Fewer users",
+     "More devices"
+    ],
+    "a": 0,
+    "why": "Encrypted backups.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key adoption measure for a new system is:",
+    "opts": [
+     "Daily actual usage",
+     "Licence count",
+     "System price",
+     "Supplier name"
+    ],
+    "a": 0,
+    "why": "Daily usage.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

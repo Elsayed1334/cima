@@ -1567,6 +1567,125 @@
      "لا",
      "هذا العائد"
     ]
+   },
+   {
+    "q": "التحليل الداخلي يشمل:",
+    "opts": [
+     "الموارد والقدرات",
+     "البيئة",
+     "المنافسين",
+     "التنظيم"
+    ],
+    "a": 0,
+    "why": "موارد وقدرات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "هذا خارجي",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستحواذ يفشل غالبًا بسبب:",
+    "opts": [
+     "مبالغة في التآزر المتوقع",
+     "ارتفاع السعر",
+     "قلة الموظفين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "مبالغة التآزر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستراتيجية تحتاج خطة تنفيذ تشمل:",
+    "opts": [
+     "موارد ومسؤول ووقت",
+     "نية",
+     "شعار",
+     "ميزانية فقط"
+    ],
+    "a": 0,
+    "why": "موارد ومسؤول ووقت.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر رقابة مبكر على فشل استراتيجية:",
+    "opts": [
+     "انخفاض التبني",
+     "الربح السنوي",
+     "التدفق النقدي",
+     "صافي الأصول"
+    ],
+    "a": 0,
+    "why": "انخفاض التبني.",
+    "whyopt": [
+     "صحيح",
+     "متأخر",
+     "متأخر",
+     "متأخر"
+    ]
+   },
+   {
+    "q": "قيمة ٨ ملايين وعائد ٦٤٠٬٠٠٠ وتكلفة ١٠٪، خلق القيمة:",
+    "opts": [
+     "خسارة ١٦٠٬٠٠٠",
+     "ربح ١٦٠٬٠٠٠",
+     "صفر",
+     "٦٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٤٠ − ٨٠٠.",
+    "whyopt": [
+     "صحيح",
+     "إشارة خاطئة",
+     "لا",
+     "هذا العائد"
+    ]
+   },
+   {
+    "q": "المنظومة تتغير بـ:",
+    "opts": [
+     "دخول لاعب جديد أو تقنية",
+     "اسم الشركة",
+     "شعارها",
+     "عدد فروعها"
+    ],
+    "a": 0,
+    "why": "لاعب أو تقنية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل اختيار استراتيجي:",
+    "opts": [
+     "متسق مع القدرات والبيئة",
+     "الأكثر طموحًا",
+     "الأرخص",
+     "الأسرع"
+    ],
+    "a": 0,
+    "why": "متسق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2744,6 +2863,125 @@
      "Wrong sign",
      "No",
      "That is the return"
+    ]
+   },
+   {
+    "q": "Internal analysis covers:",
+    "opts": [
+     "Resources and capabilities",
+     "The environment",
+     "Competitors",
+     "Regulation"
+    ],
+    "a": 0,
+    "why": "Resources and capabilities.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "That is external",
+     "No"
+    ]
+   },
+   {
+    "q": "Acquisitions usually fail because of:",
+    "opts": [
+     "Overstated expected synergy",
+     "High price",
+     "Few staff",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Overstated synergy.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A strategy needs an implementation plan with:",
+    "opts": [
+     "Resources, owner and timing",
+     "Intention",
+     "A slogan",
+     "A budget only"
+    ],
+    "a": 0,
+    "why": "Resources, owner, timing.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An early control indicator of strategic failure is:",
+    "opts": [
+     "Falling adoption",
+     "Annual profit",
+     "Cash flow",
+     "Net assets"
+    ],
+    "a": 0,
+    "why": "Falling adoption.",
+    "whyopt": [
+     "Correct",
+     "Lagging",
+     "Lagging",
+     "Lagging"
+    ]
+   },
+   {
+    "q": "Value of 8 million, a 640,000 return and a 10% cost mean:",
+    "opts": [
+     "A 160,000 loss",
+     "A 160,000 gain",
+     "Zero",
+     "640,000"
+    ],
+    "a": 0,
+    "why": "640 - 800.",
+    "whyopt": [
+     "Correct",
+     "Wrong sign",
+     "No",
+     "That is the return"
+    ]
+   },
+   {
+    "q": "The ecosystem changes with:",
+    "opts": [
+     "A new player or technology",
+     "The company name",
+     "Its logo",
+     "Its branch count"
+    ],
+    "a": 0,
+    "why": "A new player or technology.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best strategic choice is:",
+    "opts": [
+     "Consistent with capability and environment",
+     "The most ambitious",
+     "The cheapest",
+     "The fastest"
+    ],
+    "a": 0,
+    "why": "Consistent.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
