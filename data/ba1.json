@@ -1134,6 +1134,91 @@
      "لا",
      "جزئي"
     ]
+   },
+   {
+    "q": "الدخل المتاح للاستهلاك =",
+    "opts": [
+     "الدخل بعد الضرائب",
+     "الدخل قبل الضرائب",
+     "الإيراد",
+     "الادخار"
+    ],
+    "a": 0,
+    "why": "بعد الضريبة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الطلب على العمالة يتأثر بـ:",
+    "opts": [
+     "الطلب على المنتج وإنتاجيته",
+     "سعر السهم",
+     "عدد الشركات فقط",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "طلب المنتج والإنتاجية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "سياسة سعر صرف مثبتة تفيد في:",
+    "opts": [
+     "استقرار التجارة",
+     "زيادة التضخم",
+     "خفض الصادرات",
+     "إلغاء الاحتياطي"
+    ],
+    "a": 0,
+    "why": "استقرار.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاحتكار ينتج عنه عادة:",
+    "opts": [
+     "سعر أعلى وكمية أقل",
+     "سعر أقل",
+     "كمية أعلى",
+     "منافسة كاملة"
+    ],
+    "a": 0,
+    "why": "سعر أعلى وكمية أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "النمو الاقتصادي يقاس بـ:",
+    "opts": [
+     "نمو الناتج المحلي الإجمالي الحقيقي",
+     "نمو الأسعار",
+     "عدد السكان",
+     "الصادرات"
+    ],
+    "a": 0,
+    "why": "ناتج حقيقي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "جزئي"
+    ]
    }
   ],
   "essay": [
@@ -1869,6 +1954,91 @@
     ],
     "a": 0,
     "why": "Investment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "Partial"
+    ]
+   },
+   {
+    "q": "Disposable income equals:",
+    "opts": [
+     "Income after tax",
+     "Income before tax",
+     "Revenue",
+     "Saving"
+    ],
+    "a": 0,
+    "why": "After tax.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Demand for labour is affected by:",
+    "opts": [
+     "Product demand and productivity",
+     "Share price",
+     "Company count only",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Product demand and productivity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A fixed exchange rate helps:",
+    "opts": [
+     "Trade stability",
+     "Higher inflation",
+     "Lower exports",
+     "Removing reserves"
+    ],
+    "a": 0,
+    "why": "Stability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A monopoly usually results in:",
+    "opts": [
+     "A higher price and lower quantity",
+     "A lower price",
+     "Higher quantity",
+     "Perfect competition"
+    ],
+    "a": 0,
+    "why": "Higher price, lower quantity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Economic growth is measured by:",
+    "opts": [
+     "Real GDP growth",
+     "Price growth",
+     "Population",
+     "Exports"
+    ],
+    "a": 0,
+    "why": "Real GDP.",
     "whyopt": [
      "Correct",
      "No",

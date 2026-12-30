@@ -1219,6 +1219,91 @@
      "هذه الثابتة",
      "هذه المساهمة"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٦٠٬٠٠٠ ومساهمة ١٢ للوحدة، التعادل:",
+    "opts": [
+     "٥٬٠٠٠ وحدة",
+     "٦٬٠٠٠",
+     "١٢٬٠٠٠",
+     "٤٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠٬٠٠٠ ÷ ١٢.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "التكلفة الأولية للمنتج تشمل:",
+    "opts": [
+     "المواد والعمالة المباشرة",
+     "البيع والإدارة",
+     "الفوائد",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "مباشرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "معدل تحميل مبالغ فيه يؤدي إلى:",
+    "opts": [
+     "تحميل زائد على المنتج",
+     "نقص التحميل",
+     "لا أثر",
+     "خفض التكلفة"
+    ],
+    "a": 0,
+    "why": "تحميل زائد.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحليل بالحجم يهدف إلى:",
+    "opts": [
+     "فصل الثابت عن المتغير",
+     "حساب الضريبة",
+     "تقييم المخزون",
+     "تحديد السعر"
+    ],
+    "a": 0,
+    "why": "فصل المكونات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إيراد ٥٠٠٬٠٠٠ وتكلفة متغيرة ٣٠٠٬٠٠٠، نسبة المساهمة:",
+    "opts": [
+     "٤٠٪",
+     "٦٠٪",
+     "٣٠٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه التكلفة",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1956,6 +2041,91 @@
      "Wrong",
      "That is fixed cost",
      "That is contribution"
+    ]
+   },
+   {
+    "q": "Fixed cost 60,000 with a contribution of 12 per unit gives break-even of:",
+    "opts": [
+     "5,000 units",
+     "6,000",
+     "12,000",
+     "4,000"
+    ],
+    "a": 0,
+    "why": "60,000 / 12.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Prime cost includes:",
+    "opts": [
+     "Direct materials and direct labour",
+     "Selling and admin",
+     "Interest",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Direct costs.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An overstated absorption rate leads to:",
+    "opts": [
+     "Over-absorption",
+     "Under-absorption",
+     "No effect",
+     "Lower cost"
+    ],
+    "a": 0,
+    "why": "Over-absorption.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "High-low analysis aims to:",
+    "opts": [
+     "Separate fixed from variable",
+     "Compute tax",
+     "Value inventory",
+     "Set price"
+    ],
+    "a": 0,
+    "why": "Separate elements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Revenue 500,000 with variable cost 300,000 gives a contribution ratio of:",
+    "opts": [
+     "40%",
+     "60%",
+     "30%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "200,000 / 500,000.",
+    "whyopt": [
+     "Correct",
+     "That is the cost share",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

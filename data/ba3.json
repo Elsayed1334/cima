@@ -1133,6 +1133,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قيد تحصيل من عميل:",
+    "opts": [
+     "مدين نقد / دائن مدينون",
+     "مدين مدينون",
+     "دائن إيراد",
+     "لا قيد"
+    ],
+    "a": 0,
+    "why": "نقد يزيد والمدينون يقلون.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخصص إهلاك يُعرض في الميزانية كـ:",
+    "opts": [
+     "خصم من الأصل",
+     "التزام",
+     "أصل",
+     "حقوق ملكية"
+    ],
+    "a": 0,
+    "why": "خصم من الأصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تسجيل إيراد لم يُكتسب:",
+    "opts": [
+     "مبالغة في الربح",
+     "خفض الربح",
+     "لا أثر",
+     "خفض الأصول"
+    ],
+    "a": 0,
+    "why": "مبالغة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حقوق الملكية =",
+    "opts": [
+     "الأصول − الالتزامات",
+     "الأصول + الالتزامات",
+     "النقد + المخزون",
+     "الإيراد − المصروف"
+    ],
+    "a": 0,
+    "why": "صافي الأصول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جزئي",
+     "هذا الربح"
+    ]
+   },
+   {
+    "q": "الميزانية تُعد في:",
+    "opts": [
+     "تاريخ محدد",
+     "فترة زمنية",
+     "لا تاريخ",
+     "نهاية السنة فقط"
+    ],
+    "a": 0,
+    "why": "تاريخ محدد.",
+    "whyopt": [
+     "صحيح",
+     "هذه قائمة الدخل",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1870,6 +1955,91 @@
     "whyopt": [
      "Correct",
      "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The entry for collecting from a customer is:",
+    "opts": [
+     "Dr Cash / Cr Receivables",
+     "Dr Receivables",
+     "Cr Revenue",
+     "No entry"
+    ],
+    "a": 0,
+    "why": "Cash up, receivables down.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Accumulated depreciation is shown as:",
+    "opts": [
+     "A deduction from the asset",
+     "A liability",
+     "An asset",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "A deduction.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Recording revenue not yet earned:",
+    "opts": [
+     "Overstates profit",
+     "Lowers profit",
+     "No effect",
+     "Lowers assets"
+    ],
+    "a": 0,
+    "why": "Overstatement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Equity equals:",
+    "opts": [
+     "Assets less liabilities",
+     "Assets plus liabilities",
+     "Cash plus inventory",
+     "Revenue less expense"
+    ],
+    "a": 0,
+    "why": "Net assets.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Partial",
+     "That is profit"
+    ]
+   },
+   {
+    "q": "The position statement is prepared at:",
+    "opts": [
+     "A specific date",
+     "A period",
+     "No date",
+     "Year end only"
+    ],
+    "a": 0,
+    "why": "A point in time.",
+    "whyopt": [
+     "Correct",
+     "That is the income statement",
      "No",
      "No"
     ]

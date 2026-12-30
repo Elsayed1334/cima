@@ -1077,6 +1077,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الحوكمة تشمل:",
+    "opts": [
+     "المجلس واللجان والرقابة",
+     "المبيعات",
+     "المخزون",
+     "الإنتاج"
+    ],
+    "a": 0,
+    "why": "مجلس ولجان.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أخلاقيات المهنة تتطلب:",
+    "opts": [
+     "الكفاءة والسرية والموضوعية",
+     "السرعة",
+     "الإبداع",
+     "العمولة"
+    ],
+    "a": 0,
+    "why": "كفاءة وسرية وموضوعية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخالفة سرية بيانات العملاء:",
+    "opts": [
+     "إخلال مهني",
+     "مقبول",
+     "مفيد",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "إخلال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "القانون الذي ينظم الإفلاس يهدف إلى:",
+    "opts": [
+     "حماية الدائنين وتنظيم التصفية",
+     "إلغاء الديون",
+     "إخفاء الأصول",
+     "زيادة الضرائب"
+    ],
+    "a": 0,
+    "why": "حماية وتنظيم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل رد عند عرض رشوة:",
+    "opts": [
+     "الرفض والإبلاغ",
+     "القبول",
+     "التأجيل",
+     "التفاوض"
+    ],
+    "a": 0,
+    "why": "رفض وإبلاغ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1809,6 +1894,91 @@
     ],
     "a": 0,
     "why": "Depends on authority.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Governance includes:",
+    "opts": [
+     "The board, its committees and oversight",
+     "Sales",
+     "Inventory",
+     "Production"
+    ],
+    "a": 0,
+    "why": "Board and committees.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Professional ethics requires:",
+    "opts": [
+     "Competence, confidentiality and objectivity",
+     "Speed",
+     "Creativity",
+     "Commission"
+    ],
+    "a": 0,
+    "why": "Competence, confidentiality, objectivity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Breaching customer data confidentiality is:",
+    "opts": [
+     "Professional misconduct",
+     "Acceptable",
+     "Useful",
+     "Required"
+    ],
+    "a": 0,
+    "why": "Misconduct.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Insolvency law aims to:",
+    "opts": [
+     "Protect creditors and regulate liquidation",
+     "Cancel debts",
+     "Hide assets",
+     "Raise tax"
+    ],
+    "a": 0,
+    "why": "Protection and regulation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best response to an offered bribe is:",
+    "opts": [
+     "Refuse and report",
+     "Accept",
+     "Delay",
+     "Negotiate"
+    ],
+    "a": 0,
+    "why": "Refuse and report.",
     "whyopt": [
      "Correct",
      "No",
