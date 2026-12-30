@@ -1,0 +1,1091 @@
+{
+ "slug": "e1",
+ "crumb_ar": "إتقان CIMA · Operational · E1",
+ "crumb_en": "Itqan CIMA · Operational · E1",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "E1 ليست مادة تقنية عن الحاسوب، بل مادة عن مكان وظيفة التمويل في عالم رقمي: ماذا تفعل، وبأي تقنية، وعلى أي بيانات، وبأي هيكل، وكيف تتعامل مع بقية المنشأة. والأوزان الخمسة متساوية (٢٠٪ لكل بند)، فالامتحان يغطي المادة بالتساوي ولا مجال لإغفال بند."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: التقنية غيّرت عمل المحاسب من التسجيل إلى التحليل والشراكة في القرار. وهذا لا يلغي المحاسبة بل ينقل قيمتها: من يُنتج الرقم إلى من يفسّره ويحميه ويتخذ به القرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "E1 is not a technical subject about computers but about where the finance function sits in a digital world: what it does, with which technology, on which data, in which structure, and how it works with the rest of the organisation. The five areas carry equal weight (20% each), so the exam covers the subject evenly with no area to skip."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: technology moved the accountant from recording to analysis and decision partnership. That does not abolish accounting; it shifts its value from producing the number to explaining, protecting and deciding with it."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) دور وظيفة التمويل (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "وظيفة التمويل تنتج معلومات للقرار والتقارير والرقابة، وتحمي الأصول، وتضمن الامتثال. وفي المنشأة الحديثة تتوزع على أربعة أدوار: شريك أعمال يشارك في القرار، ومتخصص في العمليات والمراكز المشتركة، وخبير في التحليل والبيانات، وحارس للرقابة والامتثال. والتحول الرقمي يزيد وزن شريك الأعمال والخبير ويقلل العمل اليدوي المتكرر."
+    },
+    {
+     "type": "h",
+     "t": "ب) التقنية في عالم رقمي (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "السحابة تحول النظم من أصول مملوكة إلى خدمة مستمرة، والأتمتة (RPA) تنفذ المهام المتكررة بقواعد، والذكاء الاصطناعي يتعرف على الأنماط ويتوقع، وسلسلة الكتل تسجل المعاملات في سجل غير قابل للتعديل، وتحليلات البيانات تربط المصادر. وكل تقنية لها تكلفة ومخاطر: الاعتماد على مزود واحد، جودة البيانات، وأمن الوصول."
+    },
+    {
+     "type": "h",
+     "t": "ج) البيانات والمعلومات في عالم رقمي (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "البيانات الخام لا تصبح معلومة إلا بمعالجة، والمعلومة لا تصبح معرفة إلا بسياق. وجودة البيانات تُقاس بالاكتمال والدقة والتوقيت والاتساق، وأي خلل في أحدها ينتقل إلى كل تقرير بعدها. وحوكمة البيانات تحدد من يملك ومن يعدل ومن يطلع، وأمن البيانات يحميها من الاختراق والتسريب."
+    },
+    {
+     "type": "h",
+     "t": "د) شكل وبنية وظيفة التمويل (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "البنية تتبع الاستراتيجية: مركز مشترك للعمليات المتكررة، ومراكز خبرة للتحليل والتخطيط، وشركاء أعمال داخل الوحدات. والاختيار بين المركزية واللامركزية مفاضلة بين الكفاءة والاستجابة: المركزية أرخص وأكثر اتساقًا، واللامركزية أقرب للسوق وأسرع. والأتمتة تغيّر توزيع المهام وتستلزم مهارات جديدة ومسارًا وظيفيًا مختلفًا."
+    },
+    {
+     "type": "h",
+     "t": "هـ) تفاعل التمويل مع المنشأة (٢٠٪)"
+    },
+    {
+     "type": "p",
+     "t": "التمويل يتعامل مع التشغيل والمبيعات والمشتريات والموارد البشرية والقانونية، ويحتاج لغة مشتركة مع كل منها: مؤشرات تشغيلية للمبيعات، وتكلفة الوحدة للتشغيل، وشروط الدفع للمشتريات. والتعارض طبيعي (المبيعات تريد مبيعات أكثر والتمويل يريد تحصيلًا أسرع)، وحله ببيانات مشتركة وقرار موثق لا بسلطة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Role of the finance function (20%)"
+    },
+    {
+     "type": "p",
+     "t": "The finance function produces information for decisions, reporting and control, protects assets and ensures compliance. In a modern organisation it splits into four roles: a business partner in decisions, a specialist in operations and shared services, an expert in analysis and data, and a guardian of control and compliance. Digital transformation raises the weight of the partner and the analyst while cutting repetitive manual work."
+    },
+    {
+     "type": "h",
+     "t": "B) Technology in a digital world (20%)"
+    },
+    {
+     "type": "p",
+     "t": "The cloud turns systems from owned assets into a continuing service, robotic process automation executes repetitive tasks by rules, artificial intelligence recognises patterns and predicts, blockchain records transactions in a tamper-evident ledger, and data analytics joins sources. Each technology carries cost and risk: dependence on one vendor, data quality and access security."
+    },
+    {
+     "type": "h",
+     "t": "C) Data and information in a digital world (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Raw data becomes information only through processing, and information becomes knowledge only with context. Data quality is measured by completeness, accuracy, timeliness and consistency, and a defect in any one travels into every report after it. Data governance defines who owns, who edits and who may see, and data security protects it from breach and leakage."
+    },
+    {
+     "type": "h",
+     "t": "D) Shape and structure of the finance function (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Structure follows strategy: a shared service centre for repetitive operations, centres of expertise for analysis and planning, and business partners inside the units. The choice between centralisation and decentralisation trades efficiency for responsiveness: central is cheaper and more consistent, decentralised is closer to the market and faster. Automation redistributes tasks and demands new skills and a different career path."
+    },
+    {
+     "type": "h",
+     "t": "E) Finance interacting with the organisation (20%)"
+    },
+    {
+     "type": "p",
+     "t": "Finance deals with operations, sales, purchasing, human resources and legal, and needs a shared language with each: operational indicators for sales, unit cost for operations, payment terms for purchasing. Conflict is natural, since sales wants more volume and finance wants faster collection, and it is resolved through shared data and documented decisions rather than authority."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، E1 هي الفرق بين محاسب يسجل ومحلل يقرر. مثال عملي: أتمتة تسجيل الفواتير لا تُلغي وظيفة، لكنها تنقل الوقت من الإدخال إلى المطابقة والتحليل، فتصبح المهارة المطلوبة فهم العملية لا سرعة الكتابة."
+    },
+    {
+     "type": "p",
+     "t": "والجانب الثاني: كل تقنية تضيف مخاطرة. السحابة تعني اعتمادًا على مزود، والذكاء الاصطناعي يعني قرارًا مبنيًا على نموذج قد يخطئ، والبيانات الكبيرة تعني مخاطرة خصوصية. والامتحان يسأل عن المخاطرة بقدر ما يسأل عن الفائدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice E1 is the difference between an accountant who records and an analyst who decides. Automation of invoice entry does not remove a job, it moves time from keying to matching and analysis, so the skill demanded becomes understanding the process rather than typing speed."
+    },
+    {
+     "type": "p",
+     "t": "The second point: every technology adds risk. The cloud means vendor dependence, AI means a decision resting on a model that can be wrong, and big data means privacy exposure. The exam asks about the risk as much as the benefit."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال رقمي لجدوى أتمتة: قسم يعالج ٦٬٠٠٠ فاتورة شهريًا، كل فاتورة تستهلك ٦ دقائق إدخال ويدوي بمتوسط تكلفة ٢٥ للساعة، ونسبة خطأ ٤٪ تكلف تصحيحها ١٢ لكل فاتورة خاطئة."
+    },
+    {
+     "type": "calc",
+     "title": "قبل الأتمتة",
+     "lines": [
+      [
+       "ساعات الإدخال = ٦٬٠٠٠ × ٦ ÷ ٦٠",
+       "٦٠٠ ساعة"
+      ],
+      [
+       "تكلفة الإدخال = ٦٠٠ × ٢٥",
+       "١٥٬٠٠٠ شهريًا"
+      ],
+      [
+       "فواتير خاطئة = ٦٬٠٠٠ × ٤٪",
+       "٢٤٠ فاتورة"
+      ],
+      [
+       "تكلفة التصحيح = ٢٤٠ × ١٢",
+       "٢٬٨٨٠"
+      ],
+      [
+       "الإجمالي",
+       "١٧٬٨٨٠ شهريًا"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "بعد الأتمتة (٧٠٪ من الفواتير آلية)",
+     "lines": [
+      [
+       "فواتير يدوية = ٣٠٪ × ٦٬٠٠٠",
+       "١٬٨٠٠ فاتورة"
+      ],
+      [
+       "ساعات = ١٬٨٠٠ × ٦ ÷ ٦٠",
+       "١٨٠ ساعة"
+      ],
+      [
+       "تكلفة الإدخال = ١٨٠ × ٢٥",
+       "٤٬٥٠٠"
+      ],
+      [
+       "نسبة الخطأ تنخفض إلى ١٪ على الكل",
+       "٦٠ فاتورة × ١٢ = ٧٢٠"
+      ],
+      [
+       "تكلفة التشغيل الشهرية للنظام",
+       "٢٬٥٠٠"
+      ],
+      [
+       "الإجمالي",
+       "٧٬٧٢٠ شهريًا"
+      ],
+      [
+       "الوفر الشهري = ١٧٬٨٨٠ − ٧٬٧٢٠",
+       "١٠٬١٦٠ (٥٧٪)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الوفر واضح، لكن القرار لا يقف عند الوفر: يجب إضافة تكلفة التنفيذ والتدريب وتكلفة مخاطرة الاعتماد على نظام واحد، وحساب فترة الاسترداد. ولو كانت تكلفة التنفيذ ١٢٠٬٠٠٠ فالاسترداد نحو ١٢ شهرًا — وهذا هو الرقم الذي يُعرض على الإدارة لا نسبة الوفر وحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A numeric case for automation: a department processes 6,000 invoices a month, each taking 6 minutes of manual entry at a cost of 25 an hour, with a 4% error rate costing 12 per wrong invoice to correct."
+    },
+    {
+     "type": "calc",
+     "title": "Before automation",
+     "lines": [
+      [
+       "Entry hours = 6,000 x 6 / 60",
+       "600 hours"
+      ],
+      [
+       "Entry cost = 600 x 25",
+       "15,000 a month"
+      ],
+      [
+       "Wrong invoices = 6,000 x 4%",
+       "240 invoices"
+      ],
+      [
+       "Correction cost = 240 x 12",
+       "2,880"
+      ],
+      [
+       "Total",
+       "17,880 a month"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "After automation (70% of invoices automated)",
+     "lines": [
+      [
+       "Manual invoices = 30% x 6,000",
+       "1,800 invoices"
+      ],
+      [
+       "Hours = 1,800 x 6 / 60",
+       "180 hours"
+      ],
+      [
+       "Entry cost = 180 x 25",
+       "4,500"
+      ],
+      [
+       "Error rate falls to 1% overall",
+       "60 invoices x 12 = 720"
+      ],
+      [
+       "Monthly system running cost",
+       "2,500"
+      ],
+      [
+       "Total",
+       "7,720 a month"
+      ],
+      [
+       "Monthly saving = 17,880 - 7,720",
+       "10,160 (57%)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: the saving is clear, but the decision does not stop there: implementation and training cost and the risk of depending on one system must be added, and the payback period computed. With a 120,000 implementation cost the payback is about 12 months, and that is the number presented to management rather than the saving percentage alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأوزان الخمسة في E1 متساوية (٢٠٪ لكل بند) فلا تُغفل بندًا.",
+      "وظيفة التمويل الحديثة أربعة أدوار: شريك أعمال، متخصص عمليات، خبير تحليل، وحارس رقابة.",
+      "جودة البيانات: اكتمال ودقة وتوقيت واتساق؛ أي خلل ينتقل لكل تقرير بعدها.",
+      "المركزية أرخص وأكثر اتساقًا، واللامركزية أقرب للسوق وأسرع.",
+      "كل تقنية تضيف مخاطرة: اعتماد على مزود، جودة بيانات، أمن وصول، خصوصية.",
+      "خطأ شائع: اعتبار الأتمتة إلغاءً للوظائف بدل إعادة توزيع للمهام.",
+      "خطأ شائع: حساب الوفر بلا تكلفة تنفيذ وتدريب ومخاطرة.",
+      "خطأ شائع: الثقة في مخرجات النظام بلا ضوابط تحقق."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The five E1 areas are equally weighted at 20% each, so none can be skipped.",
+      "The modern finance function has four roles: business partner, operations specialist, analyst and control guardian.",
+      "Data quality means completeness, accuracy, timeliness and consistency; a defect travels into every later report.",
+      "Centralisation is cheaper and more consistent, decentralisation is closer to the market and faster.",
+      "Every technology adds risk: vendor dependence, data quality, access security, privacy.",
+      "Common error: treating automation as removing jobs rather than redistributing tasks.",
+      "Common error: computing the saving without implementation, training and risk cost.",
+      "Common error: trusting system output with no verification controls."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "E1 تربط التقنية بالغرض: دور وظيفة التمويل، والتقنية المستخدمة، وجودة البيانات، وهيكل الوظيفة، وتفاعلها مع المنشأة. والقاعدة الجامعة: التقنية تُغيَّر من أجل قرار أفضل، لا من أجل التقنية نفسها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "E1 links technology to purpose: the role of finance, the technology it uses, data quality, the shape of the function and its interaction with the organisation. The governing rule: technology is changed for a better decision, not for its own sake."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "تكلفة العملية",
+       "الوقت × التكلفة للساعة",
+       "تكلفة النشاط"
+      ],
+      [
+       "نسبة الخطأ",
+       "الأخطاء ÷ المعاملات",
+       "جودة العملية"
+      ],
+      [
+       "الوفر",
+       "التكلفة قبل − التكلفة بعد",
+       "جدوى الأتمتة"
+      ],
+      [
+       "فترة الاسترداد",
+       "تكلفة التنفيذ ÷ الوفر السنوي",
+       "قرار الاستثمار"
+      ],
+      [
+       "جودة البيانات",
+       "اكتمال + دقة + توقيت + اتساق",
+       "تقييم المصدر"
+      ]
+     ],
+     "title": "معادلات E1"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Process cost",
+       "Time x hourly cost",
+       "Activity cost"
+      ],
+      [
+       "Error rate",
+       "Errors / transactions",
+       "Process quality"
+      ],
+      [
+       "Saving",
+       "Cost before - cost after",
+       "Automation case"
+      ],
+      [
+       "Payback",
+       "Implementation cost / annual saving",
+       "Investment decision"
+      ],
+      [
+       "Data quality",
+       "Completeness + accuracy + timeliness + consistency",
+       "Source assessment"
+      ]
+     ],
+     "title": "E1 equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "E1 — إدارة التمويل في عالم رقمي",
+  "sub": "أول مادة في مستوى Operational: دور وظيفة التمويل ٢٠٪، التقنية ٢٠٪، البيانات والمعلومات ٢٠٪، الهيكل ٢٠٪، والتفاعل مع المنشأة ٢٠٪ — بجدوى أتمتة محلولة بالأرقام.",
+  "tree": [
+   {
+    "t": "دور التمويل",
+    "kids": [
+     "الأدوار الأربعة",
+     "شريك الأعمال",
+     "حارس الرقابة"
+    ]
+   },
+   {
+    "t": "التقنية",
+    "kids": [
+     "السحابة",
+     "الأتمتة",
+     "الذكاء الاصطناعي",
+     "سلسلة الكتل"
+    ]
+   },
+   {
+    "t": "البيانات",
+    "kids": [
+     "الجودة",
+     "الحوكمة",
+     "الأمن"
+    ]
+   },
+   {
+    "t": "الهيكل",
+    "kids": [
+     "المركز المشترك",
+     "مراكز الخبرة",
+     "مركزية ولامركزية"
+    ]
+   },
+   {
+    "t": "التفاعل",
+    "kids": [
+     "التشغيل",
+     "المبيعات",
+     "المشتريات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الأدوار الأربعة لوظيفة التمويل الحديثة تشمل:",
+    "opts": [
+     "شريك أعمال وخبير تحليل",
+     "البيع والتسويق",
+     "الإنتاج والصيانة",
+     "الموارد البشرية فقط"
+    ],
+    "a": 0,
+    "why": "الأدوار: شريك أعمال، عمليات، تحليل، رقابة.",
+    "whyopt": [
+     "صحيح.",
+     "ليست أدوار تمويل.",
+     "ليست أدوار تمويل.",
+     "جزء من التفاعل لا الدور."
+    ]
+   },
+   {
+    "q": "جودة البيانات تُقاس بـ:",
+    "opts": [
+     "حجم البيانات",
+     "الاكتمال والدقة والتوقيت والاتساق",
+     "عدد الجداول",
+     "سرعة الإنترنت"
+    ],
+    "a": 1,
+    "why": "هذه الأبعاد الأربعة.",
+    "whyopt": [
+     "الحجم ليس جودة.",
+     "صحيح.",
+     "ليس معيارًا.",
+     "ليس معيارًا."
+    ]
+   },
+   {
+    "q": "أي مخاطرة ترتبط بالسحابة؟",
+    "opts": [
+     "انخفاض التكلفة",
+     "الاعتماد على مزود واحد",
+     "زيادة الموظفين",
+     "إلغاء الرقابة"
+    ],
+    "a": 1,
+    "why": "الاعتماد على مزود مخاطرة أساسية.",
+    "whyopt": [
+     "ميزة لا مخاطرة.",
+     "صحيح.",
+     "غير صحيح.",
+     "الرقابة تبقى مسؤولية المنشأة."
+    ]
+   },
+   {
+    "q": "A الأتمتة (RPA) مناسبة لـ:",
+    "opts": [
+     "القرارات الاستراتيجية",
+     "المهام المتكررة القائمة على قواعد",
+     "التفاوض مع العملاء",
+     "تقييم المخاطر"
+    ],
+    "a": 1,
+    "why": "الأتمتة للمهام المتكررة ذات القواعد.",
+    "whyopt": [
+     "ليست للاستراتيجية.",
+     "صحيح.",
+     "تحتاج حكمًا بشريًا.",
+     "تحتاج حكمًا."
+    ]
+   },
+   {
+    "q": "المركزية في وظيفة التمويل تعني:",
+    "opts": [
+     "استجابة أسرع للسوق",
+     "كفاءة واتساق أعلى",
+     "تكلفة أعلى دائمًا",
+     "فقدان الرقابة"
+    ],
+    "a": 1,
+    "why": "المركزية توحّد الإجراء وتخفض التكلفة.",
+    "whyopt": [
+     "هذا حال اللامركزية.",
+     "صحيح.",
+     "العكس عادة.",
+     "الرقابة تقوى."
+    ]
+   },
+   {
+    "q": "البيانات الخام تصبح معلومة بـ:",
+    "opts": [
+     "التخزين",
+     "المعالجة والسياق",
+     "الحذف",
+     "النسخ الاحتياطي"
+    ],
+    "a": 1,
+    "why": "المعالجة تحولها لمعلومة، والسياق لمعرفة.",
+    "whyopt": [
+     "التخزين وحده لا يكفي.",
+     "صحيح.",
+     "لا علاقة.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "أي دور يشارك في قرارات الأعمال اليومية؟",
+    "opts": [
+     "حارس الرقابة",
+     "شريك الأعمال",
+     "المتخصص العملياتي",
+     "المراجع الخارجي"
+    ],
+    "a": 1,
+    "why": "شريك الأعمال داخل الوحدة ويشارك القرار.",
+    "whyopt": [
+     "دوره الرقابة.",
+     "صحيح.",
+     "دوره تنفيذ العمليات.",
+     "خارج المنشأة."
+    ]
+   },
+   {
+    "q": "حساب الوفر من الأتمتة يجب أن يشمل:",
+    "opts": [
+     "الوفر فقط",
+     "تكلفة التنفيذ والتدريب والمخاطرة",
+     "عدد الموظفين",
+     "اسم المزود"
+    ],
+    "a": 1,
+    "why": "الجدوى تحتاج التكلفة الكاملة وفترة الاسترداد.",
+    "whyopt": [
+     "ناقص.",
+     "صحيح.",
+     "ليس تكلفة.",
+     "غير مهم للجدوى."
+    ]
+   },
+   {
+    "q": "الذكاء الاصطناعي في التمويل يضيف مخاطرة:",
+    "opts": [
+     "لا مخاطرة",
+     "قرار مبني على نموذج قد يخطئ",
+     "زيادة الورق",
+     "إلغاء البيانات"
+    ],
+    "a": 1,
+    "why": "النموذج تقديري ويحتاج تحققًا وضوابط.",
+    "whyopt": [
+     "غير صحيح.",
+     "صحيح.",
+     "غير صحيح.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "حوكمة البيانات تحدد:",
+    "opts": [
+     "من يملك البيانات ومن يعدلها ومن يطلع عليها",
+     "سعر البيانات",
+     "عدد الخوادم",
+     "لون التقارير"
+    ],
+    "a": 0,
+    "why": "الحوكمة صلاحيات الملكية والتعديل والوصول.",
+    "whyopt": [
+     "صحيح.",
+     "ليست حوكمة.",
+     "ليست حوكمة.",
+     "ليست حوكمة."
+    ]
+   },
+   {
+    "q": "التعارض بين المبيعات والتمويل يُحل بـ:",
+    "opts": [
+     "السلطة",
+     "بيانات مشتركة وقرار موثق",
+     "تجاهل أحد الطرفين",
+     "تأجيل القرار"
+    ],
+    "a": 1,
+    "why": "البيانات المشتركة تحول التعارض إلى مفاضلة واضحة.",
+    "whyopt": [
+     "لا تحل جوهريًا.",
+     "صحيح.",
+     "يزيد المشكلة.",
+     "ليس حلًا."
+    ]
+   },
+   {
+    "q": "أي مما يلي ليس من مخاطر التقنية؟",
+    "opts": [
+     "اختراق البيانات",
+     "جودة البيانات",
+     "الاعتماد على مزود",
+     "زيادة الشفافية"
+    ],
+    "a": 3,
+    "why": "الشفافية نتيجة إيجابية لا مخاطرة.",
+    "whyopt": [
+     "مخاطرة أمنية.",
+     "مخاطرة تشغيلية.",
+     "مخاطرة تعاقدية.",
+     "صحيح: ليست مخاطرة."
+    ]
+   },
+   {
+    "q": "فترة الاسترداد = ١٢٠٬٠٠٠ ÷ ١٠٬١٦٠ شهريًا. النتيجة:",
+    "opts": [
+     "نحو ١٢ شهرًا",
+     "نحو ٦ أشهر",
+     "نحو ٢٤ شهرًا",
+     "نحو ٣ أشهر"
+    ],
+    "a": 0,
+    "why": "١٢٠٬٠٠٠ ÷ ١٠٬١٦٠ ≈ ١١٫٨ شهرًا.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "التحول الرقمي يزيد وزن:",
+    "opts": [
+     "إدخال البيانات",
+     "التحليل والشراكة في القرار",
+     "الأرشفة الورقية",
+     "العمل اليدوي"
+    ],
+    "a": 1,
+    "why": "الأتمتة تسحب العمل المتكرر وتترك التحليل والقرار.",
+    "whyopt": [
+     "يقل وزنه.",
+     "صحيح.",
+     "يقل.",
+     "يقل."
+    ]
+   },
+   {
+    "q": "أي عبارة تصف E1 بدقة؟",
+    "opts": [
+     "مادة عن برمجة النظم",
+     "مادة عن وظيفة التمويل وتقنيتها وبياناتها وهيكلها",
+     "مادة عن الضرائب",
+     "مادة عن المراجعة الخارجية"
+    ],
+    "a": 1,
+    "why": "E1 تربط الوظيفة بالتقنية والبيانات والهيكل والتفاعل.",
+    "whyopt": [
+     "ليست برمجة.",
+     "صحيح.",
+     "ليست ضرائب.",
+     "ليست مراجعة."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح كيف يغيّر التحول الرقمي أدوار وظيفة التمويل.",
+    "a": [
+     "العمل المتكرر (إدخال ومطابقة أولية) ينتقل إلى الأتمتة، فيتحول وقت الفريق إلى التحليل والمراجعة والقرار.",
+     "ويزيد وزن شريك الأعمال والخبير التحليلي، ويقل وزن العمل اليدوي، فتتغير المهارات المطلوبة إلى فهم العملية والبيانات.",
+     "وتبقى مسؤولية الرقابة والأمن والحوكمة على المنشأة، ولا تنتقل إلى المزود أو النظام."
+    ]
+   },
+   {
+    "q": "كيف تُبنى جدوى قرار أتمتة في وظيفة التمويل؟",
+    "a": [
+     "تُقاس التكلفة الحالية بالوقت × التكلفة للساعة + تكلفة الأخطاء والتصحيح.",
+     "ثم التكلفة بعد الأتمتة: نسبة المعاملات الآلية، والوقت المتبقي، ونسبة الخطأ الجديدة، وتكلفة تشغيل النظام.",
+     "ثم تُضاف تكلفة التنفيذ والتدريب والمخاطرة، ويُحسب الوفر السنوي وفترة الاسترداد، ويُعرض القرار بالأرقام لا بالنسبة وحدها."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "E1 — Managing Finance in a Digital World",
+  "sub": "The first Operational subject: the finance role 20%, technology 20%, data and information 20%, structure 20% and interaction with the organisation 20%, with a worked automation case.",
+  "tree": [
+   {
+    "t": "Finance role",
+    "kids": [
+     "Four roles",
+     "Business partner",
+     "Control guardian"
+    ]
+   },
+   {
+    "t": "Technology",
+    "kids": [
+     "Cloud",
+     "Automation",
+     "AI",
+     "Blockchain"
+    ]
+   },
+   {
+    "t": "Data",
+    "kids": [
+     "Quality",
+     "Governance",
+     "Security"
+    ]
+   },
+   {
+    "t": "Structure",
+    "kids": [
+     "Shared services",
+     "Centres of expertise",
+     "Central and decentral"
+    ]
+   },
+   {
+    "t": "Interaction",
+    "kids": [
+     "Operations",
+     "Sales",
+     "Purchasing"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The four modern finance roles include:",
+    "opts": [
+     "Business partner and analyst",
+     "Sales and marketing",
+     "Production and maintenance",
+     "Human resources only"
+    ],
+    "a": 0,
+    "why": "The roles are partner, operations, analysis and control.",
+    "whyopt": [
+     "Correct.",
+     "Not finance roles.",
+     "Not finance roles.",
+     "Part of interaction, not a role."
+    ]
+   },
+   {
+    "q": "Data quality is measured by:",
+    "opts": [
+     "Data volume",
+     "Completeness, accuracy, timeliness and consistency",
+     "Number of tables",
+     "Internet speed"
+    ],
+    "a": 1,
+    "why": "These four dimensions.",
+    "whyopt": [
+     "Volume is not quality.",
+     "Correct.",
+     "Not a test.",
+     "Not a test."
+    ]
+   },
+   {
+    "q": "Which risk attaches to the cloud?",
+    "opts": [
+     "Lower cost",
+     "Dependence on a single vendor",
+     "More staff",
+     "Abolished control"
+    ],
+    "a": 1,
+    "why": "Vendor dependence is the core risk.",
+    "whyopt": [
+     "A benefit, not a risk.",
+     "Correct.",
+     "Untrue.",
+     "Control stays the organisation duty."
+    ]
+   },
+   {
+    "q": "Robotic process automation suits:",
+    "opts": [
+     "Strategic decisions",
+     "Repetitive rule-based tasks",
+     "Customer negotiation",
+     "Risk assessment"
+    ],
+    "a": 1,
+    "why": "Automation fits repetitive rule-based work.",
+    "whyopt": [
+     "Not strategy.",
+     "Correct.",
+     "Needs human judgement.",
+     "Needs judgement."
+    ]
+   },
+   {
+    "q": "Centralisation in finance means:",
+    "opts": [
+     "Faster market response",
+     "Higher efficiency and consistency",
+     "Always higher cost",
+     "Loss of control"
+    ],
+    "a": 1,
+    "why": "Centralisation standardises process and cuts cost.",
+    "whyopt": [
+     "That is decentralisation.",
+     "Correct.",
+     "Usually the reverse.",
+     "Control strengthens."
+    ]
+   },
+   {
+    "q": "Raw data becomes information through:",
+    "opts": [
+     "Storage",
+     "Processing and context",
+     "Deletion",
+     "Backup"
+    ],
+    "a": 1,
+    "why": "Processing makes information, context makes knowledge.",
+    "whyopt": [
+     "Storage alone is not enough.",
+     "Correct.",
+     "Unrelated.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "Which role takes part in daily business decisions?",
+    "opts": [
+     "Control guardian",
+     "Business partner",
+     "Operations specialist",
+     "External auditor"
+    ],
+    "a": 1,
+    "why": "The partner sits inside the unit and shares decisions.",
+    "whyopt": [
+     "Its role is control.",
+     "Correct.",
+     "Its role is execution.",
+     "Outside the organisation."
+    ]
+   },
+   {
+    "q": "The saving from automation must include:",
+    "opts": [
+     "The saving only",
+     "Implementation, training and risk cost",
+     "Headcount",
+     "The vendor name"
+    ],
+    "a": 1,
+    "why": "The case needs full cost and payback.",
+    "whyopt": [
+     "Incomplete.",
+     "Correct.",
+     "Not a cost.",
+     "Irrelevant to the case."
+    ]
+   },
+   {
+    "q": "AI in finance adds the risk of:",
+    "opts": [
+     "No risk",
+     "A decision resting on a model that can err",
+     "More paper",
+     "Data deletion"
+    ],
+    "a": 1,
+    "why": "The model is an estimate and needs validation and controls.",
+    "whyopt": [
+     "Untrue.",
+     "Correct.",
+     "Untrue.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Data governance defines:",
+    "opts": [
+     "Who owns, edits and may see the data",
+     "The data price",
+     "The number of servers",
+     "The report colour"
+    ],
+    "a": 0,
+    "why": "Governance is ownership, editing and access rights.",
+    "whyopt": [
+     "Correct.",
+     "Not governance.",
+     "Not governance.",
+     "Not governance."
+    ]
+   },
+   {
+    "q": "Conflict between sales and finance is resolved by:",
+    "opts": [
+     "Authority",
+     "Shared data and a documented decision",
+     "Ignoring one side",
+     "Postponing"
+    ],
+    "a": 1,
+    "why": "Shared data turns the conflict into a clear trade-off.",
+    "whyopt": [
+     "Does not resolve it.",
+     "Correct.",
+     "Worsens it.",
+     "Not a resolution."
+    ]
+   },
+   {
+    "q": "Which is not a technology risk?",
+    "opts": [
+     "Data breach",
+     "Data quality",
+     "Vendor dependence",
+     "Greater transparency"
+    ],
+    "a": 3,
+    "why": "Transparency is a benefit, not a risk.",
+    "whyopt": [
+     "A security risk.",
+     "An operational risk.",
+     "A contractual risk.",
+     "Correct: not a risk."
+    ]
+   },
+   {
+    "q": "Payback = 120,000 / 10,160 a month. The result is:",
+    "opts": [
+     "About 12 months",
+     "About 6 months",
+     "About 24 months",
+     "About 3 months"
+    ],
+    "a": 0,
+    "why": "120,000 / 10,160 is about 11.8 months.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Digital transformation increases the weight of:",
+    "opts": [
+     "Data entry",
+     "Analysis and decision partnership",
+     "Paper archiving",
+     "Manual work"
+    ],
+    "a": 1,
+    "why": "Automation removes repetitive work and leaves analysis and decisions.",
+    "whyopt": [
+     "Its weight falls.",
+     "Correct.",
+     "Falls.",
+     "Falls."
+    ]
+   },
+   {
+    "q": "Which describes E1 best?",
+    "opts": [
+     "A subject on system programming",
+     "A subject on the finance function, its technology, data and structure",
+     "A subject on tax",
+     "A subject on external audit"
+    ],
+    "a": 1,
+    "why": "E1 links the function to technology, data, structure and interaction.",
+    "whyopt": [
+     "Not programming.",
+     "Correct.",
+     "Not tax.",
+     "Not audit."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain how digital transformation changes the roles of the finance function.",
+    "a": [
+     "Repetitive work such as entry and first-pass matching moves to automation, so team time shifts to analysis, review and decisions.",
+     "The business partner and analyst roles gain weight while manual work loses it, and the skills demanded move to process and data understanding.",
+     "Responsibility for control, security and governance stays with the organisation and does not pass to the vendor or the system."
+    ]
+   },
+   {
+    "q": "How is the case for an automation decision in finance built?",
+    "a": [
+     "Current cost is measured as time x hourly cost plus the cost of errors and their correction.",
+     "Then the post-automation cost: the share of automated transactions, remaining time, the new error rate and the system running cost.",
+     "Implementation, training and risk cost are added, annual saving and payback are computed, and the decision is presented in numbers rather than a percentage alone."
+    ]
+   }
+  ]
+ }
+}

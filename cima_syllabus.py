@@ -36,9 +36,16 @@ SUBJECTS = {
     ('أساسيات النظام القانوني وعقود العمل','General principles of the legal system, contract and employment law',15),
     ('إدارة الشركات','Company administration',10)]),
  'e1': ('operational','E1','إدارة التمويل في عالم رقمي','Managing Finance in a Digital World',
-   'امتحان موضوعي · ٩٠ دقيقة','Objective test, 90 minutes',[]),
+   'امتحان موضوعي · ٩٠ دقيقة','Objective test, 90 minutes',
+   [('دور وظيفة التمويل','Role of the finance function',20),('التقنية في عالم رقمي','Technology in a digital world',20),
+    ('البيانات والمعلومات في عالم رقمي','Data and information in a digital world',20),
+    ('شكل وبنية وظيفة التمويل','Shape and structure of the finance function',20),
+    ('تفاعل التمويل مع المنشأة','Finance interacting with the organisation',20)]),
  'p1': ('operational','P1','المحاسبة الإدارية','Management Accounting',
-   'امتحان موضوعي · ٩٠ دقيقة','Objective test, 90 minutes',[]),
+   'امتحان موضوعي · ٩٠ دقيقة','Objective test, 90 minutes',
+   [('إعداد معلومات التكلفة','Prepare costing information','١٢–١٨٪'),('إعداد معلومات الموازنة','Prepare budget information','١٧–٢٥٪'),
+    ('تحليل الأداء','Analyse performance','١٧–٢٥٪'),('تطبيق معايير التقارير والحوكمة والضرائب','Apply reporting standards, governance and tax principles','١٢–١٨٪'),
+    ('معلومات القرارات قصيرة الأجل','Support short-term decision making','١٧–٢٥٪'),('إدارة رأس المال العامل','Manage working capital','٧–١٣٪')]),
  'f1': ('operational','F1','التقارير المالية','Financial Reporting',
    'امتحان موضوعي · ٩٠ دقيقة','Objective test, 90 minutes',[]),
  'e2': ('management','E2','إدارة الأداء','Managing Performance',
@@ -75,7 +82,7 @@ def syllabus_html(slug):
     rows = ''
     if areas:
         rows = '<div class="tw"><table><thead><tr><th><span class="ar">منطقة المنهج</span><span class="en">Syllabus area</span></th><th><span class="ar">الوزن</span><span class="en">Weight</span></th></tr></thead><tbody>' + ''.join(
-            '<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td>%s٪</td></tr>' % (a, e, ar_num(w)) for a, e, w in areas) + '</tbody></table></div>'
+            '<tr><td><span class="ar">%s</span><span class="en">%s</span></td><td>%s</td></tr>' % (a, e, (w if isinstance(w,str) else ar_num(w)+'٪')) for a, e, w in areas) + '</tbody></table></div>'
     return ('<section class="sec" id="syl"><h2><span class="ar">المنهج الرسمي</span><span class="en">Official syllabus</span></h2>'
             '<p><span class="ar"><b>%s — %s</b> · %s · %s.</span><span class="en"><b>%s — %s</b> · %s · %s.</span></p>%s'
             '<p style="font-size:13.5px;color:#4a5b6c"><span class="ar">المصدر: AICPA &amp; CIMA — <a href="%s" target="_blank" rel="noopener">المنهج وblueprints الامتحانات</a> و<a href="%s" target="_blank" rel="noopener">صيغ الامتحانات</a>.</span>'
