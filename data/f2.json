@@ -948,6 +948,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تجميع قوائم الابن يتم عند:",
+    "opts": [
+     "السيطرة",
+     "ملكية ١٠٪",
+     "شراكة فقط",
+     "قرض"
+    ],
+    "a": 0,
+    "why": "السيطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الشهرة السلبية تنتج عندما:",
+    "opts": [
+     "المقابل أقل من صافي الأصول العادلة",
+     "المقابل أعلى",
+     "لا أصول",
+     "لا التزامات"
+    ],
+    "a": 0,
+    "why": "شراء بأقل من القيمة.",
+    "whyopt": [
+     "صحيح",
+     "هذه شهرة موجبة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة أيام المدينين تعني:",
+    "opts": [
+     "تحصيل أبطأ",
+     "تحصيل أسرع",
+     "لا تغيير",
+     "زيادة نقد"
+    ],
+    "a": 0,
+    "why": "تحصيل أبطأ.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن المخاطر المالية يشمل:",
+    "opts": [
+     "مخاطر السوق والائتمان والسيولة",
+     "المخزون فقط",
+     "الأجور",
+     "الفروع"
+    ],
+    "a": 0,
+    "why": "ثلاثة أنواع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "دين ٥٠ و حقوق ١٠٠ يعني رفعًا:",
+    "opts": [
+     "٥٠٪",
+     "١٠٠٪",
+     "٢٠٠٪",
+     "٣٣٪"
+    ],
+    "a": 0,
+    "why": "٥٠ ÷ ١٠٠.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1522,6 +1607,91 @@
     "whyopt": [
      "Correct",
      "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A subsidiary is consolidated on:",
+    "opts": [
+     "Control",
+     "A 10% holding",
+     "Partnership only",
+     "A loan"
+    ],
+    "a": 0,
+    "why": "Control.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Negative goodwill arises when:",
+    "opts": [
+     "Consideration is below the fair value of net assets",
+     "Consideration is higher",
+     "There are no assets",
+     "There are no liabilities"
+    ],
+    "a": 0,
+    "why": "A bargain purchase.",
+    "whyopt": [
+     "Correct",
+     "That is positive goodwill",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher receivable days mean:",
+    "opts": [
+     "Slower collection",
+     "Faster collection",
+     "No change",
+     "More cash"
+    ],
+    "a": 0,
+    "why": "Slower collection.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Financial risk disclosure covers:",
+    "opts": [
+     "Market, credit and liquidity risk",
+     "Inventory only",
+     "Wages",
+     "Branches"
+    ],
+    "a": 0,
+    "why": "Three risk types.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Debt of 50 and equity of 100 give gearing of:",
+    "opts": [
+     "50%",
+     "100%",
+     "200%",
+     "33%"
+    ],
+    "a": 0,
+    "why": "50 / 100.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
      "Wrong",
      "Wrong"
     ]

@@ -926,6 +926,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قيمة نهائية عالية جدًا قد تشير إلى:",
+    "opts": [
+     "افتراض نمو مبالغ فيه",
+     "دقة عالية",
+     "انخفاض المخاطرة",
+     "نقص البيانات"
+    ],
+    "a": 0,
+    "why": "نمو مبالغ فيه.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "السياسة المالية تُقاس بأثرها على:",
+    "opts": [
+     "القيمة وتكلفة رأس المال",
+     "الربح السنوي فقط",
+     "عدد المساهمين",
+     "حجم الشركة"
+    ],
+    "a": 0,
+    "why": "القيمة والتكلفة.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تحوط بغرض محدد موثق:",
+    "opts": [
+     "مقبول",
+     "ممنوع",
+     "مضاربة",
+     "خطأ"
+    ],
+    "a": 0,
+    "why": "مقبول.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم بعائد ١٥٪ وتكلفة ١٢٪ يعني:",
+    "opts": [
+     "خلق قيمة",
+     "استهلاك",
+     "تعادل",
+     "رفض"
+    ],
+    "a": 0,
+    "why": "فوق التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ ربح و٦ مليون قيمة يعني مضاعف:",
+    "opts": [
+     "١٢",
+     "١٠",
+     "٦",
+     "٢٠"
+    ],
+    "a": 0,
+    "why": "٦ ÷ ٠٫٥.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1499,6 +1584,91 @@
     ],
     "a": 0,
     "why": "200,000 x 1.05 / 0.04.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A very high terminal value may signal:",
+    "opts": [
+     "An overstated growth assumption",
+     "High accuracy",
+     "Low risk",
+     "Missing data"
+    ],
+    "a": 0,
+    "why": "Overstated growth.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Financial policy is judged by its effect on:",
+    "opts": [
+     "Value and the cost of capital",
+     "Annual profit only",
+     "Shareholder count",
+     "Company size"
+    ],
+    "a": 0,
+    "why": "Value and cost of capital.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A hedge with a documented purpose is:",
+    "opts": [
+     "Acceptable",
+     "Prohibited",
+     "Speculation",
+     "An error"
+    ],
+    "a": 0,
+    "why": "Acceptable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 15% return against a 12% cost means:",
+    "opts": [
+     "Value creation",
+     "Consumption",
+     "Break-even",
+     "Rejection"
+    ],
+    "a": 0,
+    "why": "Above the cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A profit of 500,000 on a value of 6 million implies a multiple of:",
+    "opts": [
+     "12",
+     "10",
+     "6",
+     "20"
+    ],
+    "a": 0,
+    "why": "6 / 0.5.",
     "whyopt": [
      "Correct",
      "Wrong",

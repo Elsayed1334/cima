@@ -1049,6 +1049,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "الاعتراف بالمصروف يكون وفق:",
+    "opts": [
+     "مبدأ المقابلة والاستحقاق",
+     "النقدية فقط",
+     "الشهر",
+     "التقدير"
+    ],
+    "a": 0,
+    "why": "مقابلة واستحقاق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة المخصص للديون المشكوك فيها:",
+    "opts": [
+     "تخفض الربح",
+     "ترفعه",
+     "لا أثر",
+     "تزيد النقد"
+    ],
+    "a": 0,
+    "why": "مصروف يخفض الربح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ضريبة القيمة المضافة على المشتريات تُعد:",
+    "opts": [
+     "أصلًا قابلًا للاسترداد",
+     "التزامًا",
+     "إيرادًا",
+     "مصروفًا دائمًا"
+    ],
+    "a": 0,
+    "why": "قابلة للاسترداد.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قائمة التدفقات تقسم إلى:",
+    "opts": [
+     "تشغيلية واستثمارية وتمويلية",
+     "ربح وخسارة",
+     "أصول والتزامات",
+     "مبيعات وتكاليف"
+    ],
+    "a": 0,
+    "why": "ثلاثة أقسام.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٥٠٠٬٠٠٠ وتكلفة مبيعات ٣٠٠٬٠٠٠، نسبة إجمالي الربح:",
+    "opts": [
+     "٤٠٪",
+     "٦٠٪",
+     "٣٠٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "٢٠٠٬٠٠٠ ÷ ٥٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه التكلفة",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1610,6 +1695,91 @@
     "whyopt": [
      "Correct",
      "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Expense recognition follows:",
+    "opts": [
+     "Matching and accrual",
+     "Cash only",
+     "The month",
+     "Estimate"
+    ],
+    "a": 0,
+    "why": "Matching and accrual.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Increasing the doubtful debt allowance:",
+    "opts": [
+     "Reduces profit",
+     "Raises it",
+     "No effect",
+     "Increases cash"
+    ],
+    "a": 0,
+    "why": "An expense lowers profit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Input VAT is:",
+    "opts": [
+     "A recoverable asset",
+     "A liability",
+     "Revenue",
+     "Always an expense"
+    ],
+    "a": 0,
+    "why": "Recoverable.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The cash flow statement is split into:",
+    "opts": [
+     "Operating, investing and financing",
+     "Profit and loss",
+     "Assets and liabilities",
+     "Sales and costs"
+    ],
+    "a": 0,
+    "why": "Three sections.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 500,000 with cost of sales of 300,000 give a gross margin of:",
+    "opts": [
+     "40%",
+     "60%",
+     "30%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "200,000 / 500,000.",
+    "whyopt": [
+     "Correct",
+     "That is the cost share",
      "Wrong",
      "Wrong"
     ]
