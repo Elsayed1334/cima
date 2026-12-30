@@ -1376,6 +1376,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في SCS، قرار الاستثمار في سوق جديد يحتاج:",
+    "opts": [
+     "حجم الطلب وقدرتنا والعائد",
+     "سعر السهم",
+     "عدد الفروع",
+     "اسم العلامة"
+    ],
+    "a": 0,
+    "why": "طلب وقدرة وعائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة تنافسية تُقلد بسرعة:",
+    "opts": [
+     "غير مستدامة",
+     "مستدامة",
+     "قوية",
+     "نادرة"
+    ],
+    "a": 0,
+    "why": "غير مستدامة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم عنصر في خطة تنفيذ استراتيجية:",
+    "opts": [
+     "مسؤول ووقت وموارد",
+     "شعار",
+     "عدد الشرائح",
+     "طول العرض"
+    ],
+    "a": 0,
+    "why": "مسؤول ووقت وموارد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تحوط بلا قياس فاعلية:",
+    "opts": [
+     "قد يزيد المخاطرة",
+     "يخفضها دائمًا",
+     "لا أثر",
+     "يخلق ربحًا"
+    ],
+    "a": 0,
+    "why": "قد يزيد المخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٢٪ خفض في التكلفة على ٥ ملايين يوفر:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "١٫٢ مليون"
+    ],
+    "a": 0,
+    "why": "١٢٪ × ٥ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2441,6 +2526,91 @@
     ],
     "a": 0,
     "why": "6% x 10 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the SCS investing in a new market needs:",
+    "opts": [
+     "Demand size, capability and return",
+     "Share price",
+     "Branch count",
+     "Brand name"
+    ],
+    "a": 0,
+    "why": "Demand, capability, return.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An advantage copied quickly is:",
+    "opts": [
+     "Not sustainable",
+     "Sustainable",
+     "Strong",
+     "Rare"
+    ],
+    "a": 0,
+    "why": "Not sustainable.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key element of a strategy implementation plan is:",
+    "opts": [
+     "Owner, timing and resources",
+     "A slogan",
+     "Slide count",
+     "Presentation length"
+    ],
+    "a": 0,
+    "why": "Owner, timing, resources.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A hedge with no effectiveness measure:",
+    "opts": [
+     "May increase risk",
+     "Always reduces it",
+     "No effect",
+     "Creates profit"
+    ],
+    "a": 0,
+    "why": "May increase risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 12% cost cut on 5 million saves:",
+    "opts": [
+     "600,000",
+     "300,000",
+     "120,000",
+     "1.2 million"
+    ],
+    "a": 0,
+    "why": "12% x 5 million.",
     "whyopt": [
      "Correct",
      "Wrong",

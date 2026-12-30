@@ -1417,6 +1417,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في OCS، قرار الاستثمار في التدريب يُبرر بـ:",
+    "opts": [
+     "تحسن مؤشر الأداء",
+     "عدد الأيام",
+     "رأي المدرب",
+     "السعر"
+    ],
+    "a": 0,
+    "why": "تحسن المؤشر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "خفض تكلفة المواد ١٠٪ على ٤٠٠٬٠٠٠ يوفر:",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠٪ × ٤٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أفضل دليل في OCS:",
+    "opts": [
+     "رقم من الحالة بمصدره",
+     "رأي عام",
+     "مثال خارجي",
+     "تعريف"
+    ],
+    "a": 0,
+    "why": "رقم من الحالة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تخفيض الطاقة الإنتاجية يحتاج:",
+    "opts": [
+     "أثر على التكلفة والخدمة",
+     "لا تحليل",
+     "رأي المورد",
+     "سعر البيع"
+    ],
+    "a": 0,
+    "why": "تكلفة وخدمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٦٠٠٬٠٠٠ تكلفة و١٥٠٬٠٠٠ توفير، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٢ سنوات"
+    ],
+    "a": 0,
+    "why": "٦٠٠ ÷ ١٥٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2489,6 +2574,91 @@
     ],
     "a": 0,
     "why": "240 / 80.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the OCS a training investment is justified by:",
+    "opts": [
+     "An improved performance measure",
+     "Day count",
+     "The trainer view",
+     "Price"
+    ],
+    "a": 0,
+    "why": "Improved measure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 10% material cost cut on 400,000 saves:",
+    "opts": [
+     "40,000",
+     "20,000",
+     "80,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "10% x 400,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The best evidence in the OCS is:",
+    "opts": [
+     "A number from the case with its source",
+     "General opinion",
+     "An outside example",
+     "A definition"
+    ],
+    "a": 0,
+    "why": "A case number.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cutting capacity needs:",
+    "opts": [
+     "The effect on cost and service",
+     "No analysis",
+     "Supplier view",
+     "Selling price"
+    ],
+    "a": 0,
+    "why": "Cost and service effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 600,000 cost with a 150,000 annual saving has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "600 / 150.",
     "whyopt": [
      "Correct",
      "Wrong",

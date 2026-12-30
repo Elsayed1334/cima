@@ -1384,6 +1384,91 @@
      "هذه الثابتة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في MCS، قرار تعيين مدير يحتاج:",
+    "opts": [
+     "أدلة كفاءة وتكلفة",
+     "الأقدمية",
+     "الصداقة",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "كفاءة وتكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة تكلفة الطاقة ١٥٪ مع ثبات السعر تخفض:",
+    "opts": [
+     "الهامش",
+     "الإيراد",
+     "المخزون",
+     "الجودة"
+    ],
+    "a": 0,
+    "why": "الهامش.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار بيع وحدة خاسرة يحتاج:",
+    "opts": [
+     "قيمة البيع مقابل التدفق المستقبلي",
+     "الخسارة المحاسبية",
+     "عدد الموظفين",
+     "عمر الوحدة"
+    ],
+    "a": 0,
+    "why": "قيمة مقابل تدفق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر خدمة العميل يجب أن يقيس:",
+    "opts": [
+     "الالتزام بالوعد",
+     "عدد الموظفين",
+     "حجم المكتب",
+     "عدد الأجهزة"
+    ],
+    "a": 0,
+    "why": "الالتزام بالوعد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٥٪ من ٦٠٠٬٠٠٠ مبيعات مساهمة وثابتة ٧٠٬٠٠٠، الربح:",
+    "opts": [
+     "٢٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "٧٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠ − ٧٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2453,6 +2538,91 @@
      "Correct",
      "Wrong",
      "That is fixed cost",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the MCS appointing a manager needs:",
+    "opts": [
+     "Evidence of competence and cost",
+     "Seniority",
+     "Friendship",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Competence and cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 15% energy cost rise with a fixed price lowers:",
+    "opts": [
+     "The margin",
+     "Revenue",
+     "Inventory",
+     "Quality"
+    ],
+    "a": 0,
+    "why": "Margin.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Selling a loss-making unit needs:",
+    "opts": [
+     "Sale value against future cash flow",
+     "The accounting loss",
+     "Headcount",
+     "Unit age"
+    ],
+    "a": 0,
+    "why": "Value against flow.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A customer service measure should capture:",
+    "opts": [
+     "Keeping the promise",
+     "Headcount",
+     "Office size",
+     "Device count"
+    ],
+    "a": 0,
+    "why": "Promise kept.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 15% contribution on 600,000 of sales and fixed costs of 70,000 give profit of:",
+    "opts": [
+     "20,000",
+     "90,000",
+     "70,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "90 - 70.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
      "Wrong"
     ]
    }
