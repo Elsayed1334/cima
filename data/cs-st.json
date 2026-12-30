@@ -1,0 +1,567 @@
+{
+ "slug": "cs-st",
+ "crumb_ar": "إتقان CIMA · Strategic · Case Study",
+ "crumb_en": "Itqan CIMA · Strategic · Case Study",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الـStrategic Case Study هو آخر امتحان، ويؤدي إلى CGMA بعد استكمال متطلبات الخبرة العملية. ويحاكي دور مدير مالي أول: قرارات طويلة الأجل، تقييم شركة، إدارة مخاطر، وهيكل تمويل."
+    },
+    {
+     "type": "p",
+     "t": "والفرق الجوهري عن المستويين السابقين: الامتحان يقيس الحكم لا الحساب. السؤال ليس «كم الربح؟» بل «أي بديل يخلق قيمة أكبر وبأي مخاطر؟»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The Strategic Case Study is the final exam and leads to CGMA after the practical experience requirement. It simulates a senior finance role: long-term decisions, company valuation, risk management and financing structure."
+    },
+    {
+     "type": "p",
+     "t": "The essential difference from the two lower levels: it tests judgement, not arithmetic. The question is not what the profit is but which alternative creates more value and at what risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) موقع الامتحان"
+    },
+    {
+     "type": "p",
+     "t": "ثلاث ساعات، أربع نوافذ، pre-seen قبل الامتحان بنحو ٦ أسابيع، والنتيجة بعد ٦–٨ أسابيع."
+    },
+    {
+     "type": "h",
+     "t": "ب) الأدوات"
+    },
+    {
+     "type": "p",
+     "t": "تقييم الشركات، تكلفة رأس المال، قرارات الاستثمار والمخاطر، هيكل التمويل والتوزيعات، وتحليل البيئة الاستراتيجية."
+    },
+    {
+     "type": "h",
+     "t": "ج) بناء الإجابة"
+    },
+    {
+     "type": "p",
+     "t": "توصية استراتيجية ← بدائل مُقيَّمة ← أثر على القيمة ← مخاطر وحساسية ← خطوات تنفيذ ومؤشرات."
+    },
+    {
+     "type": "h",
+     "t": "د) أخطاء تفقد الدرجات"
+    },
+    {
+     "type": "p",
+     "t": "توصية بلا تقييم بديل، وأثر على ربح سنة بدل القيمة، وحساسية غائبة، ومخاطر غير مُقاسة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Where the exam sits"
+    },
+    {
+     "type": "p",
+     "t": "Three hours, four windows, a pre-seen about six weeks ahead, and results after six to eight weeks."
+    },
+    {
+     "type": "h",
+     "t": "B) The tools"
+    },
+    {
+     "type": "p",
+     "t": "Valuation, cost of capital, investment and risk decisions, financing and dividend structure, and strategic environment analysis."
+    },
+    {
+     "type": "h",
+     "t": "C) Building the answer"
+    },
+    {
+     "type": "p",
+     "t": "Strategic recommendation, evaluated alternatives, value impact, risks and sensitivity, implementation steps and measures."
+    },
+    {
+     "type": "h",
+     "t": "D) What loses marks"
+    },
+    {
+     "type": "p",
+     "t": "A recommendation with no evaluated alternative, impact on one-year profit instead of value, missing sensitivity and unquantified risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل هذا هو تقرير مجلس الإدارة: قرار استراتيجي، بدائل، قيمة، مخاطر. والتدريب: خذ قرارًا استثماريًا حقيقيًا واكتبه في صفحة واحدة بهذا الهيكل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice this is the board paper: strategic decision, alternatives, value, risk. The drill: take a real investment decision and write it on one page in that structure."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال: استحواذ بـ٢٬٠٠٠٬٠٠٠ يُضيف ٣٠٠٬٠٠٠ ربحًا سنويًا، وتكلفة رأس المال ١٢٪."
+    },
+    {
+     "type": "calc",
+     "title": "التحليل",
+     "lines": [
+      [
+       "القيمة المستدامة = ٣٠٠٬٠٠٠ ÷ ١٢٪",
+       "٢٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "الثمن ٢٬٠٠٠٬٠٠٠",
+       "هامش أمان القيمة = ٥٠٠٬٠٠٠ (٢٥٪)"
+      ],
+      [
+       "لو التآزر ٢٠٠٬٠٠٠ فقط",
+       "القيمة = ١٬٦٦٦٬٦٦٧ < الثمن → تدمير قيمة"
+      ],
+      [
+       "لو تكلفة رأس المال ١٥٪",
+       "القيمة = ٢٬٠٠٠٬٠٠٠ = الثمن تمامًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الصياغة: «التوصية: الاستحواذ يخلق قيمة عند التآزر الكامل (٢٫٥ مليون مقابل ٢ مليون)، لكن هامش الأمان ٢٥٪ لا يحتمل انخفاض التآزر؛ المخاطرة الأساسية في تقدير التآزر لا في الثمن؛ الخطوة: شرط جزائي مرتبط بتحقيق التآزر في أول سنة.»"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Example: an acquisition for 2,000,000 adds 300,000 of annual profit, with a 12% cost of capital."
+    },
+    {
+     "type": "calc",
+     "title": "The analysis",
+     "lines": [
+      [
+       "Sustainable value = 300,000 / 12%",
+       "2,500,000"
+      ],
+      [
+       "Price 2,000,000",
+       "Value margin of safety = 500,000 (25%)"
+      ],
+      [
+       "If synergy is only 200,000",
+       "Value = 1,666,667 below the price, so value is destroyed"
+      ],
+      [
+       "If the cost of capital is 15%",
+       "Value = 2,000,000, exactly the price"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Wording: the acquisition creates value with full synergy (2.5 million against 2 million), but a 25% margin of safety does not absorb a synergy shortfall; the core risk is the synergy estimate rather than the price; the next step is an earn-out tied to first-year synergy delivery."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الحكم قبل الحساب: أي بديل يخلق قيمة أكبر وبأي مخاطر.",
+      "كل رقم يُترجم إلى أثر على القيمة لا على ربح سنة.",
+      "الحساسية تُذكر صريحة (تكلفة رأس المال، التآزر).",
+      "المخاطر تُقاس باحتمال وأثر.",
+      "الوقت موزع على المهام."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Judgement before arithmetic: which alternative creates more value and at what risk.",
+      "Every number is translated into value impact, not one-year profit.",
+      "Sensitivity is explicit (cost of capital, synergy).",
+      "Risks are quantified by likelihood and impact.",
+      "Time is spread across the tasks."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الـSCS امتحان الحكم الاستراتيجي: قيمة، بدائل، مخاطر، تنفيذ. والنجاح فيه مع استكمال الخبرة يؤدي إلى CGMA."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The SCS is the strategic judgement exam: value, alternatives, risk and delivery, and passing it with the experience requirement leads to CGMA."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "الأداة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "القيمة المستدامة",
+       "الربح ÷ تكلفة رأس المال"
+      ],
+      [
+       "صافي القيمة الحالية",
+       "مفاضلة استثمار"
+      ],
+      [
+       "تكلفة رأس المال المرجحة",
+       "خصم التدفقات"
+      ],
+      [
+       "تحليل الحساسية",
+       "متانة التوصية"
+      ],
+      [
+       "مصفوفة المخاطر",
+       "ترتيب المخاطر"
+      ]
+     ],
+     "title": "أدوات SCS"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Tool",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Sustainable value",
+       "Profit / cost of capital"
+      ],
+      [
+       "Net present value",
+       "Comparing investments"
+      ],
+      [
+       "Weighted cost of capital",
+       "Discounting flows"
+      ],
+      [
+       "Sensitivity analysis",
+       "Robustness of the recommendation"
+      ],
+      [
+       "Risk matrix",
+       "Ranking risks"
+      ]
+     ],
+     "title": "SCS tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "Case Study — Strategic",
+  "sub": "كيف تُدار الـ٣ ساعات في المستوى الاستراتيجي: الحكم قبل الحساب، تقييم البدائل، أثر القرار على القيمة، والمخاطر — بمثال استحواذ محلول.",
+  "tree": [
+   {
+    "t": "الشكل",
+    "kids": [
+     "٣ ساعات",
+     "مدير مالي أول",
+     "٤ نوافذ"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "تقييم",
+     "تكلفة رأس المال",
+     "مخاطر"
+    ]
+   },
+   {
+    "t": "الإجابة",
+    "kids": [
+     "توصية",
+     "بدائل",
+     "قيمة",
+     "تنفيذ"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الـSCS يؤدي إلى:",
+    "opts": [
+     "شهادة الأعمال",
+     "CGMA بعد الخبرة",
+     "Dip MA",
+     "لا شيء"
+    ],
+    "a": 1,
+    "why": "CGMA بعد استكمال الخبرة.",
+    "whyopt": [
+     "أقل مستوى.",
+     "صحيح.",
+     "هذا Operational.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "٣٠٠٬٠٠٠ ربح سنوي وتكلفة رأس مال ١٢٪. القيمة المستدامة:",
+    "opts": [
+     "٢٫٥ مليون",
+     "٣٫٦ مليون",
+     "٣٠٠ ألف",
+     "١٫٢ مليون"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ ÷ ٠٫١٢ = ٢٫٥ مليون.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "لم تُقسم.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "تقييم البدائل في SCS:",
+    "opts": [
+     "اختياري",
+     "ضروري",
+     "غير ممكن",
+     "يُختصر برقم"
+    ],
+    "a": 1,
+    "why": "لا توصية بلا بديل مُقيَّم.",
+    "whyopt": [
+     "ينقص الحكم.",
+     "صحيح.",
+     "ممكن.",
+     "غير كافٍ."
+    ]
+   },
+   {
+    "q": "الحساسية تُذكر لـ:",
+    "opts": [
+     "إطالة الإجابة",
+     "بيان أثر تغير الفروض",
+     "إخفاء المخاطر",
+     "تجميل الأرقام"
+    ],
+    "a": 1,
+    "why": "الحساسية توضح متانة التوصية.",
+    "whyopt": [
+     "ليست الغرض.",
+     "صحيح.",
+     "العكس.",
+     "العكس."
+    ]
+   },
+   {
+    "q": "أثر القرار في SCS يُقاس بـ:",
+    "opts": [
+     "ربح السنة",
+     "أثر على القيمة",
+     "عدد الموظفين",
+     "تخفيض التكلفة"
+    ],
+    "a": 1,
+    "why": "القيمة هي مقياس المستوى الاستراتيجي.",
+    "whyopt": [
+     "جزئي.",
+     "صحيح.",
+     "ليس مقياسًا.",
+     "جزئي."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "Strategic Case Study",
+  "sub": "How the three hours run at Strategic level: judgement before arithmetic, evaluating alternatives, the decision impact on value, and risk, with a worked acquisition example.",
+  "tree": [
+   {
+    "t": "Format",
+    "kids": [
+     "Three hours",
+     "Senior finance",
+     "Four windows"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Valuation",
+     "Cost of capital",
+     "Risk"
+    ]
+   },
+   {
+    "t": "Answer",
+    "kids": [
+     "Recommendation",
+     "Alternatives",
+     "Value",
+     "Delivery"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The SCS leads to:",
+    "opts": [
+     "The Certificate",
+     "CGMA after experience",
+     "Dip MA",
+     "Nothing"
+    ],
+    "a": 1,
+    "why": "CGMA after the experience requirement.",
+    "whyopt": [
+     "A lower level.",
+     "Correct.",
+     "That is Operational.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "300,000 annual profit and a 12% cost of capital. Sustainable value:",
+    "opts": [
+     "2.5 million",
+     "3.6 million",
+     "300,000",
+     "1.2 million"
+    ],
+    "a": 0,
+    "why": "300,000 / 0.12 = 2.5 million.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Not divided.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Evaluating alternatives in the SCS is:",
+    "opts": [
+     "Optional",
+     "Essential",
+     "Impossible",
+     "Summarised in one number"
+    ],
+    "a": 1,
+    "why": "No recommendation without an evaluated alternative.",
+    "whyopt": [
+     "Weakens judgement.",
+     "Correct.",
+     "It is possible.",
+     "Not enough."
+    ]
+   },
+   {
+    "q": "Sensitivity is stated to:",
+    "opts": [
+     "Lengthen the answer",
+     "Show the effect of changed assumptions",
+     "Hide risk",
+     "Polish the numbers"
+    ],
+    "a": 1,
+    "why": "Sensitivity shows how robust the recommendation is.",
+    "whyopt": [
+     "Not the purpose.",
+     "Correct.",
+     "The opposite.",
+     "The opposite."
+    ]
+   },
+   {
+    "q": "The impact of a decision in the SCS is measured by:",
+    "opts": [
+     "One-year profit",
+     "Value impact",
+     "Headcount",
+     "Cost cut"
+    ],
+    "a": 1,
+    "why": "Value is the measure at the strategic level.",
+    "whyopt": [
+     "Partial.",
+     "Correct.",
+     "Not a measure.",
+     "Partial."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}

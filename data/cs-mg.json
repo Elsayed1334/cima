@@ -1,0 +1,575 @@
+{
+ "slug": "cs-mg",
+ "crumb_ar": "إتقان CIMA · Management · Case Study",
+ "crumb_en": "Itqan CIMA · Management · Case Study",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الـManagement Case Study يأتي بعد نجاح E2 وP2 وF2، ويحاكي دور مدير مالي: تحويل قرارات طويلة الأجل إلى خطط متوسطة، وتخصيص موارد، ومتابعة أداء. والفرق عن الـOperational أن الوزن أكبر للتحليل والتنفيذ لا للوصف."
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة: كل توصية تحمل موردًا ومسؤولًا ومؤشر قياس. التوصية بلا مورد خطة ناقصة، وبلا مؤشر قرار لا يمكن متابعته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The Management Case Study follows E2, P2 and F2 and simulates a finance manager: turning long-term decisions into medium-term plans, allocating resources and monitoring performance. Unlike the Operational case study the weight is on analysis and delivery, not description."
+    },
+    {
+     "type": "p",
+     "t": "The rule: every recommendation carries a resource, an owner and a measure. Without a resource the plan is incomplete, and without a measure the decision cannot be followed up."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) موقع الامتحان"
+    },
+    {
+     "type": "p",
+     "t": "ثلاث ساعات، أربع نوافذ سنويًا، pre-seen قبل الامتحان بنحو ٦ أسابيع، والنتيجة بعد ٦–٨ أسابيع. والنجاح شرط للانتقال للمستوى الاستراتيجي."
+    },
+    {
+     "type": "h",
+     "t": "ب) الأدوات"
+    },
+    {
+     "type": "p",
+     "t": "تقييم أداء الوحدات، الموازنات والانحرافات، ربحية المنتج والعميل، قرارات الاستثمار، وإدارة رأس المال العامل."
+    },
+    {
+     "type": "h",
+     "t": "ج) بناء الإجابة"
+    },
+    {
+     "type": "p",
+     "t": "توصية ← أسباب مرقّمة من أرقام الحالة ← أثر مالي ← مخاطر وقيود تنفيذية ← مسؤول وميعاد. والجداول القصيرة أفضل من الفقرات."
+    },
+    {
+     "type": "h",
+     "t": "د) أخطاء تفقد الدرجات"
+    },
+    {
+     "type": "p",
+     "t": "تحليل بلا ربط بالاستراتيجية، وخطة بلا موارد، وتوصية بلا أثر مالي، وإغفال المعلومات الجديدة، وإدارة وقت سيئة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Where the exam sits"
+    },
+    {
+     "type": "p",
+     "t": "Three hours, four windows a year, a pre-seen about six weeks ahead, and results after six to eight weeks. Passing is required to move to the Strategic level."
+    },
+    {
+     "type": "h",
+     "t": "B) The tools"
+    },
+    {
+     "type": "p",
+     "t": "Divisional performance evaluation, budgets and variances, product and customer profitability, investment decisions and working capital management."
+    },
+    {
+     "type": "h",
+     "t": "C) Building the answer"
+    },
+    {
+     "type": "p",
+     "t": "Recommendation, numbered reasons from the case numbers, financial impact, risks and delivery constraints, owner and date. Short tables beat paragraphs."
+    },
+    {
+     "type": "h",
+     "t": "D) What loses marks"
+    },
+    {
+     "type": "p",
+     "t": "Analysis with no strategic link, a plan with no resources, a recommendation with no financial impact, ignoring new information and poor time management."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل هذا هو تقرير الإدارة الشهري: قرار، أثر، مخاطر، تنفيذ. والتدريب: اكتب قرارًا واحدًا من شركتك بهذا الهيكل في صفحة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice this is the monthly management paper: decision, impact, risk, delivery. The drill: write one real decision in that structure on a single page."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال مهمة: خطة نمو ١٥٪ تحتاج استثمار ٤٠٠٬٠٠٠ وتحرير ١٠٪ من الطاقة بكفاءة التشغيل، والمبيعات الحالية ٥ ملايين وهامش المساهمة ٣٠٪."
+    },
+    {
+     "type": "calc",
+     "title": "التحليل",
+     "lines": [
+      [
+       "الزيادة في المبيعات = ١٥٪ × ٥٬٠٠٠٬٠٠٠",
+       "٧٥٠٬٠٠٠"
+      ],
+      [
+       "المساهمة الإضافية = ٣٠٪ × ٧٥٠٬٠٠٠",
+       "٢٢٥٬٠٠٠"
+      ],
+      [
+       "العائد على الاستثمار = ٢٢٥٬٠٠٠ ÷ ٤٠٠٬٠٠٠",
+       "٥٦٪"
+      ],
+      [
+       "فترة الاسترداد = ٤٠٠٬٠٠٠ ÷ ٢٢٥٬٠٠٠",
+       "١٫٨ سنة"
+      ],
+      [
+       "لو تأخر التحصيل ١٠ أيام إضافية",
+       "احتياج نقدي إضافي ≈ ٥٬٧٥٠٬٠٠٠ × ١٠ ÷ ٣٦٥ = ١٥٧٬٥٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الصياغة: «التوصية: النمو ١٥٪ مجدٍ (عائد ٥٦٪ واسترداد ١٫٨ سنة) بشرط تحرير الطاقة أولًا وتقصير التحصيل؛ الأثر: ٢٢٥٬٠٠٠ مساهمة إضافية؛ المخاطر: تأخر التحصيل يضيف ١٥٧٬٥٠٠ للاحتياج النقدي؛ المسؤول: مدير التشغيل مع مراجعة شهرية.»"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A sample task: a 15% growth plan needs 400,000 of investment and 10% of capacity released through efficiency, with current sales of 5 million and a 30% contribution margin."
+    },
+    {
+     "type": "calc",
+     "title": "The analysis",
+     "lines": [
+      [
+       "Sales increase = 15% x 5,000,000",
+       "750,000"
+      ],
+      [
+       "Extra contribution = 30% x 750,000",
+       "225,000"
+      ],
+      [
+       "Return on investment = 225,000 / 400,000",
+       "56%"
+      ],
+      [
+       "Payback = 400,000 / 225,000",
+       "1.8 years"
+      ],
+      [
+       "If collection slips ten days",
+       "Extra cash need about 5,750,000 x 10 / 365 = 157,500"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Wording: the 15% growth is worthwhile (56% return, 1.8-year payback) provided capacity is released first and collection shortened; impact is 225,000 of extra contribution; risk is that collection slippage adds 157,500 to the cash need; owner is the operations manager with monthly review."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التوصية أولًا ثم الأسباب بالأرقام.",
+      "كل خطة تحمل موردًا ومسؤولًا ومؤشرًا.",
+      "المخاطر تُذكر باحتمالها وأثرها.",
+      "٤٥ دقيقة لكل مهمة تقريبًا.",
+      "المعلومات الجديدة تُدمج لا تُهمل."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Recommendation first, then numbered reasons.",
+      "Every plan carries a resource, owner and measure.",
+      "Risks are stated with likelihood and impact.",
+      "About 45 minutes per task.",
+      "New information is integrated, not ignored."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الـMCS قرار إداري متكامل: استراتيجية، موارد، أداء، مخاطر، وتنفيذ — في ٣ ساعات. والنجاح فيه شرط للانتقال للاستراتيجي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The MCS is a whole management decision: strategy, resources, performance, risk and delivery in three hours, and passing it is required before the Strategic level."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "الأداة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "هامش المساهمة",
+       "قياس أثر قرار"
+      ],
+      [
+       "العائد على الاستثمار",
+       "مفاضلة بدائل"
+      ],
+      [
+       "فترة الاسترداد",
+       "سرعة استرجاع"
+      ],
+      [
+       "الانحرافات",
+       "تشخيص الأداء"
+      ],
+      [
+       "دورة التحويل النقدي",
+       "أثر النمو على النقد"
+      ]
+     ],
+     "title": "أدوات MCS"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Tool",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Contribution margin",
+       "Measuring a decision impact"
+      ],
+      [
+       "Return on investment",
+       "Comparing alternatives"
+      ],
+      [
+       "Payback",
+       "Speed of recovery"
+      ],
+      [
+       "Variances",
+       "Diagnosing performance"
+      ],
+      [
+       "Cash conversion cycle",
+       "Growth effect on cash"
+      ]
+     ],
+     "title": "MCS tools"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "Case Study — Management",
+  "sub": "كيف تُدار الـ٣ ساعات في مستوى Management: تحويل القرارات إلى خطط متوسطة، تخصيص الموارد، وقياس الأداء — بمهمة نمو محلولة بالأرقام.",
+  "tree": [
+   {
+    "t": "الشكل",
+    "kids": [
+     "٣ ساعات",
+     "مدير مالي",
+     "٤ نوافذ"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "أداء",
+     "موازنات",
+     "استثمار"
+    ]
+   },
+   {
+    "t": "الإجابة",
+    "kids": [
+     "توصية",
+     "أثر",
+     "مخاطر",
+     "تنفيذ"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الـMCS يحاكي دور:",
+    "opts": [
+     "محاسب مبتدئ",
+     "مدير مالي",
+     "مراجع خارجي",
+     "محلل مخاطر"
+    ],
+    "a": 1,
+    "why": "الدور مدير مالي.",
+    "whyopt": [
+     "هذا OCS.",
+     "صحيح.",
+     "خارج المنشأة.",
+     "ليس الدور."
+    ]
+   },
+   {
+    "q": "أفضل ترتيب للإجابة:",
+    "opts": [
+     "مقدمة ثم توصية",
+     "توصية ثم أسباب ثم أثر",
+     "سرد ثم تعريف",
+     "أرقام فقط"
+    ],
+    "a": 1,
+    "why": "التوصية أولًا.",
+    "whyopt": [
+     "يطيل.",
+     "صحيح.",
+     "مضيعة وقت.",
+     "بلا استنتاج."
+    ]
+   },
+   {
+    "q": "كل خطة تحتاج:",
+    "opts": [
+     "موردًا ومسؤولًا ومؤشرًا",
+     "شعارًا",
+     "قرضًا",
+     "تخفيض سعر"
+    ],
+    "a": 0,
+    "why": "التنفيذ يقاس بالموارد والمسؤول والمؤشر.",
+    "whyopt": [
+     "صحيح.",
+     "غير مهم.",
+     "ليس دائمًا.",
+     "ليس شرطًا."
+    ]
+   },
+   {
+    "q": "٢٢٥٬٠٠٠ مساهمة على استثمار ٤٠٠٬٠٠٠. العائد:",
+    "opts": [
+     "٥٦٪",
+     "٤٤٪",
+     "١٨٠٪",
+     "١٫٨٪"
+    ],
+    "a": 0,
+    "why": "٢٢٥ ÷ ٤٠٠ = ٥٦٪.",
+    "whyopt": [
+     "صحيح.",
+     "مقلوب.",
+     "حساب خاطئ.",
+     "هذه فترة الاسترداد."
+    ]
+   },
+   {
+    "q": "فترة الاسترداد ٤٠٠٬٠٠٠ ÷ ٢٢٥٬٠٠٠ =",
+    "opts": [
+     "١٫٨ سنة",
+     "٠٫٥٦ سنة",
+     "٢٫٥ سنة",
+     "٣ سنوات"
+    ],
+    "a": 0,
+    "why": "نحو ١٫٨ سنة.",
+    "whyopt": [
+     "صحيح.",
+     "مقلوب.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   }
+  ],
+  "essay": []
+ },
+ "en": {
+  "title": "Management Case Study",
+  "sub": "How the three hours run at Management level: turning decisions into medium-term plans, allocating resources and measuring performance, with a worked growth task.",
+  "tree": [
+   {
+    "t": "Format",
+    "kids": [
+     "Three hours",
+     "Finance manager",
+     "Four windows"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Performance",
+     "Budgets",
+     "Investment"
+    ]
+   },
+   {
+    "t": "Answer",
+    "kids": [
+     "Recommendation",
+     "Impact",
+     "Risk",
+     "Delivery"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The MCS simulates the role of:",
+    "opts": [
+     "A junior accountant",
+     "A finance manager",
+     "An external auditor",
+     "A risk analyst"
+    ],
+    "a": 1,
+    "why": "The role is a finance manager.",
+    "whyopt": [
+     "That is the OCS.",
+     "Correct.",
+     "Outside the organisation.",
+     "Not the role."
+    ]
+   },
+   {
+    "q": "The best answer order:",
+    "opts": [
+     "Introduction then recommendation",
+     "Recommendation, reasons, impact",
+     "Narration then definition",
+     "Numbers only"
+    ],
+    "a": 1,
+    "why": "Recommendation first.",
+    "whyopt": [
+     "Too long.",
+     "Correct.",
+     "Wastes time.",
+     "No conclusion."
+    ]
+   },
+   {
+    "q": "Every plan needs:",
+    "opts": [
+     "A resource, an owner and a measure",
+     "A slogan",
+     "A loan",
+     "A price cut"
+    ],
+    "a": 0,
+    "why": "Delivery is measured by resources, owner and measure.",
+    "whyopt": [
+     "Correct.",
+     "Irrelevant.",
+     "Not always.",
+     "Not required."
+    ]
+   },
+   {
+    "q": "225,000 contribution on 400,000 investment. The return is:",
+    "opts": [
+     "56%",
+     "44%",
+     "180%",
+     "1.8%"
+    ],
+    "a": 0,
+    "why": "225 / 400 = 56%.",
+    "whyopt": [
+     "Correct.",
+     "Inverted.",
+     "Wrong.",
+     "That is the payback."
+    ]
+   },
+   {
+    "q": "Payback = 400,000 / 225,000 equals:",
+    "opts": [
+     "1.8 years",
+     "0.56 years",
+     "2.5 years",
+     "3 years"
+    ],
+    "a": 0,
+    "why": "About 1.8 years.",
+    "whyopt": [
+     "Correct.",
+     "Inverted.",
+     "Wrong.",
+     "Wrong."
+    ]
+   }
+  ],
+  "essay": []
+ }
+}
