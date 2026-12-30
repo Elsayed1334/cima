@@ -1498,6 +1498,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قرار إضافة مناوبة إضافية يُبرر بـ:",
+    "opts": [
+     "الإيراد الإضافي مقابل التكلفة",
+     "عدد الموظفين",
+     "رأي الإدارة",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "إيراد مقابل تكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة التخزين ترتفع مع:",
+    "opts": [
+     "زيادة الكمية المخزنة",
+     "انخفاض الطلب",
+     "زيادة المبيعات",
+     "خفض الفائدة"
+    ],
+    "a": 0,
+    "why": "زيادة الكمية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة المرنة تساعد في:",
+    "opts": [
+     "تقييم الأداء بعدالة",
+     "زيادة الميزانية",
+     "تقليل البيانات",
+     "إلغاء الانحرافات"
+    ],
+    "a": 0,
+    "why": "تقييم عادل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار رفض طلب خاص بسبب الطاقة يعني أن:",
+    "opts": [
+     "تكلفة الفرصة البديلة أعلى",
+     "السعر منخفض",
+     "الجودة منخفضة",
+     "العميل جديد"
+    ],
+    "a": 0,
+    "why": "تكلفة فرصة أعلى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٨٠٠٬٠٠٠ ومساهمة ٣٢٠٬٠٠٠ وثابتة ٢٥٠٬٠٠٠، الربح:",
+    "opts": [
+     "٧٠٬٠٠٠",
+     "٣٢٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "٤٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٢٠ − ٢٥٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه المساهمة",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2506,6 +2591,91 @@
      "Partial",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Adding a shift is justified by:",
+    "opts": [
+     "Extra revenue against cost",
+     "Headcount",
+     "Management view",
+     "Market price"
+    ],
+    "a": 0,
+    "why": "Revenue against cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Holding cost rises with:",
+    "opts": [
+     "Larger quantities held",
+     "Lower demand",
+     "Higher sales",
+     "Lower interest"
+    ],
+    "a": 0,
+    "why": "Larger quantity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A flexible budget helps with:",
+    "opts": [
+     "Fair performance evaluation",
+     "A bigger budget",
+     "Less data",
+     "Removing variances"
+    ],
+    "a": 0,
+    "why": "Fair evaluation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Rejecting a special order for capacity reasons means:",
+    "opts": [
+     "Opportunity cost is higher",
+     "The price is low",
+     "Quality is low",
+     "The customer is new"
+    ],
+    "a": 0,
+    "why": "Higher opportunity cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales 800,000, contribution 320,000 and fixed costs 250,000 give profit of:",
+    "opts": [
+     "70,000",
+     "320,000",
+     "250,000",
+     "480,000"
+    ],
+    "a": 0,
+    "why": "320 - 250.",
+    "whyopt": [
+     "Correct",
+     "That is contribution",
+     "That is fixed",
+     "Wrong"
     ]
    }
   ],

@@ -1318,6 +1318,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "خطة أداء الفريق تحتاج:",
+    "opts": [
+     "أهدافًا وموارد ومواعيد",
+     "أهدافًا فقط",
+     "موارد فقط",
+     "نية"
+    ],
+    "a": 0,
+    "why": "أهداف وموارد ومواعيد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا معالم مرحلية:",
+    "opts": [
+     "يصعب قياس تقدمه",
+     "ينجح",
+     "لا يتأثر",
+     "يقل خطره"
+    ],
+    "a": 0,
+    "why": "يصعب قياس التقدم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يقوم على خدمة متميزة يحتاج:",
+    "opts": [
+     "تدريب واستثمار في الجودة",
+     "خفض التكلفة فقط",
+     "إلغاء التدريب",
+     "تقليل الفريق"
+    ],
+    "a": 0,
+    "why": "تدريب وجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مؤشر لإنتاجية فريق:",
+    "opts": [
+     "المخرجات لكل ساعة",
+     "عدد الاجتماعات",
+     "حجم المكتب",
+     "عدد الأجهزة"
+    ],
+    "a": 0,
+    "why": "مخرجات/ساعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مراجعة الأداء بلا تغذية راجعة:",
+    "opts": [
+     "لا تحسن الأداء",
+     "تحسنه",
+     "لا تؤثر",
+     "تزيد الحافز"
+    ],
+    "a": 0,
+    "why": "لا تحسن.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2299,6 +2384,91 @@
     ],
     "a": 0,
     "why": "Quantity over quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A team performance plan needs:",
+    "opts": [
+     "Objectives, resources and dates",
+     "Objectives only",
+     "Resources only",
+     "Intention"
+    ],
+    "a": 0,
+    "why": "Objectives, resources, dates.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with no milestones:",
+    "opts": [
+     "Is hard to track",
+     "Succeeds",
+     "Is unaffected",
+     "Carries less risk"
+    ],
+    "a": 0,
+    "why": "Hard to track.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A service-based model needs:",
+    "opts": [
+     "Training and investment in quality",
+     "Cost cutting only",
+     "No training",
+     "A smaller team"
+    ],
+    "a": 0,
+    "why": "Training and quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best team productivity measure is:",
+    "opts": [
+     "Output per hour",
+     "Meeting count",
+     "Office size",
+     "Device count"
+    ],
+    "a": 0,
+    "why": "Output per hour.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An appraisal with no feedback:",
+    "opts": [
+     "Does not improve performance",
+     "Improves it",
+     "Has no effect",
+     "Raises motivation"
+    ],
+    "a": 0,
+    "why": "No improvement.",
     "whyopt": [
      "Correct",
      "No",

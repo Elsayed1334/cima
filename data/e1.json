@@ -1425,6 +1425,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "التحول من تقارير شهرية إلى فورية يفيد في:",
+    "opts": [
+     "قرار أسرع",
+     "زيادة التكلفة",
+     "تقليل البيانات",
+     "إلغاء الرقابة"
+    ],
+    "a": 0,
+    "why": "قرار أسرع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم خطر عند نقل البيانات للسحابة:",
+    "opts": [
+     "الوصول غير المصرح به",
+     "زيادة السرعة",
+     "خفض التكلفة",
+     "زيادة المرونة"
+    ],
+    "a": 0,
+    "why": "وصول غير مصرح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت الأخطاء بعد الأتمتة:",
+    "opts": [
+     "خطأ في قواعد الإدخال",
+     "نجاح",
+     "كفاءة",
+     "توفير"
+    ],
+    "a": 0,
+    "why": "قواعد إدخال خاطئة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم فائدة من تقارير الأداء الآلية:",
+    "opts": [
+     "توفير وقت الإعداد",
+     "زيادة الأجهزة",
+     "إلغاء المحاسب",
+     "تعقيد العمل"
+    ],
+    "a": 0,
+    "why": "توفير الوقت.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "استثمار ٨٠٠٬٠٠٠ يوفر ٢٠٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٢ سنوات"
+    ],
+    "a": 0,
+    "why": "٨٠٠ ÷ ٢٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2421,6 +2506,91 @@
     ],
     "a": 0,
     "why": "600 / 150.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Moving from monthly to real-time reporting helps with:",
+    "opts": [
+     "Faster decisions",
+     "Higher cost",
+     "Less data",
+     "Removing control"
+    ],
+    "a": 0,
+    "why": "Faster decisions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main risk when moving data to the cloud is:",
+    "opts": [
+     "Unauthorised access",
+     "More speed",
+     "Lower cost",
+     "More flexibility"
+    ],
+    "a": 0,
+    "why": "Unauthorised access.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If errors rise after automation:",
+    "opts": [
+     "The input rules are wrong",
+     "Success",
+     "Efficiency",
+     "Saving"
+    ],
+    "a": 0,
+    "why": "Wrong input rules.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main benefit of automated performance reports is:",
+    "opts": [
+     "Time saved in preparation",
+     "More devices",
+     "Removing the accountant",
+     "Complexity"
+    ],
+    "a": 0,
+    "why": "Time saved.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An 800,000 investment saving 200,000 a year has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "800 / 200.",
     "whyopt": [
      "Correct",
      "Wrong",

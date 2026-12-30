@@ -1340,6 +1340,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قرار بيع فرع خاسر يحتاج:",
+    "opts": [
+     "التكاليف المتجنبة والقيمة البديلة",
+     "الخسارة فقط",
+     "عدد الموظفين",
+     "عمر الفرع"
+    ],
+    "a": 0,
+    "why": "متجنبة وبديلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة أيام الدائنين تحسن:",
+    "opts": [
+     "النقد لكن قد تضر السمعة",
+     "الجودة",
+     "الربح",
+     "المخزون"
+    ],
+    "a": 0,
+    "why": "نقد مع خطر سمعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مقياس الأداء الأمثل يشمل:",
+    "opts": [
+     "ربحًا ورأس مال وجودة",
+     "الربح فقط",
+     "الإيراد فقط",
+     "التكلفة فقط"
+    ],
+    "a": 0,
+    "why": "ثلاثة أبعاد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في مشروع بمخاطرة عالية وعائد ١٥٪ وتكلفة ١٠٪:",
+    "opts": [
+     "يحتاج تقييمًا للمخاطرة",
+     "يُقبل فورًا",
+     "يُرفض فورًا",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "تقييم مخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٦٠٠٬٠٠٠ استثمار و٧٢٠٬٠٠٠ قيمة حالية، الصافي:",
+    "opts": [
+     "١٢٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٧٢٠٬٠٠٠",
+     "٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٢٠ − ٦٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذا الاستثمار",
+     "هذه القيمة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2332,6 +2417,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Selling a loss-making branch needs:",
+    "opts": [
+     "Avoidable costs and alternative value",
+     "The loss only",
+     "Headcount",
+     "Branch age"
+    ],
+    "a": 0,
+    "why": "Avoidable costs and alternative.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher payable days improve cash but may harm:",
+    "opts": [
+     "Reputation",
+     "Quality",
+     "Profit",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Reputation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The ideal performance measure includes:",
+    "opts": [
+     "Profit, capital and quality",
+     "Profit only",
+     "Revenue only",
+     "Cost only"
+    ],
+    "a": 0,
+    "why": "Three dimensions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A high-risk project at 15% against a 10% cost needs:",
+    "opts": [
+     "A risk assessment",
+     "Immediate acceptance",
+     "Immediate rejection",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Risk assessment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 600,000 investment with a 720,000 present value gives an NPV of:",
+    "opts": [
+     "120,000",
+     "600,000",
+     "720,000",
+     "60,000"
+    ],
+    "a": 0,
+    "why": "720 - 600.",
+    "whyopt": [
+     "Correct",
+     "That is the investment",
+     "That is the present value",
+     "Wrong"
     ]
    }
   ],

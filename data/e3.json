@@ -1397,6 +1397,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تحليل المنافس يشمل:",
+    "opts": [
+     "قدراته وسعره واستراتيجيته",
+     "اسمه فقط",
+     "عمره",
+     "موقعه"
+    ],
+    "a": 0,
+    "why": "قدرات وسعر واستراتيجية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الدخول في سوق بقدرة تسويقية ضعيفة:",
+    "opts": [
+     "يُرفض أو يُبنى بشراكة",
+     "يُنفذ فورًا",
+     "لا يؤثر",
+     "يزيد الربح"
+    ],
+    "a": 0,
+    "why": "رفض أو شراكة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستراتيجية الرقمية تحتاج:",
+    "opts": [
+     "بيانات ونظام وقدرة بشرية",
+     "أجهزة فقط",
+     "إعلانًا فقط",
+     "موقعًا فقط"
+    ],
+    "a": 0,
+    "why": "بيانات ونظام وأشخاص.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر رقابة يقيس الفرضية:",
+    "opts": [
+     "معدل تبني العميل للخدمة الجديدة",
+     "عدد الاجتماعات",
+     "حجم الميزانية",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "تبني العميل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٤ ملايين قيمة و٣٦٠٬٠٠٠ عائد وتكلفة ١٠٪، خلق القيمة:",
+    "opts": [
+     "خسارة ٤٠٬٠٠٠",
+     "ربح ٤٠٬٠٠٠",
+     "صفر",
+     "٣٦٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٦٠ − ٤٠٠.",
+    "whyopt": [
+     "صحيح",
+     "إشارة خاطئة",
+     "لا",
+     "هذا العائد"
+    ]
    }
   ],
   "essay": [
@@ -2404,6 +2489,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Competitor analysis covers:",
+    "opts": [
+     "Capabilities, price and strategy",
+     "Its name only",
+     "Its age",
+     "Its location"
+    ],
+    "a": 0,
+    "why": "Capabilities, price, strategy.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Entering a market with weak marketing capability should be:",
+    "opts": [
+     "Rejected or built through partnership",
+     "Executed at once",
+     "No effect",
+     "Profit raising"
+    ],
+    "a": 0,
+    "why": "Rejected or partnered.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A digital strategy needs:",
+    "opts": [
+     "Data, systems and people capability",
+     "Devices only",
+     "Advertising only",
+     "A website only"
+    ],
+    "a": 0,
+    "why": "Data, systems, people.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A control indicator for an assumption is:",
+    "opts": [
+     "Customer adoption of the new service",
+     "Meeting count",
+     "Budget size",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Customer adoption.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Value of 4 million, a 360,000 return and a 10% cost mean:",
+    "opts": [
+     "A 40,000 value loss",
+     "A 40,000 gain",
+     "Zero",
+     "360,000"
+    ],
+    "a": 0,
+    "why": "360 - 400.",
+    "whyopt": [
+     "Correct",
+     "Wrong sign",
+     "No",
+     "That is the return"
     ]
    }
   ],
