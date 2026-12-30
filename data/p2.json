@@ -575,6 +575,91 @@
      "غير صحيح.",
      "غير صحيح."
     ]
+   },
+   {
+    "q": "مؤشر الربحية ٠٫٩ يعني:",
+    "opts": [
+     "قبول",
+     "رفض",
+     "تعادل",
+     "لا قرار"
+    ],
+    "a": 1,
+    "why": "أقل من ١ = القيمة الحالية أقل من الاستثمار.",
+    "whyopt": [
+     "قبول",
+     "صحيح",
+     "تعادل",
+     "لا قرار"
+    ]
+   },
+   {
+    "q": "التكلفة المستهدفة =",
+    "opts": [
+     "السعر السوقي − الهامش المطلوب",
+     "التكلفة الفعلية + الهامش",
+     "السعر + الضريبة",
+     "التكلفة الثابتة فقط"
+    ],
+    "a": 0,
+    "why": "من السوق إلى التكلفة المسموحة.",
+    "whyopt": [
+     "صحيح",
+     "التكلفة الفعلية + الهامش",
+     "السعر + الضريبة",
+     "التكلفة الثابتة فقط"
+    ]
+   },
+   {
+    "q": "الفصل بين المهام يمنع:",
+    "opts": [
+     "الاجتماعات",
+     "أن يجمع شخص التنفيذ والتسجيل والتصرف",
+     "التدريب",
+     "التخطيط"
+    ],
+    "a": 1,
+    "why": "يمنع إخفاء الأخطاء.",
+    "whyopt": [
+     "الاجتماعات",
+     "صحيح",
+     "التدريب",
+     "التخطيط"
+    ]
+   },
+   {
+    "q": "وحدة بربح ٣٠٠٬٠٠٠ ورأس مال ٢٬٠٠٠٬٠٠٠، العائد:",
+    "opts": [
+     "١٥٪",
+     "١٠٪",
+     "٢٠٪",
+     "٦٪"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ ÷ ٢٬٠٠٠٬٠٠٠ = ١٥٪.",
+    "whyopt": [
+     "صحيح",
+     "١٠٪",
+     "٢٠٪",
+     "٦٪"
+    ]
+   },
+   {
+    "q": "معدل العائد الداخلي هو المعدل الذي:",
+    "opts": [
+     "يرفع الربح",
+     "يجعل صافي القيمة الحالية صفرًا",
+     "يساوي التكلفة",
+     "يزيد التدفق"
+    ],
+    "a": 1,
+    "why": "بتعريفه.",
+    "whyopt": [
+     "يرفع الربح",
+     "صحيح",
+     "يساوي التكلفة",
+     "يزيد التدفق"
+    ]
    }
   ],
   "essay": []
@@ -785,6 +870,91 @@
      "Correct.",
      "Untrue.",
      "Untrue."
+    ]
+   },
+   {
+    "q": "A profitability index of 0.9 means:",
+    "opts": [
+     "Accept",
+     "Reject",
+     "Indifference",
+     "No decision"
+    ],
+    "a": 1,
+    "why": "Below 1 means the present value is below the investment.",
+    "whyopt": [
+     "Accept",
+     "Correct",
+     "Indifference",
+     "No decision"
+    ]
+   },
+   {
+    "q": "Target cost equals:",
+    "opts": [
+     "Market price - required margin",
+     "Actual cost + margin",
+     "Price + tax",
+     "Fixed cost only"
+    ],
+    "a": 0,
+    "why": "Working back from the market price.",
+    "whyopt": [
+     "Correct",
+     "Actual cost + margin",
+     "Price + tax",
+     "Fixed cost only"
+    ]
+   },
+   {
+    "q": "Segregation of duties prevents:",
+    "opts": [
+     "Meetings",
+     "One person executing, recording and authorising",
+     "Training",
+     "Planning"
+    ],
+    "a": 1,
+    "why": "It removes the chance to conceal errors.",
+    "whyopt": [
+     "Meetings",
+     "Correct",
+     "Training",
+     "Planning"
+    ]
+   },
+   {
+    "q": "A unit with profit 300,000 and capital 2,000,000 earns:",
+    "opts": [
+     "15%",
+     "10%",
+     "20%",
+     "6%"
+    ],
+    "a": 0,
+    "why": "300,000 / 2,000,000 = 15%.",
+    "whyopt": [
+     "Correct",
+     "10%",
+     "20%",
+     "6%"
+    ]
+   },
+   {
+    "q": "The internal rate of return is the rate that:",
+    "opts": [
+     "Raises profit",
+     "Sets net present value to zero",
+     "Equals cost",
+     "Increases the flow"
+    ],
+    "a": 1,
+    "why": "By definition.",
+    "whyopt": [
+     "Raises profit",
+     "Correct",
+     "Equals cost",
+     "Increases the flow"
     ]
    }
   ],

@@ -585,6 +585,91 @@
      "جزئي.",
      "جزئي."
     ]
+   },
+   {
+    "q": "شهية المخاطرة ٢٬٠٠٠٬٠٠٠ والخسارة المتوقعة ١٬٥٥٠٬٠٠٠ يعني:",
+    "opts": [
+     "داخل الشهية",
+     "خارج الشهية",
+     "تعادل",
+     "لا صلة"
+    ],
+    "a": 0,
+    "why": "أقل من الحد المقبول.",
+    "whyopt": [
+     "صحيح",
+     "خارج الشهية",
+     "تعادل",
+     "لا صلة"
+    ]
+   },
+   {
+    "q": "نقل المخاطرة يتم بـ:",
+    "opts": [
+     "التأمين",
+     "التدريب",
+     "الجرد",
+     "الإعلان"
+    ],
+    "a": 0,
+    "why": "التأمين أو التحوط ينقل.",
+    "whyopt": [
+     "صحيح",
+     "التدريب",
+     "الجرد",
+     "الإعلان"
+    ]
+   },
+   {
+    "q": "المصادقة متعددة العوامل تخفض:",
+    "opts": [
+     "الأثر فقط",
+     "الاحتمال",
+     "الشهية",
+     "التكلفة"
+    ],
+    "a": 1,
+    "why": "تخفض احتمال الاختراق.",
+    "whyopt": [
+     "الأثر فقط",
+     "صحيح",
+     "الشهية",
+     "التكلفة"
+    ]
+   },
+   {
+    "q": "تكلفة المعالجة ٢٠٠٬٠٠٠ والوفر ٧٥٠٬٠٠٠ يعني:",
+    "opts": [
+     "المعالجة غير مجدية",
+     "المعالجة مجدية",
+     "تعادل",
+     "لا قرار"
+    ],
+    "a": 1,
+    "why": "الوفر أكبر من التكلفة.",
+    "whyopt": [
+     "المعالجة غير مجدية",
+     "صحيح",
+     "تعادل",
+     "لا قرار"
+    ]
+   },
+   {
+    "q": "النسخ الاحتياطي المُختبر يعالج مخاطر:",
+    "opts": [
+     "السيبراني",
+     "التمويل",
+     "المخزون",
+     "السمعة فقط"
+    ],
+    "a": 0,
+    "why": "استمرارية بعد الفدية.",
+    "whyopt": [
+     "صحيح",
+     "التمويل",
+     "المخزون",
+     "السمعة فقط"
+    ]
    }
   ],
   "essay": []
@@ -797,6 +882,91 @@
      "Correct.",
      "Partial.",
      "Partial."
+    ]
+   },
+   {
+    "q": "Appetite of 2,000,000 against an expected loss of 1,550,000 means:",
+    "opts": [
+     "Inside the appetite",
+     "Outside the appetite",
+     "Break-even",
+     "Unrelated"
+    ],
+    "a": 0,
+    "why": "Below the accepted limit.",
+    "whyopt": [
+     "Correct",
+     "Outside the appetite",
+     "Break-even",
+     "Unrelated"
+    ]
+   },
+   {
+    "q": "Risk transfer is done by:",
+    "opts": [
+     "Insurance",
+     "Training",
+     "Stock count",
+     "Advertising"
+    ],
+    "a": 0,
+    "why": "Insurance or hedging transfers risk.",
+    "whyopt": [
+     "Correct",
+     "Training",
+     "Stock count",
+     "Advertising"
+    ]
+   },
+   {
+    "q": "Multi-factor authentication lowers:",
+    "opts": [
+     "Impact only",
+     "Probability",
+     "Appetite",
+     "Cost"
+    ],
+    "a": 1,
+    "why": "It lowers breach probability.",
+    "whyopt": [
+     "Impact only",
+     "Correct",
+     "Appetite",
+     "Cost"
+    ]
+   },
+   {
+    "q": "Treatment costing 200,000 with a 750,000 saving is:",
+    "opts": [
+     "Not worthwhile",
+     "Worthwhile",
+     "Break-even",
+     "No decision"
+    ],
+    "a": 1,
+    "why": "The saving exceeds the cost.",
+    "whyopt": [
+     "Not worthwhile",
+     "Correct",
+     "Break-even",
+     "No decision"
+    ]
+   },
+   {
+    "q": "Tested backups address which risk:",
+    "opts": [
+     "Cyber",
+     "Financing",
+     "Inventory",
+     "Reputation only"
+    ],
+    "a": 0,
+    "why": "Continuity after ransomware.",
+    "whyopt": [
+     "Correct",
+     "Financing",
+     "Inventory",
+     "Reputation only"
     ]
    }
   ],

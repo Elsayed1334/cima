@@ -632,6 +632,91 @@
      "هذه رقابة.",
      "هذه توقع."
     ]
+   },
+   {
+    "q": "بطاقة الأداء المتوازن تشمل:",
+    "opts": [
+     "المالي فقط",
+     "المالي والعميل والعمليات والتعلم",
+     "العميل فقط",
+     "العمليات فقط"
+    ],
+    "a": 1,
+    "why": "أربعة منظورات.",
+    "whyopt": [
+     "جزئي",
+     "صحيح",
+     "جزئي",
+     "جزئي"
+    ]
+   },
+   {
+    "q": "استراتيجية التركيز تعني:",
+    "opts": [
+     "خدمة كل السوق",
+     "خدمة شريحة محددة",
+     "أقل سعر",
+     "أعلى إعلان"
+    ],
+    "a": 1,
+    "why": "سوق ضيق متخصص.",
+    "whyopt": [
+     "غير صحيح",
+     "صحيح",
+     "هذه قيادة تكلفة",
+     "غير صحيح"
+    ]
+   },
+   {
+    "q": "الميزة التنافسية تُبنى على:",
+    "opts": [
+     "الموارد والقدرات",
+     "الإعلان وحده",
+     "الحظ",
+     "الحجم وحده"
+    ],
+    "a": 0,
+    "why": "قدرات يصعب تقليدها.",
+    "whyopt": [
+     "صحيح",
+     "الإعلان وحده",
+     "الحظ",
+     "الحجم وحده"
+    ]
+   },
+   {
+    "q": "التحالف أفضل من التملك عندما:",
+    "opts": [
+     "تكون السيطرة أهم",
+     "تكون السرعة والمرونة أهم",
+     "يكون الربح أعلى",
+     "يكون الدين أقل"
+    ],
+    "a": 1,
+    "why": "المرونة تتفوق على السيطرة.",
+    "whyopt": [
+     "العكس",
+     "صحيح",
+     "ليس المعيار",
+     "ليس المعيار"
+    ]
+   },
+   {
+    "q": "بديل بعائد ١٦٪ وتكلفة رأس مال ١٨٪ يعني:",
+    "opts": [
+     "خلق قيمة",
+     "استهلاك قيمة",
+     "تعادل",
+     "قرار عشوائي"
+    ],
+    "a": 1,
+    "why": "العائد تحت التكلفة يستهلك القيمة.",
+    "whyopt": [
+     "خلق قيمة",
+     "صحيح",
+     "تعادل",
+     "قرار عشوائي"
+    ]
    }
   ],
   "essay": []
@@ -857,6 +942,91 @@
      "Correct.",
      "That is control.",
      "That is a forecast."
+    ]
+   },
+   {
+    "q": "The balanced scorecard covers:",
+    "opts": [
+     "Financial only",
+     "Financial, customer, process and learning",
+     "Customer only",
+     "Process only"
+    ],
+    "a": 1,
+    "why": "Four perspectives.",
+    "whyopt": [
+     "Partial",
+     "Correct",
+     "Partial",
+     "Partial"
+    ]
+   },
+   {
+    "q": "A focus strategy means:",
+    "opts": [
+     "Serving the whole market",
+     "Serving a defined segment",
+     "The lowest price",
+     "The most advertising"
+    ],
+    "a": 1,
+    "why": "A narrow specialised market.",
+    "whyopt": [
+     "Untrue",
+     "Correct",
+     "That is cost leadership",
+     "Untrue"
+    ]
+   },
+   {
+    "q": "Competitive advantage is built on:",
+    "opts": [
+     "Resources and capabilities",
+     "Advertising alone",
+     "Luck",
+     "Size alone"
+    ],
+    "a": 0,
+    "why": "Capabilities that are hard to imitate.",
+    "whyopt": [
+     "Correct",
+     "Advertising alone",
+     "Luck",
+     "Size alone"
+    ]
+   },
+   {
+    "q": "An alliance beats ownership when:",
+    "opts": [
+     "Control matters most",
+     "Speed and flexibility matter most",
+     "Profit is higher",
+     "Debt is lower"
+    ],
+    "a": 1,
+    "why": "Flexibility outweighs control.",
+    "whyopt": [
+     "The opposite",
+     "Correct",
+     "Not the test",
+     "Not the test"
+    ]
+   },
+   {
+    "q": "An option returning 16% against an 18% cost of capital:",
+    "opts": [
+     "Creates value",
+     "Consumes value",
+     "Breaks even",
+     "Is arbitrary"
+    ],
+    "a": 1,
+    "why": "A return below the cost consumes value.",
+    "whyopt": [
+     "Creates value",
+     "Correct",
+     "Breaks even",
+     "Is arbitrary"
     ]
    }
   ],

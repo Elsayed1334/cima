@@ -608,6 +608,91 @@
      "ليست ممنوعة.",
      "تفيد بعد التعديل."
     ]
+   },
+   {
+    "q": "الرفع المالي =",
+    "opts": [
+     "حقوق الملكية ÷ الدين",
+     "الدين ÷ حقوق الملكية",
+     "الأصول ÷ الدين",
+     "الربح ÷ الدين"
+    ],
+    "a": 1,
+    "why": "الدين إلى حقوق الملكية.",
+    "whyopt": [
+     "حقوق الملكية ÷ الدين",
+     "صحيح",
+     "الأصول ÷ الدين",
+     "الربح ÷ الدين"
+    ]
+   },
+   {
+    "q": "السيطرة على الابن عادة عند:",
+    "opts": [
+     "أكثر من ٥٠٪ من حقوق التصويت",
+     "أقل من ٢٠٪",
+     "٢٥٪ بالضبط",
+     "أي حصة"
+    ],
+    "a": 0,
+    "why": "حد السيطرة المفترض.",
+    "whyopt": [
+     "صحيح",
+     "أقل من ٢٠٪",
+     "٢٥٪ بالضبط",
+     "أي حصة"
+    ]
+   },
+   {
+    "q": "صافي القيمة البيعية تعني:",
+    "opts": [
+     "سعر البيع المتوقع ناقص تكاليف الإتمام والبيع",
+     "التكلفة",
+     "القيمة الدفترية",
+     "سعر الشراء"
+    ],
+    "a": 0,
+    "why": "تعريف صافي القيمة البيعية.",
+    "whyopt": [
+     "صحيح",
+     "التكلفة",
+     "القيمة الدفترية",
+     "سعر الشراء"
+    ]
+   },
+   {
+    "q": "دين ٣٠٬٠٠٠٬٠٠٠ بتكلفة ٦٪ بعد الضريبة وحقوق ٧٠٬٠٠٠٬٠٠٠ بتكلفة ١٣٪، المرجحة:",
+    "opts": [
+     "١٠٫٩٪",
+     "١١٪",
+     "٩٪",
+     "١٣٪"
+    ],
+    "a": 0,
+    "why": "٠٫٣ × ٦ + ٠٫٧ × ١٣ = ١٠٫٩٪.",
+    "whyopt": [
+     "صحيح",
+     "١١٪",
+     "٩٪",
+     "١٣٪"
+    ]
+   },
+   {
+    "q": "الشهرة تُختبر سنويًا بـ:",
+    "opts": [
+     "الإهلاك",
+     "اختبار الاضمحلال",
+     "الجرد",
+     "التأمين"
+    ],
+    "a": 1,
+    "why": "لا تُهلك بل تُختبر للاضمحلال.",
+    "whyopt": [
+     "الإهلاك",
+     "صحيح",
+     "الجرد",
+     "التأمين"
+    ]
    }
   ],
   "essay": []
@@ -827,6 +912,91 @@
      "Correct.",
      "Not prohibited.",
      "Useful after adjustment."
+    ]
+   },
+   {
+    "q": "Gearing equals:",
+    "opts": [
+     "Equity / debt",
+     "Debt / equity",
+     "Assets / debt",
+     "Profit / debt"
+    ],
+    "a": 1,
+    "why": "Debt to equity.",
+    "whyopt": [
+     "Equity / debt",
+     "Correct",
+     "Assets / debt",
+     "Profit / debt"
+    ]
+   },
+   {
+    "q": "Control over a subsidiary usually exists at:",
+    "opts": [
+     "More than 50% of voting rights",
+     "Less than 20%",
+     "Exactly 25%",
+     "Any holding"
+    ],
+    "a": 0,
+    "why": "The presumed control threshold.",
+    "whyopt": [
+     "Correct",
+     "Less than 20%",
+     "Exactly 25%",
+     "Any holding"
+    ]
+   },
+   {
+    "q": "Net realisable value means:",
+    "opts": [
+     "Expected selling price less costs to complete and sell",
+     "Cost",
+     "Book value",
+     "Purchase price"
+    ],
+    "a": 0,
+    "why": "The definition of NRV.",
+    "whyopt": [
+     "Correct",
+     "Cost",
+     "Book value",
+     "Purchase price"
+    ]
+   },
+   {
+    "q": "Debt 30,000,000 at 6% after tax and equity 70,000,000 at 13% give a WACC of:",
+    "opts": [
+     "10.9%",
+     "11%",
+     "9%",
+     "13%"
+    ],
+    "a": 0,
+    "why": "0.3 x 6 + 0.7 x 13 = 10.9%.",
+    "whyopt": [
+     "Correct",
+     "11%",
+     "9%",
+     "13%"
+    ]
+   },
+   {
+    "q": "Goodwill is tested annually by:",
+    "opts": [
+     "Amortisation",
+     "An impairment test",
+     "Stock count",
+     "Insurance"
+    ],
+    "a": 1,
+    "why": "It is not amortised but tested for impairment.",
+    "whyopt": [
+     "Amortisation",
+     "Correct",
+     "Stock count",
+     "Insurance"
     ]
    }
   ],

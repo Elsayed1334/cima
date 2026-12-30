@@ -586,6 +586,91 @@
      "غير صحيح.",
      "غير صحيح."
     ]
+   },
+   {
+    "q": "نموذج جوردون: القيمة =",
+    "opts": [
+     "التوزيع القادم ÷ (التكلفة − النمو)",
+     "الربح × المضاعف",
+     "التدفق × ٥",
+     "الأصول − الالتزامات"
+    ],
+    "a": 0,
+    "why": "نموذج نمو التوزيعات.",
+    "whyopt": [
+     "صحيح",
+     "هذا المضاعف",
+     "حساب عشوائي",
+     "هذا صافي الأصول"
+    ]
+   },
+   {
+    "q": "مخاطر سعر الفائدة تصيب:",
+    "opts": [
+     "قيمة الدين بتغير السوق",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "قيمة الدين تتغير بالسوق.",
+    "whyopt": [
+     "صحيح",
+     "المخزون",
+     "الأجور",
+     "الإهلاك"
+    ]
+   },
+   {
+    "q": "مضاعف ٨ وربح ٩٠٠٬٠٠٠ يعطي قيمة:",
+    "opts": [
+     "٧٬٢٠٠٬٠٠٠",
+     "١٥٬٤٥٠٬٠٠٠",
+     "١٬٠٨١٬٠٠٠",
+     "٩٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٠٬٠٠٠ × ٨.",
+    "whyopt": [
+     "صحيح",
+     "هذه القيمة النهائية",
+     "هذه السنة الأولى",
+     "هذا الربح"
+    ]
+   },
+   {
+    "q": "إعادة شراء الأسهم تُستخدم لـ:",
+    "opts": [
+     "زيادة عدد الأسهم",
+     "إعادة رأس المال للمساهمين",
+     "خفض الربح",
+     "زيادة الدين"
+    ],
+    "a": 1,
+    "why": "بديل عن التوزيع النقدي.",
+    "whyopt": [
+     "العكس",
+     "صحيح",
+     "ليست الغرض",
+     "ليست الغرض"
+    ]
+   },
+   {
+    "q": "التأجير التمويلي يُعامل كـ:",
+    "opts": [
+     "مصروف إيجار",
+     "التزام وأصل",
+     "إيراد",
+     "ضريبة"
+    ],
+    "a": 1,
+    "why": "يُعترف بالأصل والالتزام.",
+    "whyopt": [
+     "مصروف إيجار",
+     "صحيح",
+     "إيراد",
+     "ضريبة"
+    ]
    }
   ],
   "essay": []
@@ -799,6 +884,91 @@
      "Not enough.",
      "Untrue.",
      "Untrue."
+    ]
+   },
+   {
+    "q": "In the Gordon model value equals:",
+    "opts": [
+     "Next dividend / (cost - growth)",
+     "Profit x multiple",
+     "Flow x 5",
+     "Assets - liabilities"
+    ],
+    "a": 0,
+    "why": "The dividend growth model.",
+    "whyopt": [
+     "Correct",
+     "That is the multiple",
+     "Arbitrary",
+     "That is net assets"
+    ]
+   },
+   {
+    "q": "Interest rate risk hits:",
+    "opts": [
+     "The value of debt as rates move",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Debt value moves with the market rate.",
+    "whyopt": [
+     "Correct",
+     "Inventory",
+     "Wages",
+     "Depreciation"
+    ]
+   },
+   {
+    "q": "A multiple of 8 on a profit of 900,000 gives:",
+    "opts": [
+     "7,200,000",
+     "15,450,000",
+     "1,081,000",
+     "900,000"
+    ],
+    "a": 0,
+    "why": "900,000 x 8 = 7,200,000.",
+    "whyopt": [
+     "Correct",
+     "That is the terminal value",
+     "That is year one",
+     "That is the profit"
+    ]
+   },
+   {
+    "q": "A share buyback is used to:",
+    "opts": [
+     "Increase the share count",
+     "Return capital to shareholders",
+     "Lower profit",
+     "Raise debt"
+    ],
+    "a": 1,
+    "why": "An alternative to a cash dividend.",
+    "whyopt": [
+     "The opposite",
+     "Correct",
+     "Not its purpose",
+     "Not its purpose"
+    ]
+   },
+   {
+    "q": "A finance lease is treated as:",
+    "opts": [
+     "A rent expense",
+     "A liability and an asset",
+     "Revenue",
+     "Tax"
+    ],
+    "a": 1,
+    "why": "The asset and liability are recognised.",
+    "whyopt": [
+     "A rent expense",
+     "Correct",
+     "Revenue",
+     "Tax"
     ]
    }
   ],

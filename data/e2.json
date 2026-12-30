@@ -553,6 +553,91 @@
      "العكس.",
      "غير مطلوب."
     ]
+   },
+   {
+    "q": "في E2، المنظومة تعني:",
+    "opts": [
+     "المنشأة وحدها",
+     "الموردين والشركاء والمنافسين والجهات التنظيمية",
+     "قسم المبيعات",
+     "رأس المال"
+    ],
+    "a": 1,
+    "why": "المنظومة تشمل الشبكة المحيطة بالمنشأة.",
+    "whyopt": [
+     "المنشأة وحدها",
+     "صحيح",
+     "قسم واحد",
+     "رأس المال"
+    ]
+   },
+   {
+    "q": "مؤشر يقيس الحجم فقط بلا مؤشر جودة يؤدي إلى:",
+    "opts": [
+     "تحسين الجودة",
+     "تدهور الجودة",
+     "خفض المخزون",
+     "زيادة التدريب"
+    ],
+    "a": 1,
+    "why": "الحجم يُطلب على حساب الجودة.",
+    "whyopt": [
+     "تحسين الجودة",
+     "صحيح",
+     "خفض المخزون",
+     "زيادة التدريب"
+    ]
+   },
+   {
+    "q": "WBS في المشروع تعني:",
+    "opts": [
+     "هيكل تجزئة العمل",
+     "جدول التكلفة",
+     "تقرير الجودة",
+     "خطة البيع"
+    ],
+    "a": 0,
+    "why": "تجزئة المشروع إلى حزم عمل.",
+    "whyopt": [
+     "صحيح",
+     "جدول التكلفة",
+     "تقرير الجودة",
+     "خطة البيع"
+    ]
+   },
+   {
+    "q": "مشروع تكلفته ٤٠٠٬٠٠٠ وتدفقه السنوي ١٠٠٬٠٠٠، فترة الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "سنتان"
+    ],
+    "a": 0,
+    "why": "٤٠٠٬٠٠٠ ÷ ١٠٠٬٠٠٠ = ٤.",
+    "whyopt": [
+     "صحيح",
+     "٣ سنوات",
+     "٥ سنوات",
+     "سنتان"
+    ]
+   },
+   {
+    "q": "نظرية التوقع تربط الأداء بـ:",
+    "opts": [
+     "السن",
+     "توقع أن الجهد يؤدي إلى نتيجة ومكافأة",
+     "عدد ساعات العمل",
+     "المكان"
+    ],
+    "a": 1,
+    "why": "الربط بين الجهد والأداء والمكافأة.",
+    "whyopt": [
+     "السن",
+     "صحيح",
+     "عدد ساعات العمل",
+     "المكان"
+    ]
    }
   ],
   "essay": []
@@ -757,6 +842,91 @@
      "Correct.",
      "The opposite.",
      "Not required."
+    ]
+   },
+   {
+    "q": "In E2 the ecosystem means:",
+    "opts": [
+     "The organisation alone",
+     "Suppliers, partners, competitors and regulators",
+     "The sales department",
+     "Capital"
+    ],
+    "a": 1,
+    "why": "The network around the organisation.",
+    "whyopt": [
+     "The organisation alone",
+     "Correct",
+     "One department",
+     "Capital"
+    ]
+   },
+   {
+    "q": "A volume-only measure leads to:",
+    "opts": [
+     "Better quality",
+     "Quality deterioration",
+     "Lower inventory",
+     "More training"
+    ],
+    "a": 1,
+    "why": "Volume is pursued at the expense of quality.",
+    "whyopt": [
+     "Better quality",
+     "Correct",
+     "Lower inventory",
+     "More training"
+    ]
+   },
+   {
+    "q": "WBS in a project means:",
+    "opts": [
+     "Work breakdown structure",
+     "Cost schedule",
+     "Quality report",
+     "Sales plan"
+    ],
+    "a": 0,
+    "why": "It decomposes the project into work packages.",
+    "whyopt": [
+     "Correct",
+     "Cost schedule",
+     "Quality report",
+     "Sales plan"
+    ]
+   },
+   {
+    "q": "A project costs 400,000 with an annual flow of 100,000; payback is:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "400,000 / 100,000 = 4.",
+    "whyopt": [
+     "Correct",
+     "3 years",
+     "5 years",
+     "2 years"
+    ]
+   },
+   {
+    "q": "Expectancy theory links performance to:",
+    "opts": [
+     "Age",
+     "The expectation that effort leads to an outcome and reward",
+     "Hours worked",
+     "Location"
+    ],
+    "a": 1,
+    "why": "The effort to performance to reward link.",
+    "whyopt": [
+     "Age",
+     "Correct",
+     "Hours worked",
+     "Location"
     ]
    }
   ],
