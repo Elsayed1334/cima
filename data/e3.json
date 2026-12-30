@@ -802,6 +802,91 @@
      "غير صحيح",
      "غير صحيح"
     ]
+   },
+   {
+    "q": "تحليل الموارد يحدد:",
+    "opts": [
+     "ما تُتقنه المنشأة فعلًا",
+     "حجم الإعلان",
+     "سعر السهم",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "القدرات الفعلية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "استراتيجية التمييز تحتاج:",
+    "opts": [
+     "قدرة إبداع وعلامة",
+     "أقل سعر",
+     "حجمًا كبيرًا فقط",
+     "توزيعًا واسعًا فقط"
+    ],
+    "a": 0,
+    "why": "إبداع وعلامة.",
+    "whyopt": [
+     "صحيح",
+     "هذه التكلفة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التنويع غير المرتبط يزيد:",
+    "opts": [
+     "تعقيد الإدارة",
+     "التركيز",
+     "الكفاءة دائمًا",
+     "السيولة"
+    ],
+    "a": 0,
+    "why": "تعقيد إداري.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حصة السوق تنخفض مع نمو السوق، هذا مؤشر:",
+    "opts": [
+     "فقدان قدرة تنافسية",
+     "نجاح",
+     "خفض تكلفة",
+     "تحسين جودة"
+    ],
+    "a": 0,
+    "why": "فقدان حصة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة الاستراتيجية تكون:",
+    "opts": [
+     "دورية مع نقاط قرار",
+     "سنوية فقط",
+     "بعد الفشل",
+     "بلا مؤشرات"
+    ],
+    "a": 0,
+    "why": "دورية بنقاط قرار.",
+    "whyopt": [
+     "صحيح",
+     "غير كافٍ",
+     "متأخرة",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1214,6 +1299,91 @@
      "The opposite",
      "Untrue",
      "Untrue"
+    ]
+   },
+   {
+    "q": "Resource analysis identifies:",
+    "opts": [
+     "What the organisation genuinely does well",
+     "Ad spend",
+     "Share price",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Real capabilities.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A differentiation strategy needs:",
+    "opts": [
+     "Innovation capability and a brand",
+     "The lowest price",
+     "Only large volume",
+     "Only wide distribution"
+    ],
+    "a": 0,
+    "why": "Innovation and brand.",
+    "whyopt": [
+     "Correct",
+     "That is cost leadership",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Unrelated diversification increases:",
+    "opts": [
+     "Management complexity",
+     "Focus",
+     "Efficiency always",
+     "Liquidity"
+    ],
+    "a": 0,
+    "why": "Management complexity.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Market share falling while the market grows is a sign of:",
+    "opts": [
+     "Losing competitive strength",
+     "Success",
+     "Cost reduction",
+     "Better quality"
+    ],
+    "a": 0,
+    "why": "Share loss.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Strategic control should be:",
+    "opts": [
+     "Periodic with decision points",
+     "Annual only",
+     "After failure",
+     "Without indicators"
+    ],
+    "a": 0,
+    "why": "Periodic with decision points.",
+    "whyopt": [
+     "Correct",
+     "Not enough",
+     "Too late",
+     "No"
     ]
    }
   ],

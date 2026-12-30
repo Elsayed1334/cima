@@ -879,6 +879,91 @@
      "جزئي",
      "لا"
     ]
+   },
+   {
+    "q": "الإطار المفاهيمي يحدد:",
+    "opts": [
+     "هدف القوائم وخصائصها وعناصرها",
+     "نسب الضرائب",
+     "أسعار الفائدة",
+     "سياسة التوزيع"
+    ],
+    "a": 0,
+    "why": "الهدف والخصائص والعناصر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاستمرارية تعني:",
+    "opts": [
+     "افتراض استمرار المنشأة",
+     "تصفيتها",
+     "بيعها",
+     "إغلاقها"
+    ],
+    "a": 0,
+    "why": "افتراض الاستمرار.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ضريبة القيمة المضافة على المبيعات تُعد:",
+    "opts": [
+     "التزامًا على المنشأة تجاه الجهة الضريبية",
+     "إيرادًا",
+     "مصروفًا",
+     "أصلًا"
+    ],
+    "a": 0,
+    "why": "تُحصَّل لصالح الجهة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أيام المدينين ٤٥ يومًا تعني:",
+    "opts": [
+     "التحصيل يستغرق ٤٥ يومًا وسطًا",
+     "الدفع للموردين ٤٥",
+     "المخزون ٤٥",
+     "الربح ٤٥"
+    ],
+    "a": 0,
+    "why": "متوسط فترة التحصيل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٣٦٥٬٠٠٠ ومدينون ٤٥٬٠٠٠، أيام المدينين:",
+    "opts": [
+     "٤٥ يومًا",
+     "٣٦ يومًا",
+     "٤٠ يومًا",
+     "٥٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٤٥٬٠٠٠ ÷ (٣٦٥٬٠٠٠ ÷ ٣٦٥).",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1272,6 +1357,91 @@
      "That is profit",
      "Partial",
      "No"
+    ]
+   },
+   {
+    "q": "The conceptual framework sets:",
+    "opts": [
+     "The objective, qualitative characteristics and elements",
+     "Tax rates",
+     "Interest rates",
+     "Dividend policy"
+    ],
+    "a": 0,
+    "why": "Objective, characteristics and elements.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Going concern assumes:",
+    "opts": [
+     "The entity continues",
+     "Liquidation",
+     "Sale",
+     "Closure"
+    ],
+    "a": 0,
+    "why": "Continuation.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Output VAT is:",
+    "opts": [
+     "A liability to the tax authority",
+     "Revenue",
+     "An expense",
+     "An asset"
+    ],
+    "a": 0,
+    "why": "Collected on behalf of the authority.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Receivable days of 45 means:",
+    "opts": [
+     "Collection takes 45 days on average",
+     "Payment to suppliers is 45",
+     "Inventory is 45",
+     "Profit is 45"
+    ],
+    "a": 0,
+    "why": "Average collection period.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 365,000 with receivables of 45,000 give receivable days of:",
+    "opts": [
+     "45",
+     "36",
+     "40",
+     "50"
+    ],
+    "a": 0,
+    "why": "45,000 / (365,000 / 365).",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

@@ -755,6 +755,91 @@
      "خطأ",
      "لا علاقة"
     ]
+   },
+   {
+    "q": "مخاطر عالية الاحتمال منخفضة الأثر تُدار بـ:",
+    "opts": [
+     "ضوابط تشغيلية يومية",
+     "خطة استمرارية",
+     "تأمين شامل",
+     "تجاهل"
+    ],
+    "a": 0,
+    "why": "ضوابط يومية.",
+    "whyopt": [
+     "صحيح",
+     "غير مناسب",
+     "غير مناسب",
+     "لا"
+    ]
+   },
+   {
+    "q": "اختبار ضابط على ٤٠ عملية بانحرافين يعني معدل:",
+    "opts": [
+     "٥٪",
+     "٢٪",
+     "٨٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "٢ ÷ ٤٠ = ٥٪.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أهم عنصر في خطة الاستجابة للحوادث:",
+    "opts": [
+     "أدوار واضحة وتواصل محدد",
+     "إخفاء الحادث",
+     "إيقاف كل الأنظمة",
+     "انتظار المورد"
+    ],
+    "a": 0,
+    "why": "أدوار وتواصل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على الموردين تشمل:",
+    "opts": [
+     "تقييم المخاطر والتدقيق",
+     "الثقة فقط",
+     "السعر فقط",
+     "السمعة فقط"
+    ],
+    "a": 0,
+    "why": "تقييم وتدقيق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة الامتثال التنظيمي تُدار بـ:",
+    "opts": [
+     "متابعة التغييرات وضوابط داخلية",
+     "تجاهل التنظيم",
+     "تأجيل",
+     "توكيل خارجي فقط"
+    ],
+    "a": 0,
+    "why": "متابعة وضوابط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1154,6 +1239,91 @@
      "Correct",
      "Wrong",
      "Unrelated"
+    ]
+   },
+   {
+    "q": "A high-probability low-impact risk is managed with:",
+    "opts": [
+     "Daily operational controls",
+     "A continuity plan",
+     "Blanket insurance",
+     "Neglect"
+    ],
+    "a": 0,
+    "why": "Daily controls.",
+    "whyopt": [
+     "Correct",
+     "Not suitable",
+     "Not suitable",
+     "No"
+    ]
+   },
+   {
+    "q": "Testing a control on 40 items with 2 exceptions gives a rate of:",
+    "opts": [
+     "5%",
+     "2%",
+     "8%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "2 / 40 = 5%.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The key element of an incident response plan is:",
+    "opts": [
+     "Clear roles and defined communication",
+     "Hiding the incident",
+     "Stopping all systems",
+     "Waiting for the supplier"
+    ],
+    "a": 0,
+    "why": "Roles and communication.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Supplier control includes:",
+    "opts": [
+     "Risk assessment and audit",
+     "Trust only",
+     "Price only",
+     "Reputation only"
+    ],
+    "a": 0,
+    "why": "Assessment and audit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Regulatory compliance risk is managed with:",
+    "opts": [
+     "Monitoring changes and internal controls",
+     "Ignoring regulation",
+     "Delay",
+     "Outsourcing only"
+    ],
+    "a": 0,
+    "why": "Monitoring and controls.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

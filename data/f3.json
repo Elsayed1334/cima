@@ -756,6 +756,91 @@
      "غير صحيح",
      "غير صحيح"
     ]
+   },
+   {
+    "q": "القيمة النهائية تمثل:",
+    "opts": [
+     "قيمة التدفقات بعد فترة التوقع",
+     "قيمة السنة الأولى",
+     "الربح الحالي",
+     "الدين"
+    ],
+    "a": 0,
+    "why": "ما بعد فترة التوقع.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة معدل الخصم مع ثبات التدفق تؤدي إلى:",
+    "opts": [
+     "قيمة أقل",
+     "قيمة أعلى",
+     "لا تغيير",
+     "قيمة صفر"
+    ],
+    "a": 0,
+    "why": "قيمة أقل.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مصدر تمويل لا يُلزم بسداد أصل:",
+    "opts": [
+     "حقوق الملكية",
+     "السندات",
+     "القرض",
+     "التأجير"
+    ],
+    "a": 0,
+    "why": "حقوق الملكية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر العملة تُدار بـ:",
+    "opts": [
+     "عقود آجلة أو مطابقة العملة",
+     "تغيير المورد",
+     "خفض السعر",
+     "زيادة المخزون"
+    ],
+    "a": 0,
+    "why": "آجل أو مطابقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مضاعف القطاع ٦ وربح ٥٠٠٬٠٠٠ يعطي:",
+    "opts": [
+     "٣٬٠٠٠٬٠٠٠",
+     "٢٬٥٠٠٬٠٠٠",
+     "٦٬٠٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠٬٠٠٠ × ٦.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "هذا الربح"
+    ]
    }
   ],
   "essay": [
@@ -773,6 +858,14 @@
      "تُحدد المخاطرة أولًا: حجم التعرّض ومدة الالتزام، وهل هو تدفق مؤكد أم متوقع.",
      "يُختار الأداة: مطابقة الإيراد بالمصروف بنفس العملة، أو عقد آجل لتثبيت سعر، أو خيار للحماية مع الاحتفاظ بالمنفعة، أو اتفاقية سعر فائدة.",
      "يُوثَّق الغرض والمبلغ والمدة، وتُقاس الفاعلية دوريًا، ويُفصح عن الأدوات وأثرها؛ فالتحوط ينقل المخاطرة ولا يخلق ربحًا."
+    ]
+   },
+   {
+    "q": "كيف تُقيّم منشأة صغيرة بيعت لمالك واحد؟ اذكر منهجًا عمليًا.",
+    "a": [
+     "ابدأ من الأرباح القابلة للاستمرار: عدّل راتب المالك إلى سعر السوق، واستبعد البنود غير المتكررة، وتأكد أن الربح مدعوم نقدًا.",
+     "طبّق أكثر من طريقة: مضاعف أرباح مشابهي القطاع، وتدفق نقدي مخصوم بمعدل يعكس مخاطرة الحجم والاعتماد على المالك.",
+     "اختم بنطاق، واذكر أسباب الفارق (الاعتماد على عميل واحد، نقص الإدارة، أصول غير مسجلة)، واشترط ضمانات في العقد."
     ]
    }
   ]
@@ -1157,6 +1250,91 @@
      "Untrue",
      "Untrue"
     ]
+   },
+   {
+    "q": "Terminal value represents:",
+    "opts": [
+     "The value of flows beyond the forecast period",
+     "Year-one value",
+     "Current profit",
+     "Debt"
+    ],
+    "a": 0,
+    "why": "Value after the forecast horizon.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A higher discount rate with an unchanged flow gives:",
+    "opts": [
+     "A lower value",
+     "A higher value",
+     "No change",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "A lower value.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A source of funds with no repayment of principal:",
+    "opts": [
+     "Equity",
+     "Bonds",
+     "A loan",
+     "A lease"
+    ],
+    "a": 0,
+    "why": "Equity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Currency risk is managed with:",
+    "opts": [
+     "Forwards or currency matching",
+     "Changing supplier",
+     "Cutting price",
+     "Raising inventory"
+    ],
+    "a": 0,
+    "why": "Forwards or matching.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A sector multiple of 6 on a profit of 500,000 gives:",
+    "opts": [
+     "3,000,000",
+     "2,500,000",
+     "6,000,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "500,000 x 6.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "That is the profit"
+    ]
    }
   ],
   "essay": [
@@ -1174,6 +1352,14 @@
      "Define the exposure first: its size and duration, and whether the flow is certain or expected.",
      "Choose the instrument: matching revenue and cost in the same currency, a forward to fix a rate, an option that keeps the upside, or an interest rate agreement.",
      "Document the purpose, amount and duration, measure effectiveness periodically and disclose the instruments and their effect; hedging transfers risk and creates no profit."
+    ]
+   },
+   {
+    "q": "How do you value a small owner-managed business? Give a practical method.",
+    "a": [
+     "Start from sustainable earnings: adjust the owner salary to market rate, exclude non-recurring items and confirm the profit is cash-backed.",
+     "Apply more than one method: a peer earnings multiple, and a discounted cash flow at a rate reflecting size and owner dependence.",
+     "End with a range, state the reasons for the gap (one-customer dependence, thin management, unrecorded assets) and require warranties in the contract."
     ]
    }
   ]

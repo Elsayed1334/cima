@@ -723,6 +723,91 @@
      "لا يعالج السبب",
      "لا يعالج"
     ]
+   },
+   {
+    "q": "مصفوفة مهارات الفريق تُستخدم لـ:",
+    "opts": [
+     "تحديد فجوات التدريب",
+     "تحديد الأسعار",
+     "حساب الإهلاك",
+     "إعداد الميزانية"
+    ],
+    "a": 0,
+    "why": "فجوات المهارة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم الأداء الجيد يقوم على:",
+    "opts": [
+     "أهداف واضحة وأدلة",
+     "انطباع شخصي",
+     "مقارنة بين الأفراد فقط",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "أهداف وأدلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التغذية الراجعة الفعالة تكون:",
+    "opts": [
+     "محددة وفي وقتها",
+     "عامة ومتأخرة",
+     "سرية دائمًا",
+     "مرة في السنة"
+    ],
+    "a": 0,
+    "why": "محددة وفورية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع متأخر بسبب مورد خارجي: الإجراء الأول:",
+    "opts": [
+     "تقييم أثر التأخير وخطة بديلة",
+     "إلغاء المشروع",
+     "لوم الفريق",
+     "تجاهل التأخير"
+    ],
+    "a": 0,
+    "why": "قياس الأثر ثم بديل.",
+    "whyopt": [
+     "صحيح",
+     "متسرع",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر رضا العميل يقيس:",
+    "opts": [
+     "الجودة المدركة",
+     "التكلفة",
+     "السيولة",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "جودة مدركة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1114,6 +1199,91 @@
      "Correct",
      "Does not fix the cause",
      "Ignores it"
+    ]
+   },
+   {
+    "q": "A team skills matrix is used to:",
+    "opts": [
+     "Identify training gaps",
+     "Set prices",
+     "Compute depreciation",
+     "Prepare a budget"
+    ],
+    "a": 0,
+    "why": "Skill gaps.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A good appraisal rests on:",
+    "opts": [
+     "Clear objectives and evidence",
+     "Personal impression",
+     "Ranking people only",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Objectives and evidence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Effective feedback is:",
+    "opts": [
+     "Specific and timely",
+     "General and late",
+     "Always secret",
+     "Once a year"
+    ],
+    "a": 0,
+    "why": "Specific and timely.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project delayed by an external supplier: the first action is:",
+    "opts": [
+     "Assess the impact and plan an alternative",
+     "Cancel the project",
+     "Blame the team",
+     "Ignore the delay"
+    ],
+    "a": 0,
+    "why": "Measure impact then plan.",
+    "whyopt": [
+     "Correct",
+     "Hasty",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Customer satisfaction measures:",
+    "opts": [
+     "Perceived quality",
+     "Cost",
+     "Liquidity",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Perceived quality.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

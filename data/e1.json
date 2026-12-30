@@ -830,6 +830,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "أتمتة العمليات الروبوتية (RPA) تناسب:",
+    "opts": [
+     "المهام المتكررة القاعدية",
+     "القرارات الاستراتيجية",
+     "التفاوض",
+     "الإبداع"
+    ],
+    "a": 0,
+    "why": "المهام القاعدية المتكررة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حوكمة البيانات تعني:",
+    "opts": [
+     "من يملك البيانات ومن يستخدمها وبأي ضوابط",
+     "شراء أجهزة",
+     "إلغاء الأمن",
+     "حذف السجلات"
+    ],
+    "a": 0,
+    "why": "ملكية واستخدام وضوابط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لوحة المعلومات الجيدة تعرض:",
+    "opts": [
+     "مؤشرات قليلة مرتبطة بالهدف",
+     "كل الأرقام",
+     "بيانات خام",
+     "رأيًا"
+    ],
+    "a": 0,
+    "why": "قليل مرتبط بالهدف.",
+    "whyopt": [
+     "صحيح",
+     "يزيد التشويش",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم شرط لنجاح مشروع تقني:",
+    "opts": [
+     "تبني المستخدمين",
+     "أحدث تقنية",
+     "أكبر ميزانية",
+     "أطول خطة"
+    ],
+    "a": 0,
+    "why": "التبني هو النجاح.",
+    "whyopt": [
+     "صحيح",
+     "ليس شرطًا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر الأمن السيبراني على المحاسب تشمل:",
+    "opts": [
+     "احتيال تحويل الأموال",
+     "تحسين التقارير",
+     "خفض التكلفة",
+     "زيادة المبيعات"
+    ],
+    "a": 0,
+    "why": "الاحتيال المالي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1236,6 +1321,91 @@
      "Wrong",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Robotic process automation fits:",
+    "opts": [
+     "Repetitive transactional tasks",
+     "Strategic decisions",
+     "Negotiation",
+     "Creativity"
+    ],
+    "a": 0,
+    "why": "Repetitive transactional work.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Data governance means:",
+    "opts": [
+     "Who owns data, who uses it and under which controls",
+     "Buying hardware",
+     "Removing security",
+     "Deleting records"
+    ],
+    "a": 0,
+    "why": "Ownership, use and controls.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A good dashboard shows:",
+    "opts": [
+     "Few indicators tied to the objective",
+     "Every number",
+     "Raw data",
+     "Opinion"
+    ],
+    "a": 0,
+    "why": "Few measures tied to the goal.",
+    "whyopt": [
+     "Correct",
+     "It clutters",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key condition for a technology project is:",
+    "opts": [
+     "User adoption",
+     "The newest technology",
+     "The largest budget",
+     "The longest plan"
+    ],
+    "a": 0,
+    "why": "Adoption is success.",
+    "whyopt": [
+     "Correct",
+     "Not the condition",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A cyber risk for the accountant includes:",
+    "opts": [
+     "Payment fraud",
+     "Better reporting",
+     "Lower cost",
+     "Higher sales"
+    ],
+    "a": 0,
+    "why": "Financial fraud.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

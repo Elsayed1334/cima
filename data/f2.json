@@ -778,6 +778,91 @@
      "جزئي",
      "جزئي"
     ]
+   },
+   {
+    "q": "زيادة رأس المال بالإصدار الجديد تؤدي إلى:",
+    "opts": [
+     "تمييع الملكية",
+     "زيادة الدين",
+     "خفض الرفع فقط",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "تمييع للمساهمين الحاليين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن السياسات المحاسبية يخدم:",
+    "opts": [
+     "القابلية للمقارنة",
+     "إخفاء الأرقام",
+     "تقليل الضريبة",
+     "زيادة الإيراد"
+    ],
+    "a": 0,
+    "why": "المقارنة بين الشركات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "حقوق الأقلية تظهر في:",
+    "opts": [
+     "حقوق الملكية",
+     "الالتزامات",
+     "الأصول",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "داخل حقوق الملكية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ارتفاع نسبة الرفع مع ثبات الربح يعني:",
+    "opts": [
+     "مخاطرة أعلى",
+     "مخاطرة أقل",
+     "سيولة أعلى",
+     "ربحًا أعلى"
+    ],
+    "a": 0,
+    "why": "مخاطرة أعلى.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التحليل الرأسي للقوائم يقارن البنود بـ:",
+    "opts": [
+     "الإيراد أو إجمالي الأصول",
+     "السنة السابقة فقط",
+     "القطاع فقط",
+     "الموازنة"
+    ],
+    "a": 0,
+    "why": "نسبة إلى أساس.",
+    "whyopt": [
+     "صحيح",
+     "هذا أفقي",
+     "جزئي",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1184,6 +1269,91 @@
      "Partial",
      "Partial",
      "Partial"
+    ]
+   },
+   {
+    "q": "A new share issue leads to:",
+    "opts": [
+     "Dilution of ownership",
+     "More debt",
+     "Only lower gearing",
+     "No effect"
+    ],
+    "a": 0,
+    "why": "Dilution for existing holders.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Disclosing accounting policies serves:",
+    "opts": [
+     "Comparability",
+     "Hiding numbers",
+     "Lower tax",
+     "Higher revenue"
+    ],
+    "a": 0,
+    "why": "Comparison between companies.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Non-controlling interest appears in:",
+    "opts": [
+     "Equity",
+     "Liabilities",
+     "Assets",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Inside equity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher gearing with unchanged profit means:",
+    "opts": [
+     "Higher risk",
+     "Lower risk",
+     "More liquidity",
+     "More profit"
+    ],
+    "a": 0,
+    "why": "Higher risk.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Vertical analysis compares items with:",
+    "opts": [
+     "Revenue or total assets",
+     "Prior year only",
+     "The sector only",
+     "The budget"
+    ],
+    "a": 0,
+    "why": "A percentage of a base.",
+    "whyopt": [
+     "Correct",
+     "That is horizontal",
+     "Partial",
+     "No"
     ]
    }
   ],

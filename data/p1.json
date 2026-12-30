@@ -903,6 +903,91 @@
      "هذه المبيعات",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ٥٠٬٠٠٠ وسعر ٢٥ وتكلفة متغيرة ١٥، التعادل:",
+    "opts": [
+     "٥٬٠٠٠ وحدة",
+     "٣٬٣٣٣ وحدة",
+     "٢٬٠٠٠ وحدة",
+     "٥٠٬٠٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "٥٠٬٠٠٠ ÷ ١٠ = ٥٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قيد مورد (مورد محدود) يُرتَّب حسب:",
+    "opts": [
+     "هامش المساهمة لكل وحدة من المورد",
+     "سعر البيع",
+     "التكلفة الكاملة",
+     "حجم الطلب"
+    ],
+    "a": 0,
+    "why": "الهامش لكل وحدة من المورد النادر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "موازنة مرنة تعني:",
+    "opts": [
+     "تُعدّل حسب مستوى النشاط الفعلي",
+     "ثابتة دائمًا",
+     "بلا أرقام",
+     "سنوية فقط"
+    ],
+    "a": 0,
+    "why": "تُعدّل على النشاط الفعلي.",
+    "whyopt": [
+     "صحيح",
+     "هذه الثابتة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "عدم التأكد في القرار يُعالج بـ:",
+    "opts": [
+     "السيناريوهات والقيمة المتوقعة",
+     "تجاهل الاحتمال",
+     "رقم واحد",
+     "الحدس فقط"
+    ],
+    "a": 0,
+    "why": "سيناريوهات وقيمة متوقعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار إغلاق قسم يُبنى على:",
+    "opts": [
+     "التكاليف ذات الصلة والمساهمة",
+     "إجمالي التكلفة فقط",
+     "عدد الموظفين",
+     "عمر القسم"
+    ],
+    "a": 0,
+    "why": "ذات الصلة والمساهمة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1316,6 +1401,91 @@
      "That is variable cost",
      "That is sales",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Fixed costs of 50,000, price 25 and variable cost 15 give break-even of:",
+    "opts": [
+     "5,000 units",
+     "3,333 units",
+     "2,000 units",
+     "50,000 units"
+    ],
+    "a": 0,
+    "why": "50,000 / 10 = 5,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "With a limiting factor, rank products by:",
+    "opts": [
+     "Contribution per unit of the scarce resource",
+     "Selling price",
+     "Full cost",
+     "Order size"
+    ],
+    "a": 0,
+    "why": "Contribution per unit of the scarce factor.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A flexible budget is:",
+    "opts": [
+     "Adjusted to the actual activity level",
+     "Always fixed",
+     "Without numbers",
+     "Annual only"
+    ],
+    "a": 0,
+    "why": "Adjusted for actual activity.",
+    "whyopt": [
+     "Correct",
+     "That is fixed",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Uncertainty in decisions is handled with:",
+    "opts": [
+     "Scenarios and expected value",
+     "Ignoring probability",
+     "A single number",
+     "Intuition only"
+    ],
+    "a": 0,
+    "why": "Scenarios and expected value.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A closure decision rests on:",
+    "opts": [
+     "Relevant costs and contribution",
+     "Total cost only",
+     "Headcount",
+     "Department age"
+    ],
+    "a": 0,
+    "why": "Relevant costs and contribution.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

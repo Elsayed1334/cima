@@ -745,6 +745,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مشروع باستثمار ٥٠٠٬٠٠٠ وتدفق ١٥٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٣٫٣ سنة",
+     "٢٫٥ سنة",
+     "٤ سنة",
+     "١٫٥ سنة"
+    ],
+    "a": 0,
+    "why": "٥٠٠٬٠٠٠ ÷ ١٥٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "زيادة الرفع المالي تزيد:",
+    "opts": [
+     "مخاطرة حقوق الملكية",
+     "الاستقرار",
+     "السيولة",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "مخاطرة أعلى لحقوق الملكية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة الفرصة البديلة في القرار الرأسمالي:",
+    "opts": [
+     "تدخل كمورد نادر بديل",
+     "تُهمل",
+     "تُضاف مرتين",
+     "لا تُقاس"
+    ],
+    "a": 0,
+    "why": "تكلفة المورد البديل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "وحدة بربح ٦٠٠٬٠٠٠ ورأس مال ٤٬٠٠٠٬٠٠٠ وتكلفة ١٠٪، الدخل المتبقي:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠٠٬٠٠٠ − ٤٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل الخصم",
+     "هذه التكلفة",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مخاطر مشروع عالية تُعالج بـ:",
+    "opts": [
+     "معدل خصم أعلى أو سيناريو أسوأ",
+     "تجاهل",
+     "رفع التدفق",
+     "خفض التكلفة"
+    ],
+    "a": 0,
+    "why": "خصم أعلى أو سيناريو أسوأ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1140,6 +1225,91 @@
     "whyopt": [
      "That is NPV",
      "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 500,000 investment with a 150,000 annual flow has a payback of:",
+    "opts": [
+     "3.3 years",
+     "2.5 years",
+     "4 years",
+     "1.5 years"
+    ],
+    "a": 0,
+    "why": "500,000 / 150,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Higher gearing increases:",
+    "opts": [
+     "Equity risk",
+     "Stability",
+     "Liquidity",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Higher equity risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Opportunity cost in a capital decision is:",
+    "opts": [
+     "Included as the alternative use of the resource",
+     "Ignored",
+     "Double counted",
+     "Not measurable"
+    ],
+    "a": 0,
+    "why": "The alternative use.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A unit with profit 600,000, capital 4,000,000 and a 10% cost has residual income of:",
+    "opts": [
+     "200,000",
+     "600,000",
+     "400,000",
+     "150,000"
+    ],
+    "a": 0,
+    "why": "600,000 - 400,000.",
+    "whyopt": [
+     "Correct",
+     "Before the charge",
+     "That is the charge",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Higher project risk is handled with:",
+    "opts": [
+     "A higher discount rate or a worse-case scenario",
+     "Ignoring it",
+     "Raising the flow",
+     "Cutting cost"
+    ],
+    "a": 0,
+    "why": "A higher rate or worse case.",
+    "whyopt": [
+     "Correct",
+     "No",
      "No",
      "No"
     ]
