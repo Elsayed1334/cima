@@ -1203,6 +1203,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "التجميع يشمل:",
+    "opts": [
+     "الأم والتابعة",
+     "الأم فقط",
+     "التابعة فقط",
+     "الشقيقة"
+    ],
+    "a": 0,
+    "why": "الأم والتابعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة رأس المال العامل بلا تمويل:",
+    "opts": [
+     "تضغط السيولة",
+     "تحسنها",
+     "لا أثر",
+     "تخفض الدين"
+    ],
+    "a": 0,
+    "why": "ضغط سيولة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن القطاعات يخدم:",
+    "opts": [
+     "فهم مصادر الربح",
+     "خفض الضريبة",
+     "زيادة الإيراد",
+     "خفض المخزون"
+    ],
+    "a": 0,
+    "why": "مصادر الربح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرفع المنخفض مع ربح متقلب:",
+    "opts": [
+     "مخاطرة أقل",
+     "مخاطرة أعلى",
+     "لا فرق",
+     "سيولة أقل"
+    ],
+    "a": 0,
+    "why": "مخاطرة أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أصول ٥٠٠٬٠٠٠ والتزامات ٢٠٠٬٠٠٠، حقوق الملكية:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٧٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠ − ٢٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الالتزامات",
+     "هذه الأصول",
+     "جمع خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2034,6 +2119,91 @@
      "That is the current ratio",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Consolidation includes:",
+    "opts": [
+     "Parent and subsidiary",
+     "Parent only",
+     "Subsidiary only",
+     "Associate"
+    ],
+    "a": 0,
+    "why": "Parent and subsidiary.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Rising working capital with no funding:",
+    "opts": [
+     "Strains liquidity",
+     "Improves it",
+     "No effect",
+     "Lowers debt"
+    ],
+    "a": 0,
+    "why": "Strains liquidity.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Segment disclosure serves:",
+    "opts": [
+     "Understanding profit sources",
+     "Lower tax",
+     "Higher revenue",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Profit sources.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Low gearing with volatile profit means:",
+    "opts": [
+     "Lower risk",
+     "Higher risk",
+     "No difference",
+     "Less liquidity"
+    ],
+    "a": 0,
+    "why": "Lower risk.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Assets of 500,000 and liabilities of 200,000 give equity of:",
+    "opts": [
+     "300,000",
+     "200,000",
+     "500,000",
+     "700,000"
+    ],
+    "a": 0,
+    "why": "500 - 200.",
+    "whyopt": [
+     "Correct",
+     "That is liabilities",
+     "That is assets",
+     "Wrong sum"
     ]
    }
   ],

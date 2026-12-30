@@ -1181,6 +1181,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "القيمة النهائية تعتمد بشكل حساس على:",
+    "opts": [
+     "معدل النمو ومعدل الخصم",
+     "اسم الشركة",
+     "عدد الفروع",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "نمو وخصم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "إعادة شراء الأسهم تخفض:",
+    "opts": [
+     "عدد الأسهم القائمة",
+     "الدين",
+     "الأصول",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "عدد الأسهم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر السيولة في شركة مقترضة تزيد مع:",
+    "opts": [
+     "قصر آجال الاستحقاق",
+     "طولها",
+     "انخفاض الفائدة",
+     "زيادة النقد"
+    ],
+    "a": 0,
+    "why": "آجال قصيرة.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم بأكثر من طريقة يهدف إلى:",
+    "opts": [
+     "نطاق وفحص الفروق",
+     "رقم واحد",
+     "إخفاء الافتراضات",
+     "زيادة التعقيد"
+    ],
+    "a": 0,
+    "why": "نطاق وفحص.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٤٠٬٠٠٠ تدفق و٨٪ خصم ونمو صفر، القيمة:",
+    "opts": [
+     "٣ ملايين",
+     "٢ مليون",
+     "٤ ملايين",
+     "٢٫٤ مليون"
+    ],
+    "a": 0,
+    "why": "٢٤٠٬٠٠٠ ÷ ٠٫٠٨.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2009,6 +2094,91 @@
     ],
     "a": 0,
     "why": "10 / 0.6.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Terminal value is most sensitive to:",
+    "opts": [
+     "Growth and discount rate",
+     "Company name",
+     "Branch count",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Growth and rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A buyback reduces:",
+    "opts": [
+     "Shares outstanding",
+     "Debt",
+     "Assets",
+     "Revenue"
+    ],
+    "a": 0,
+    "why": "Shares outstanding.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Liquidity risk in a borrower rises with:",
+    "opts": [
+     "Shorter maturities",
+     "Longer maturities",
+     "Lower rates",
+     "More cash"
+    ],
+    "a": 0,
+    "why": "Shorter maturities.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Valuing by more than one method aims to:",
+    "opts": [
+     "Get a range and test the gaps",
+     "One number",
+     "Hide assumptions",
+     "Add complexity"
+    ],
+    "a": 0,
+    "why": "Range and gaps.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 240,000 flow, an 8% rate and zero growth give a value of:",
+    "opts": [
+     "3 million",
+     "2 million",
+     "4 million",
+     "2.4 million"
+    ],
+    "a": 0,
+    "why": "240,000 / 0.08.",
     "whyopt": [
      "Correct",
      "Wrong",

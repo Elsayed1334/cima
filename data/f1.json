@@ -1304,6 +1304,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مبدأ الاستحقاق يعني:",
+    "opts": [
+     "تسجيل الإيراد والمصروف عند حدوثهما",
+     "عند الدفع",
+     "عند التحصيل",
+     "سنويًا"
+    ],
+    "a": 0,
+    "why": "عند الحدوث.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الالتزام المحتمل البعيد:",
+    "opts": [
+     "يُفصح عنه فقط",
+     "يُعترف به",
+     "يُهمل كليًا",
+     "يُضاف للأصول"
+    ],
+    "a": 0,
+    "why": "إفصاح فقط.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نسبة الدين إلى الأصول ٤٠٪ تعني:",
+    "opts": [
+     "٤٠٪ من الأصول ممولة بدين",
+     "٦٠٪ دين",
+     "لا دين",
+     "١٠٠٪ دين"
+    ],
+    "a": 0,
+    "why": "٤٠٪ دين.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تسوية المصروفات المقدمة تهدف إلى:",
+    "opts": [
+     "تحميل الفترة بالمصروف الصحيح",
+     "زيادة الربح",
+     "خفض الأصول",
+     "تأجيل الضريبة"
+    ],
+    "a": 0,
+    "why": "المصروف الصحيح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ٦٠٠٬٠٠٠ ومدينون ٥٠٬٠٠٠، أيام المدينين (٣٦٥):",
+    "opts": [
+     "٣٠ يومًا",
+     "٥٠ يومًا",
+     "٣٦ يومًا",
+     "٦٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٥٠٬٠٠٠ ÷ (٦٠٠٬٠٠٠÷٣٦٥).",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2122,6 +2207,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Accrual means:",
+    "opts": [
+     "Recording revenue and expense when they occur",
+     "On payment",
+     "On collection",
+     "Annually"
+    ],
+    "a": 0,
+    "why": "When they occur.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A remote contingent liability is:",
+    "opts": [
+     "Disclosed only",
+     "Recognised",
+     "Ignored entirely",
+     "Added to assets"
+    ],
+    "a": 0,
+    "why": "Disclosed only.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A debt-to-assets ratio of 40% means:",
+    "opts": [
+     "40% of assets funded by debt",
+     "60% debt",
+     "No debt",
+     "100% debt"
+    ],
+    "a": 0,
+    "why": "40% debt funded.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Adjusting prepayments aims to:",
+    "opts": [
+     "Charge the correct expense to the period",
+     "Raise profit",
+     "Lower assets",
+     "Defer tax"
+    ],
+    "a": 0,
+    "why": "Correct expense.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 600,000 with receivables of 50,000 give receivable days of:",
+    "opts": [
+     "30",
+     "50",
+     "36",
+     "60"
+    ],
+    "a": 0,
+    "why": "50,000 / (600,000 / 365).",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],
