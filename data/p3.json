@@ -1095,6 +1095,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "ثقافة المخاطر تعني:",
+    "opts": [
+     "الإبلاغ عن المخاطر بلا خوف",
+     "إخفاء الأخطاء",
+     "معاقبة المبلغ",
+     "تجاهل"
+    ],
+    "a": 0,
+    "why": "إبلاغ بلا خوف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "اختبار الضابط بشكل دوري يثبت:",
+    "opts": [
+     "استمرار فعاليته",
+     "كفايته الأبدية",
+     "عدم الحاجة",
+     "انخفاض التكلفة"
+    ],
+    "a": 0,
+    "why": "استمرار الفعالية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم خطر على تقرير مالي مزور:",
+    "opts": [
+     "قرارات خاطئة للمستثمرين",
+     "ارتفاع التكلفة",
+     "نقص المخزون",
+     "زيادة الضريبة"
+    ],
+    "a": 0,
+    "why": "قرارات خاطئة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "فصل بين المهام يمنع:",
+    "opts": [
+     "إخفاء الأخطاء والاحتيال",
+     "التدريب",
+     "الاجتماعات",
+     "الترقية"
+    ],
+    "a": 0,
+    "why": "يمنع الإخفاء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة بقيمة متوقعة ٩٠٠٬٠٠٠ وضابط بـ٣٠٠٬٠٠٠ يخفضها للثلث، الوفر الصافي:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٠٠٬٠٠٠ − ٣٠٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "قبل التكلفة",
+     "هذه الخسارة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1833,6 +1918,91 @@
      "Correct",
      "Wrong",
      "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A risk culture means:",
+    "opts": [
+     "Reporting risk without fear",
+     "Hiding errors",
+     "Punishing reporters",
+     "Ignoring"
+    ],
+    "a": 0,
+    "why": "Fearless reporting.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Periodic control testing confirms:",
+    "opts": [
+     "Its continued effectiveness",
+     "Permanent adequacy",
+     "That it is unnecessary",
+     "Lower cost"
+    ],
+    "a": 0,
+    "why": "Continued effectiveness.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The main harm of a falsified financial report is:",
+    "opts": [
+     "Wrong investor decisions",
+     "Higher cost",
+     "Lower inventory",
+     "More tax"
+    ],
+    "a": 0,
+    "why": "Wrong decisions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Segregation of duties prevents:",
+    "opts": [
+     "Concealing errors and fraud",
+     "Training",
+     "Meetings",
+     "Promotion"
+    ],
+    "a": 0,
+    "why": "Concealment.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An expected loss of 900,000 and a 300,000 control cutting it to a third gives a net saving of:",
+    "opts": [
+     "300,000",
+     "600,000",
+     "900,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "600,000 - 300,000.",
+    "whyopt": [
+     "Correct",
+     "Before cost",
+     "That is the loss",
      "Wrong"
     ]
    }

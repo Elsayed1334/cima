@@ -1085,6 +1085,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "قرار الاستبدال يُبرر بـ:",
+    "opts": [
+     "توفير تشغيلي يفوق التكلفة",
+     "عمر الأصل",
+     "رأي الفني",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "توفير يفوق التكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة معدل دوران المخزون مع ثبات المبيعات تعني:",
+    "opts": [
+     "مخزون أقل",
+     "مخزون أكبر",
+     "تكلفة أعلى",
+     "نقد أقل"
+    ],
+    "a": 0,
+    "why": "مخزون أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مقياس أداء الوحدة الأمثل يمنع:",
+    "opts": [
+     "تحسين الرقم على حساب القيمة",
+     "الربح",
+     "الاستثمار",
+     "الرقابة"
+    ],
+    "a": 0,
+    "why": "يمنع التحسين الشكلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة تقلب التدفق تُعالج بـ:",
+    "opts": [
+     "تحليل السيناريو",
+     "رقم واحد",
+     "تجاهل",
+     "خفض السعر"
+    ],
+    "a": 0,
+    "why": "سيناريو.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع باستثمار ٤٠٠٬٠٠٠ وقيمة حالية ٤٤٠٬٠٠٠، مؤشر الربحية:",
+    "opts": [
+     "١٫١",
+     "٠٫٩",
+     "١٫٤",
+     "٤٫٤"
+    ],
+    "a": 0,
+    "why": "٤٤٠ ÷ ٤٠٠.",
+    "whyopt": [
+     "صحيح",
+     "مقلوب",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1822,6 +1907,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "A replacement decision is justified by:",
+    "opts": [
+     "Operating savings exceeding the cost",
+     "Asset age",
+     "The engineer view",
+     "Market price"
+    ],
+    "a": 0,
+    "why": "Savings above cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher inventory turnover with flat sales means:",
+    "opts": [
+     "Less inventory",
+     "More inventory",
+     "Higher cost",
+     "Less cash"
+    ],
+    "a": 0,
+    "why": "Less inventory.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The right unit measure prevents:",
+    "opts": [
+     "Improving the number at the expense of value",
+     "Profit",
+     "Investment",
+     "Control"
+    ],
+    "a": 0,
+    "why": "Cosmetic improvement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Cash flow variability risk is handled with:",
+    "opts": [
+     "Scenario analysis",
+     "One number",
+     "Ignoring it",
+     "A price cut"
+    ],
+    "a": 0,
+    "why": "Scenarios.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 400,000 investment with a 440,000 present value has an index of:",
+    "opts": [
+     "1.1",
+     "0.9",
+     "1.4",
+     "4.4"
+    ],
+    "a": 0,
+    "why": "440 / 400.",
+    "whyopt": [
+     "Correct",
+     "Inverted",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

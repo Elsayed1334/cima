@@ -1243,6 +1243,91 @@
      "هذا الهامش",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قرار قبول طلب خاص كبير قد يرفض إذا:",
+    "opts": [
+     "يستهلك طاقة تحتاجها الأسعار العادية",
+     "السعر أعلى من الحدية",
+     "هناك طاقة",
+     "العميل جديد"
+    ],
+    "a": 0,
+    "why": "تكلفة الفرصة البديلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة المرنة تُقارن بـ:",
+    "opts": [
+     "الفعلي على نفس مستوى النشاط",
+     "الموازنة الثابتة",
+     "السوق",
+     "القطاع"
+    ],
+    "a": 0,
+    "why": "فعلي على نفس المستوى.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ارتفاع المخزون التام الصنع في الاستيعابية مع الإنتاج فوق البيع:",
+    "opts": [
+     "يرفع الربح",
+     "يخفضه",
+     "لا أثر",
+     "يزيد النقد"
+    ],
+    "a": 0,
+    "why": "تأجيل تكلفة ثابتة.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في تدريب يُقيَّم بـ:",
+    "opts": [
+     "أثر متوقع على الأداء",
+     "التكلفة فقط",
+     "عدد الأيام",
+     "رأي المدرب"
+    ],
+    "a": 0,
+    "why": "أثر على الأداء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة ١٢٠٬٠٠٠ وتوفير ٣٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٦ سنوات"
+    ],
+    "a": 0,
+    "why": "١٢٠٬٠٠٠ ÷ ٣٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -1995,6 +2080,91 @@
      "Correct",
      "That is fixed cost",
      "That is contribution",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A large special order may be rejected if:",
+    "opts": [
+     "It uses capacity needed for normal-priced sales",
+     "Its price is above marginal cost",
+     "Capacity exists",
+     "The customer is new"
+    ],
+    "a": 0,
+    "why": "Opportunity cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A flexible budget is compared with:",
+    "opts": [
+     "Actual at the same activity level",
+     "The fixed budget",
+     "The market",
+     "The sector"
+    ],
+    "a": 0,
+    "why": "Actual at the same level.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Rising finished goods under absorption with production above sales:",
+    "opts": [
+     "Raises profit",
+     "Lowers it",
+     "No effect",
+     "Raises cash"
+    ],
+    "a": 0,
+    "why": "Fixed cost deferred.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A training investment is judged by:",
+    "opts": [
+     "The expected performance effect",
+     "Cost only",
+     "Day count",
+     "The trainer view"
+    ],
+    "a": 0,
+    "why": "Performance effect.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 120,000 cost with a 30,000 annual saving has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "6 years"
+    ],
+    "a": 0,
+    "why": "120,000 / 30,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
      "Wrong"
     ]
    }
