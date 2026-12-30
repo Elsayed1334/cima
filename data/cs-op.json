@@ -805,6 +805,108 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في OCS، تحليل انحراف التكلفة يبدأ بـ:",
+    "opts": [
+     "تحديد السبب",
+     "تحديد الرقم",
+     "لوم المسؤول",
+     "إعداد تقرير"
+    ],
+    "a": 1,
+    "why": "الرقم ثم السبب.",
+    "whyopt": [
+     "لاحقًا",
+     "صحيح",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تخفيض السعر ١٠٪ يحتاج:",
+    "opts": [
+     "حساب أثر الحجم على الهامش",
+     "مقارنة بالمنافس فقط",
+     "رأي المبيعات",
+     "لا حساب"
+    ],
+    "a": 0,
+    "why": "أثر الحجم على الهامش.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخزون بطيء الحركة يُعالج بـ:",
+    "opts": [
+     "تخفيض القيمة أو تصفية",
+     "إخفائه",
+     "تجاهله",
+     "زيادته"
+    ],
+    "a": 0,
+    "why": "تخفيض أو تصفية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو طُلب تحليل ثلاثة أشهر، الأفضل:",
+    "opts": [
+     "اتجاه بالأرقام مع تعليق",
+     "جدول بلا تعليق",
+     "نص طويل",
+     "رسم فقط"
+    ],
+    "a": 0,
+    "why": "اتجاه مع تعليق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة ٣٠٠٬٠٠٠ وتوفير ٧٥٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٢ سنوات"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ ÷ ٧٥٬٠٠٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "أهم ما يُظهر نضج الإجابة:",
+    "opts": [
+     "ربط التحليل بالتوصية",
+     "طول النص",
+     "عدد الجداول",
+     "المصطلحات"
+    ],
+    "a": 0,
+    "why": "ربط التحليل بالتوصية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1265,6 +1367,108 @@
     ],
     "a": 0,
     "why": "A recommendation with reason.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the OCS, variance analysis starts with:",
+    "opts": [
+     "Finding the cause",
+     "Establishing the number",
+     "Blaming someone",
+     "Writing a report"
+    ],
+    "a": 1,
+    "why": "Number first, then cause.",
+    "whyopt": [
+     "Later",
+     "Correct",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 10% price cut requires:",
+    "opts": [
+     "Computing the volume effect on contribution",
+     "Competitor comparison only",
+     "The sales view",
+     "No calculation"
+    ],
+    "a": 0,
+    "why": "The volume effect on contribution.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Slow-moving inventory is handled by:",
+    "opts": [
+     "Writing down or clearing it",
+     "Hiding it",
+     "Ignoring it",
+     "Increasing it"
+    ],
+    "a": 0,
+    "why": "Write down or clear.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Asked to analyse three months, the best answer is:",
+    "opts": [
+     "A numeric trend with commentary",
+     "A table with no comment",
+     "Long prose",
+     "A chart only"
+    ],
+    "a": 0,
+    "why": "Trend with commentary.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 300,000 cost with a 75,000 annual saving has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "2 years"
+    ],
+    "a": 0,
+    "why": "300,000 / 75,000.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "The clearest sign of a mature answer is:",
+    "opts": [
+     "Linking the analysis to the recommendation",
+     "Length",
+     "Table count",
+     "Terminology"
+    ],
+    "a": 0,
+    "why": "Linkage to the recommendation.",
     "whyopt": [
      "Correct",
      "No",

@@ -789,6 +789,91 @@
      "لا",
      "جزئي"
     ]
+   },
+   {
+    "q": "في MCS، تقييم مشروع بثلاث سنوات يحتاج:",
+    "opts": [
+     "تدفقات مخصومة",
+     "ربح إجمالي",
+     "سعر البيع",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "تدفقات مخصومة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار ترقية موظف يُبرر بـ:",
+    "opts": [
+     "أدلة أداء ومهارات",
+     "الأقدمية فقط",
+     "الصداقة",
+     "الحضور"
+    ],
+    "a": 0,
+    "why": "أدلة أداء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زادت تكلفة المواد ١٥٪ بلا تغيير السعر، الهامش:",
+    "opts": [
+     "ينخفض",
+     "يزيد",
+     "ثابت",
+     "يتضاعف"
+    ],
+    "a": 0,
+    "why": "ينخفض.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مقياس لكفاءة فريق الإنتاج:",
+    "opts": [
+     "الوحدات لكل ساعة عمل",
+     "عدد العاملين",
+     "مساحة المصنع",
+     "عدد الماكينات"
+    ],
+    "a": 0,
+    "why": "وحدات/ساعة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٠٪ زيادة في الإنتاجية تعني:",
+    "opts": [
+     "نفس المدخلات بمخرجات أكثر",
+     "مخرجات أقل",
+     "تكلفة أعلى",
+     "جودة أقل"
+    ],
+    "a": 0,
+    "why": "مدخلات نفسها ومخرجات أكثر.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1264,6 +1349,91 @@
      "No",
      "No",
      "Partial"
+    ]
+   },
+   {
+    "q": "In the MCS, appraising a three-year project needs:",
+    "opts": [
+     "Discounted cash flows",
+     "Total profit",
+     "The selling price",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "Discounted flows.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A promotion decision is justified by:",
+    "opts": [
+     "Performance and skill evidence",
+     "Seniority only",
+     "Friendship",
+     "Attendance"
+    ],
+    "a": 0,
+    "why": "Performance evidence.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If material cost rises 15% with no price change, the margin:",
+    "opts": [
+     "Falls",
+     "Rises",
+     "Is unchanged",
+     "Doubles"
+    ],
+    "a": 0,
+    "why": "Falls.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The best efficiency measure for a production team is:",
+    "opts": [
+     "Units per labour hour",
+     "Worker count",
+     "Plant area",
+     "Machine count"
+    ],
+    "a": 0,
+    "why": "Units per hour.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 20% productivity gain means:",
+    "opts": [
+     "The same inputs give more output",
+     "Lower output",
+     "Higher cost",
+     "Lower quality"
+    ],
+    "a": 0,
+    "why": "Same inputs, more output.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
     ]
    }
   ],

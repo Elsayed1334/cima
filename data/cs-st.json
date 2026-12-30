@@ -781,6 +781,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في SCS، قرار الاستحواذ يحتاج:",
+    "opts": [
+     "تقييمًا للهدف والمخاطر",
+     "حجم الشركة فقط",
+     "اسمها",
+     "عمرها"
+    ],
+    "a": 0,
+    "why": "تقييم ومخاطر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تغيير تنظيمي مفاجئ في SCS يُعالج بـ:",
+    "opts": [
+     "سيناريو بديل وخطة امتثال",
+     "تجاهل",
+     "تأجيل",
+     "خفض السعر"
+    ],
+    "a": 0,
+    "why": "سيناريو وامتثال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "عائد ١٠٪ وتكلفة ١٢٪ على استثمار ٥ ملايين يعني خسارة قيمة:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "٢٪ × ٥ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "لا"
+    ]
+   },
+   {
+    "q": "أفضل مؤشر لنجاح دخول سوق جديد:",
+    "opts": [
+     "حصة سوق مكتسبة خلال سنة",
+     "عدد الإعلانات",
+     "حجم المكتب",
+     "عدد الزيارات"
+    ],
+    "a": 0,
+    "why": "حصة مكتسبة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "ميزة تنافسية بلا قدرة مالية على الاستمرار:",
+    "opts": [
+     "غير مستدامة",
+     "مستدامة",
+     "قوية",
+     "نادرة"
+    ],
+    "a": 0,
+    "why": "غير مستدامة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1251,6 +1336,91 @@
     ],
     "a": 0,
     "why": "A decision with a plan.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "In the SCS an acquisition needs:",
+    "opts": [
+     "A valuation of the target and its risks",
+     "Target size only",
+     "Its name",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Valuation and risks.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A sudden regulatory change in the SCS is handled with:",
+    "opts": [
+     "A fallback scenario and a compliance plan",
+     "Ignoring it",
+     "Delay",
+     "A price cut"
+    ],
+    "a": 0,
+    "why": "Scenario and compliance.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 10% return against a 12% cost on 5 million destroys value of:",
+    "opts": [
+     "100,000",
+     "500,000",
+     "200,000",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "2% x 5 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "No"
+    ]
+   },
+   {
+    "q": "The best indicator of a successful market entry is:",
+    "opts": [
+     "Share gained within a year",
+     "Ad count",
+     "Office size",
+     "Visit count"
+    ],
+    "a": 0,
+    "why": "Share gained.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A competitive advantage with no funding to sustain it is:",
+    "opts": [
+     "Not sustainable",
+     "Sustainable",
+     "Strong",
+     "Rare"
+    ],
+    "a": 0,
+    "why": "Not sustainable.",
     "whyopt": [
      "Correct",
      "No",
