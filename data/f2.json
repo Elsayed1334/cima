@@ -1373,6 +1373,91 @@
      "هذه حصة الحقوق",
      "مقلوب"
     ]
+   },
+   {
+    "q": "التجميع يشترط:",
+    "opts": [
+     "سيطرة موحدة",
+     "ملكية ١٠٪",
+     "قرض مشترك",
+     "علامة مشتركة"
+    ],
+    "a": 0,
+    "why": "سيطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الشهرة ثم اضمحلالها تؤدي إلى:",
+    "opts": [
+     "خسارة في قائمة الدخل",
+     "زيادة أصول",
+     "زيادة إيراد",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "خسارة اضمحلال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نسبة الرفع المرتفعة تعني:",
+    "opts": [
+     "اعتمادًا أكبر على الدين",
+     "استقرارًا",
+     "سيولة",
+     "كفاءة"
+    ],
+    "a": 0,
+    "why": "اعتماد على الدين.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن الأطراف ذات العلاقة يمنع:",
+    "opts": [
+     "إخفاء معاملات مؤثرة",
+     "المراجعة",
+     "التقارير",
+     "الإهلاك"
+    ],
+    "a": 0,
+    "why": "إخفاء معاملات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أصول ٧٥٠٬٠٠٠ والتزامات ٣٠٠٬٠٠٠، حقوق الملكية:",
+    "opts": [
+     "٤٥٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٧٥٠٬٠٠٠",
+     "١٬٠٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٧٥٠ − ٣٠٠.",
+    "whyopt": [
+     "صحيح",
+     "هذه الالتزامات",
+     "هذه الأصول",
+     "جمع خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2374,6 +2459,91 @@
      "That is the debt share",
      "That is the equity share",
      "Inverted"
+    ]
+   },
+   {
+    "q": "Consolidation requires:",
+    "opts": [
+     "A single control",
+     "A 10% holding",
+     "A shared loan",
+     "A shared brand"
+    ],
+    "a": 0,
+    "why": "Control.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An increase in goodwill followed by impairment leads to:",
+    "opts": [
+     "A loss in profit or loss",
+     "Higher assets",
+     "Higher revenue",
+     "No effect"
+    ],
+    "a": 0,
+    "why": "Impairment loss.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "High gearing means:",
+    "opts": [
+     "Greater reliance on debt",
+     "Stability",
+     "Liquidity",
+     "Efficiency"
+    ],
+    "a": 0,
+    "why": "Debt reliance.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Related party disclosure prevents:",
+    "opts": [
+     "Hiding significant transactions",
+     "Audit",
+     "Reporting",
+     "Depreciation"
+    ],
+    "a": 0,
+    "why": "Hiding transactions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Assets of 750,000 and liabilities of 300,000 give equity of:",
+    "opts": [
+     "450,000",
+     "300,000",
+     "750,000",
+     "1,050,000"
+    ],
+    "a": 0,
+    "why": "750 - 300.",
+    "whyopt": [
+     "Correct",
+     "That is liabilities",
+     "That is assets",
+     "Wrong sum"
     ]
    }
   ],

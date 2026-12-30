@@ -1351,6 +1351,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "معدل النمو الأبدي يجب أن يكون:",
+    "opts": [
+     "أقل من معدل الخصم",
+     "أعلى",
+     "مساويًا",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تمويل بمزيج دين وحقوق يهدف إلى:",
+    "opts": [
+     "أقل تكلفة رأس مال",
+     "أعلى مخاطرة",
+     "أقل مرونة",
+     "أعلى ضريبة"
+    ],
+    "a": 0,
+    "why": "أقل تكلفة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر العملة على التصدير تُدار بـ:",
+    "opts": [
+     "عقد آجل",
+     "زيادة المخزون",
+     "خفض السعر",
+     "زيادة الدين"
+    ],
+    "a": 0,
+    "why": "عقد آجل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تقييم بأعلى من مشابهي القطاع يحتاج:",
+    "opts": [
+     "مبررًا واضحًا",
+     "لا مبرر",
+     "تخفيضًا",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "مبرر واضح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "١٨ مليون قيمة و١٫٢ مليون ربح، المضاعف:",
+    "opts": [
+     "١٥",
+     "١٢",
+     "١٨",
+     "٢٠"
+    ],
+    "a": 0,
+    "why": "١٨ ÷ ١٫٢.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2349,6 +2434,91 @@
     ],
     "a": 0,
     "why": "12 / 0.75.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Perpetual growth must be:",
+    "opts": [
+     "Below the discount rate",
+     "Above it",
+     "Equal",
+     "Unrelated"
+    ],
+    "a": 0,
+    "why": "Below the rate.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A debt-equity mix aims at:",
+    "opts": [
+     "The lowest cost of capital",
+     "Higher risk",
+     "Less flexibility",
+     "Higher tax"
+    ],
+    "a": 0,
+    "why": "Lowest cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Currency risk on exports is managed with:",
+    "opts": [
+     "A forward contract",
+     "More inventory",
+     "A price cut",
+     "More debt"
+    ],
+    "a": 0,
+    "why": "A forward.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A valuation above sector peers needs:",
+    "opts": [
+     "A clear justification",
+     "No justification",
+     "A discount",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Justification.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A value of 18 million on a profit of 1.2 million implies a multiple of:",
+    "opts": [
+     "15",
+     "12",
+     "18",
+     "20"
+    ],
+    "a": 0,
+    "why": "18 / 1.2.",
     "whyopt": [
      "Correct",
      "Wrong",

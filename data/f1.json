@@ -1474,6 +1474,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "زيادة المخزون بلا مبيعات تؤثر على:",
+    "opts": [
+     "التدفق التشغيلي والربح",
+     "لا شيء",
+     "الإيراد",
+     "حقوق الملكية فقط"
+    ],
+    "a": 0,
+    "why": "تدفق وربح.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الإفصاح عن الأمور غير المؤكدة يخدم:",
+    "opts": [
+     "شفافية التقديرات",
+     "زيادة الربح",
+     "خفض الضريبة",
+     "تقليل المخزون"
+    ],
+    "a": 0,
+    "why": "شفافية التقديرات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاعتراف بالإيراد على أساس النسبة المنجزة يفيد في:",
+    "opts": [
+     "العقود الطويلة",
+     "البيع النقدي",
+     "المخزون",
+     "الرواتب"
+    ],
+    "a": 0,
+    "why": "العقود الطويلة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مبيعات ١٢٠٬٠٠٠ ومدينون ١٠٬٠٠٠، أيام المدينين (٣٦٥):",
+    "opts": [
+     "٣٠ يومًا",
+     "١٠ أيام",
+     "٦٠ يومًا",
+     "١٢ يومًا"
+    ],
+    "a": 0,
+    "why": "١٠٬٠٠٠ ÷ (١٢٠٬٠٠٠÷٣٦٥).",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "زيادة التوزيعات تقلل:",
+    "opts": [
+     "الأرباح المحتجزة",
+     "الأصول",
+     "الإيراد",
+     "الالتزامات"
+    ],
+    "a": 0,
+    "why": "أرباح محتجزة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2462,6 +2547,91 @@
      "That is the cost share",
      "Wrong",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Building inventory with no extra sales affects:",
+    "opts": [
+     "Operating flow and profit",
+     "Nothing",
+     "Revenue",
+     "Equity only"
+    ],
+    "a": 0,
+    "why": "Flow and profit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Disclosing uncertainties serves:",
+    "opts": [
+     "Transparency of estimates",
+     "Higher profit",
+     "Lower tax",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "Transparency.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Percentage-of-completion revenue recognition helps with:",
+    "opts": [
+     "Long-term contracts",
+     "Cash sales",
+     "Inventory",
+     "Wages"
+    ],
+    "a": 0,
+    "why": "Long contracts.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Sales of 120,000 with receivables of 10,000 give receivable days of:",
+    "opts": [
+     "30",
+     "10",
+     "60",
+     "12"
+    ],
+    "a": 0,
+    "why": "10,000 / (120,000 / 365).",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Higher dividends reduce:",
+    "opts": [
+     "Retained earnings",
+     "Assets",
+     "Revenue",
+     "Liabilities"
+    ],
+    "a": 0,
+    "why": "Retained earnings.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],
