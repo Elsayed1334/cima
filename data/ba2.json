@@ -964,6 +964,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "تكلفة ثابتة ١٢٠٬٠٠٠ وهامش مساهمة ٤٠٬٠٠٠، التعادل:",
+    "opts": [
+     "٣ وحدات",
+     "٤ وحدات",
+     "١٢ وحدة",
+     "٢ وحدة"
+    ],
+    "a": 0,
+    "why": "١٢٠٬٠٠٠ ÷ ٤٠٬٠٠٠ = ٣.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "هامش الأمان =",
+    "opts": [
+     "المبيعات الفعلية − مبيعات التعادل",
+     "الربح − التكلفة",
+     "الإيراد + الضريبة",
+     "المخزون − المبيعات"
+    ],
+    "a": 0,
+    "why": "الفرق عن التعادل.",
+    "whyopt": [
+     "صحيح",
+     "صيغة خاطئة",
+     "صيغة خاطئة",
+     "صيغة خاطئة"
+    ]
+   },
+   {
+    "q": "تكلفة الطلب والتخزين تُدار بـ:",
+    "opts": [
+     "كمية الطلب الاقتصادية",
+     "سعر البيع",
+     "الإهلاك",
+     "الضريبة"
+    ],
+    "a": 0,
+    "why": "EOQ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التكلفة الغارقة في القرار:",
+    "opts": [
+     "تُستبعد",
+     "تُضاف",
+     "تُضاعف",
+     "تُطرح مرتين"
+    ],
+    "a": 0,
+    "why": "حدثت ولا تتغير بأي قرار، فتُستبعد من التحليل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "معدل التحميل المسبق =",
+    "opts": [
+     "التكلفة غير المباشرة المخططة ÷ أساس التحميل",
+     "الربح ÷ التكلفة",
+     "الإيراد ÷ الوحدات",
+     "الثابتة ÷ المتغيرة"
+    ],
+    "a": 0,
+    "why": "مخطط ÷ أساس.",
+    "whyopt": [
+     "صحيح",
+     "صيغة خاطئة",
+     "صيغة خاطئة",
+     "صيغة خاطئة"
+    ]
    }
   ],
   "essay": [
@@ -1446,6 +1531,91 @@
      "The opposite",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "Fixed cost 120,000 with a contribution of 40,000 per unit gives break-even of:",
+    "opts": [
+     "3 units",
+     "4 units",
+     "12 units",
+     "2 units"
+    ],
+    "a": 0,
+    "why": "120,000 / 40,000 = 3.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Margin of safety equals:",
+    "opts": [
+     "Actual sales less break-even sales",
+     "Profit less cost",
+     "Revenue plus tax",
+     "Inventory less sales"
+    ],
+    "a": 0,
+    "why": "The gap above break-even.",
+    "whyopt": [
+     "Correct",
+     "Wrong formula",
+     "Wrong formula",
+     "Wrong formula"
+    ]
+   },
+   {
+    "q": "Ordering and holding costs are managed with:",
+    "opts": [
+     "The economic order quantity",
+     "Selling price",
+     "Depreciation",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "EOQ.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A sunk cost in a decision is:",
+    "opts": [
+     "Excluded",
+     "Added",
+     "Doubled",
+     "Deducted twice"
+    ],
+    "a": 0,
+    "why": "It is excluded.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The predetermined overhead rate equals:",
+    "opts": [
+     "Budgeted overhead / absorption base",
+     "Profit / cost",
+     "Revenue / units",
+     "Fixed / variable"
+    ],
+    "a": 0,
+    "why": "Budget over base.",
+    "whyopt": [
+     "Correct",
+     "Wrong formula",
+     "Wrong formula",
+     "Wrong formula"
     ]
    }
   ],

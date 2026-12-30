@@ -878,6 +878,91 @@
      "جزئي",
      "لا"
     ]
+   },
+   {
+    "q": "القيد المزدوج لا يكشف:",
+    "opts": [
+     "خطأ الإغفال الكامل",
+     "عدم التساوي",
+     "خطأ في طرف واحد",
+     "خطأ حسابي"
+    ],
+    "a": 0,
+    "why": "الإغفال الكامل يمر.",
+    "whyopt": [
+     "صحيح",
+     "يكشفه",
+     "يكشفه",
+     "غالبًا"
+    ]
+   },
+   {
+    "q": "تسوية البنك تهدف إلى:",
+    "opts": [
+     "مطابقة الرصيد الدفتري بالكشف",
+     "حساب الضريبة",
+     "تقييم المخزون",
+     "إعداد الموازنة"
+    ],
+    "a": 0,
+    "why": "مطابقة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الأصل غير الملموس مثال:",
+    "opts": [
+     "براءة اختراع",
+     "مبنى",
+     "نقد",
+     "مخزون"
+    ],
+    "a": 0,
+    "why": "غير ملموس.",
+    "whyopt": [
+     "صحيح",
+     "ملموس",
+     "ملموس",
+     "ملموس"
+    ]
+   },
+   {
+    "q": "إذا زادت المصروفات ولم تُسجل:",
+    "opts": [
+     "الربح مبالغ فيه",
+     "الربح أقل",
+     "لا أثر",
+     "تزيد الخسارة"
+    ],
+    "a": 0,
+    "why": "ربح مبالغ فيه.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "رأس المال العامل =",
+    "opts": [
+     "الأصول المتداولة − الالتزامات المتداولة",
+     "الأصول − الالتزامات",
+     "النقد + المخزون",
+     "الإيراد − التكلفة"
+    ],
+    "a": 0,
+    "why": "المتداول ناقص المتداول.",
+    "whyopt": [
+     "صحيح",
+     "صيغة أوسع",
+     "جزئي",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1360,6 +1445,91 @@
     "whyopt": [
      "Correct",
      "No",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "Double entry does not reveal:",
+    "opts": [
+     "Complete omission",
+     "Non-agreement",
+     "A one-sided error",
+     "An arithmetic error"
+    ],
+    "a": 0,
+    "why": "Complete omission passes.",
+    "whyopt": [
+     "Correct",
+     "It does",
+     "It does",
+     "Usually"
+    ]
+   },
+   {
+    "q": "A bank reconciliation aims to:",
+    "opts": [
+     "Reconcile the ledger with the statement",
+     "Compute tax",
+     "Value inventory",
+     "Prepare a budget"
+    ],
+    "a": 0,
+    "why": "Reconciliation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An intangible asset example is:",
+    "opts": [
+     "A patent",
+     "A building",
+     "Cash",
+     "Inventory"
+    ],
+    "a": 0,
+    "why": "Intangible.",
+    "whyopt": [
+     "Correct",
+     "Tangible",
+     "Tangible",
+     "Tangible"
+    ]
+   },
+   {
+    "q": "If expenses are incurred but not recorded:",
+    "opts": [
+     "Profit is overstated",
+     "Profit is lower",
+     "No effect",
+     "Loss rises"
+    ],
+    "a": 0,
+    "why": "Overstated profit.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Working capital equals:",
+    "opts": [
+     "Current assets less current liabilities",
+     "Assets less liabilities",
+     "Cash plus inventory",
+     "Revenue less cost"
+    ],
+    "a": 0,
+    "why": "Current less current.",
+    "whyopt": [
+     "Correct",
+     "Broader formula",
      "Partial",
      "No"
     ]

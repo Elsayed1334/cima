@@ -879,6 +879,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "الطلب عديم المرونة يعني:",
+    "opts": [
+     "لا يتأثر بالسعر",
+     "يتأثر كثيرًا",
+     "يزيد مع السعر دائمًا",
+     "ينتهي"
+    ],
+    "a": 0,
+    "why": "لا يتأثر بالسعر.",
+    "whyopt": [
+     "صحيح",
+     "هذا المرن",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الكساد يعني:",
+    "opts": [
+     "انخفاض النشاط والطلب",
+     "ارتفاع الطلب",
+     "ثبات الأسعار",
+     "زيادة التوظيف"
+    ],
+    "a": 0,
+    "why": "انخفاض النشاط.",
+    "whyopt": [
+     "صحيح",
+     "العكس",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "العرض الكلي يتأثر بـ:",
+    "opts": [
+     "التكاليف والتقنية",
+     "الإعلان فقط",
+     "سعر سهم",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "تكاليف وتقنية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "التجارة الدولية تفيد الدولة بـ:",
+    "opts": [
+     "التخصص والكفاءة",
+     "إلغاء المنافسة",
+     "رفع التكلفة",
+     "إغلاق الأسواق"
+    ],
+    "a": 0,
+    "why": "تخصص وكفاءة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الاقتصاد المختلط يعني:",
+    "opts": [
+     "سوق ودور حكومي",
+     "سوق فقط",
+     "حكومة فقط",
+     "لا تنظيم"
+    ],
+    "a": 0,
+    "why": "سوق مع دور حكومي.",
+    "whyopt": [
+     "صحيح",
+     "هذا حر",
+     "هذا مخطط",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1363,6 +1448,91 @@
      "Correct",
      "That is monopoly",
      "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Inelastic demand means it:",
+    "opts": [
+     "Barely responds to price",
+     "Responds strongly",
+     "Always rises with price",
+     "Ends"
+    ],
+    "a": 0,
+    "why": "Barely responds.",
+    "whyopt": [
+     "Correct",
+     "That is elastic",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A recession means:",
+    "opts": [
+     "Falling activity and demand",
+     "Rising demand",
+     "Stable prices",
+     "More employment"
+    ],
+    "a": 0,
+    "why": "Falling activity.",
+    "whyopt": [
+     "Correct",
+     "The opposite",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Aggregate supply is affected by:",
+    "opts": [
+     "Costs and technology",
+     "Advertising only",
+     "Share price",
+     "Branch count"
+    ],
+    "a": 0,
+    "why": "Costs and technology.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "International trade benefits a country through:",
+    "opts": [
+     "Specialisation and efficiency",
+     "Ending competition",
+     "Higher cost",
+     "Closing markets"
+    ],
+    "a": 0,
+    "why": "Specialisation and efficiency.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A mixed economy means:",
+    "opts": [
+     "A market with a government role",
+     "Market only",
+     "Government only",
+     "No regulation"
+    ],
+    "a": 0,
+    "why": "Market plus government.",
+    "whyopt": [
+     "Correct",
+     "That is free market",
+     "That is planned",
      "No"
     ]
    }

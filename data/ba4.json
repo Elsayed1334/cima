@@ -822,6 +822,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أهم مبدأ عند وجود هدية من مورد:",
+    "opts": [
+     "الإفصاح ومراجعة السياسة",
+     "القبول دائمًا",
+     "الرفض دائمًا",
+     "الإخفاء"
+    ],
+    "a": 0,
+    "why": "إفصاح وسياسة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الحوكمة تفصل بين:",
+    "opts": [
+     "الملكية والإدارة",
+     "المبيعات والمخزون",
+     "النقد والبنك",
+     "الإيراد والتكلفة"
+    ],
+    "a": 0,
+    "why": "ملكية وإدارة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المحاسب الذي يُطلب منه تعديل رقم مضلل يجب أن:",
+    "opts": [
+     "يرفض ويوثق",
+     "ينفذ",
+     "يؤجل",
+     "يخفي"
+    ],
+    "a": 0,
+    "why": "رفض وتوثيق.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "المراجعة الداخلية تخدم:",
+    "opts": [
+     "الإدارة والمجلس",
+     "الموردين",
+     "العملاء",
+     "المنافسين"
+    ],
+    "a": 0,
+    "why": "الإدارة والمجلس.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "القانون التجاري ينظم:",
+    "opts": [
+     "العقود والشركات",
+     "الطقس",
+     "الأسعار العالمية",
+     "التقنية"
+    ],
+    "a": 0,
+    "why": "عقود وشركات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -1299,6 +1384,91 @@
     ],
     "a": 0,
     "why": "Consumer protection.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key principle for a supplier gift is:",
+    "opts": [
+     "Disclosure and checking the policy",
+     "Always accept",
+     "Always refuse",
+     "Conceal it"
+    ],
+    "a": 0,
+    "why": "Disclosure and policy.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Governance separates:",
+    "opts": [
+     "Ownership and management",
+     "Sales and inventory",
+     "Cash and bank",
+     "Revenue and cost"
+    ],
+    "a": 0,
+    "why": "Ownership and management.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Asked to adjust a misleading figure, the accountant should:",
+    "opts": [
+     "Refuse and document",
+     "Comply",
+     "Delay",
+     "Conceal"
+    ],
+    "a": 0,
+    "why": "Refuse and document.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Internal audit serves:",
+    "opts": [
+     "Management and the board",
+     "Suppliers",
+     "Customers",
+     "Competitors"
+    ],
+    "a": 0,
+    "why": "Management and the board.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Commercial law governs:",
+    "opts": [
+     "Contracts and companies",
+     "Weather",
+     "World prices",
+     "Technology"
+    ],
+    "a": 0,
+    "why": "Contracts and companies.",
     "whyopt": [
      "Correct",
      "No",
