@@ -1291,6 +1291,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في SCS، قرار بيع أصل غير أساسي يُبرر بـ:",
+    "opts": [
+     "تحرير رأس مال وقيمة أعلى",
+     "قيمته الدفترية",
+     "عمره",
+     "موقعه"
+    ],
+    "a": 0,
+    "why": "تحرير رأس مال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار دخول شريحة جديدة يحتاج:",
+    "opts": [
+     "حجم الشريحة وقدرتنا",
+     "سعر السهم",
+     "عدد الفروع",
+     "اسم العلامة"
+    ],
+    "a": 0,
+    "why": "حجم وقدرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطرة تنظيمية تهدد النموذج:",
+    "opts": [
+     "قانون جديد يمنع ممارسة أساسية",
+     "زيادة الضريبة",
+     "تغير المورد",
+     "انخفاض المخزون"
+    ],
+    "a": 0,
+    "why": "قانون يمنع ممارسة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم ما يجعل التوصية مقنعة:",
+    "opts": [
+     "منطق يربط الأرقام بالقرار",
+     "الحماس",
+     "الطول",
+     "عدد الشرائح"
+    ],
+    "a": 0,
+    "why": "منطق يربط الأرقام.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٦٪ زيادة في الهامش على ١٠ ملايين مبيعات تعني:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "١٢٠٬٠٠٠",
+     "٦ ملايين"
+    ],
+    "a": 0,
+    "why": "٦٪ × ١٠ ملايين.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2271,6 +2356,91 @@
     ],
     "a": 0,
     "why": "10% x 8 million.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the SCS selling a non-core asset is justified by:",
+    "opts": [
+     "Released capital and higher value",
+     "Its book value",
+     "Its age",
+     "Its location"
+    ],
+    "a": 0,
+    "why": "Released capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Entering a new segment needs:",
+    "opts": [
+     "Segment size and our capability",
+     "Share price",
+     "Branch count",
+     "Brand name"
+    ],
+    "a": 0,
+    "why": "Size and capability.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A regulatory risk threatening the model is:",
+    "opts": [
+     "A new law banning a core practice",
+     "A tax rise",
+     "A supplier change",
+     "Lower inventory"
+    ],
+    "a": 0,
+    "why": "A ban on a core practice.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "What makes a recommendation persuasive is:",
+    "opts": [
+     "Logic linking numbers to the decision",
+     "Enthusiasm",
+     "Length",
+     "Slide count"
+    ],
+    "a": 0,
+    "why": "Logic.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 6% margin gain on 10 million of sales means:",
+    "opts": [
+     "600,000",
+     "300,000",
+     "120,000",
+     "6 million"
+    ],
+    "a": 0,
+    "why": "6% x 10 million.",
     "whyopt": [
      "Correct",
      "Wrong",

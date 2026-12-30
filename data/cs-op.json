@@ -1332,6 +1332,91 @@
      "حساب خاطئ",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "في OCS، قرار تحسين الطاقة يُبرر بـ:",
+    "opts": [
+     "الطلب المتوقع والعائد",
+     "سعر الآلة",
+     "رأي المورد",
+     "عمر المصنع"
+    ],
+    "a": 0,
+    "why": "طلب وعائد.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة إضافية ٩٠٬٠٠٠ وإيراد إضافي ١٢٠٬٠٠٠، الأثر:",
+    "opts": [
+     "ربح إضافي ٣٠٬٠٠٠",
+     "خسارة",
+     "تعادل",
+     "ربح ١٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٠ − ٩٠.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "هذا الإيراد"
+    ]
+   },
+   {
+    "q": "أفضل طريقة لعرض مقارنة ثلاث سنوات:",
+    "opts": [
+     "جدول اتجاه بأرقام",
+     "نص",
+     "رأي",
+     "رسم فقط"
+    ],
+    "a": 0,
+    "why": "جدول اتجاه.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار تحسين الجودة يفشل غالبًا بسبب:",
+    "opts": [
+     "عدم قياس الأثر",
+     "زيادة التكلفة",
+     "قلة الموظفين",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "عدم قياس الأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٢٤٠٬٠٠٠ تكلفة و٨٠٬٠٠٠ توفير، الاسترداد:",
+    "opts": [
+     "٣ سنوات",
+     "٢ سنوات",
+     "٤ سنوات",
+     "٥ سنوات"
+    ],
+    "a": 0,
+    "why": "٢٤٠ ÷ ٨٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2319,6 +2404,91 @@
     ],
     "a": 0,
     "why": "200 / 80.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "In the OCS a capacity improvement is justified by:",
+    "opts": [
+     "Expected demand and return",
+     "Machine price",
+     "Supplier view",
+     "Plant age"
+    ],
+    "a": 0,
+    "why": "Demand and return.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An extra cost of 90,000 against extra revenue of 120,000 gives:",
+    "opts": [
+     "An extra profit of 30,000",
+     "A loss",
+     "Break-even",
+     "A profit of 120,000"
+    ],
+    "a": 0,
+    "why": "120 - 90.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "That is the revenue"
+    ]
+   },
+   {
+    "q": "The best way to present a three-year comparison is:",
+    "opts": [
+     "A trend table with numbers",
+     "Prose",
+     "Opinion",
+     "A chart only"
+    ],
+    "a": 0,
+    "why": "A trend table.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A quality improvement usually fails because of:",
+    "opts": [
+     "Not measuring the effect",
+     "Higher cost",
+     "Fewer staff",
+     "Location"
+    ],
+    "a": 0,
+    "why": "No measurement.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 240,000 cost with an 80,000 annual saving has a payback of:",
+    "opts": [
+     "3 years",
+     "2 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "240 / 80.",
     "whyopt": [
      "Correct",
      "Wrong",

@@ -1299,6 +1299,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "في MCS، قرار إغلاق خط إنتاج يحتاج:",
+    "opts": [
+     "التكاليف المتجنبة والأثر على العملاء",
+     "سعر المنتج",
+     "رأي المبيعات",
+     "عمر الخط"
+    ],
+    "a": 0,
+    "why": "متجنبة وأثر.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة الإنتاج ١٥٪ بلا زيادة التكلفة الثابتة تؤدي إلى:",
+    "opts": [
+     "خفض التكلفة للوحدة",
+     "زيادتها",
+     "لا أثر",
+     "خفض الربح"
+    ],
+    "a": 0,
+    "why": "تكلفة أقل للوحدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار منح خصم ٥٪ لحجم أكبر يحتاج:",
+    "opts": [
+     "مقارنة أثر الحجم بالهامش",
+     "رأي المبيعات",
+     "سعر المنافس",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "أثر الحجم بالهامش.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "جزئي",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر الغياب المرتفع يشير إلى:",
+    "opts": [
+     "مشكلة في الرضا أو الإدارة",
+     "كفاءة",
+     "جودة",
+     "نمو"
+    ],
+    "a": 0,
+    "why": "مشكلة رضا.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "٤٠٪ من مبيعات ٣ ملايين مساهمة، وثابتة ١ مليون، الربح:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "١ مليون",
+     "١٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٫٢ − ١.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "هذه الثابتة",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2284,6 +2369,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "In the MCS closing a production line needs:",
+    "opts": [
+     "Avoidable costs and customer impact",
+     "Product price",
+     "The sales view",
+     "Line age"
+    ],
+    "a": 0,
+    "why": "Avoidable costs and impact.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Raising output 15% with fixed cost unchanged:",
+    "opts": [
+     "Lowers unit cost",
+     "Raises it",
+     "No effect",
+     "Lowers profit"
+    ],
+    "a": 0,
+    "why": "Lower unit cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 5% discount for more volume needs:",
+    "opts": [
+     "Comparing the volume effect with the margin",
+     "The sales view",
+     "Competitor price",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Volume against margin.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "Partial",
+     "No"
+    ]
+   },
+   {
+    "q": "High absenteeism suggests:",
+    "opts": [
+     "A satisfaction or management problem",
+     "Efficiency",
+     "Quality",
+     "Growth"
+    ],
+    "a": 0,
+    "why": "Satisfaction problem.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 40% contribution on sales of 3 million and fixed costs of 1 million give profit of:",
+    "opts": [
+     "200,000",
+     "400,000",
+     "1 million",
+     "120,000"
+    ],
+    "a": 0,
+    "why": "1.2 - 1.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "That is fixed cost",
+     "Wrong"
     ]
    }
   ],
