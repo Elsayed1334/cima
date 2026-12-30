@@ -1,0 +1,1171 @@
+{
+ "slug": "p1",
+ "crumb_ar": "إتقان CIMA · Operational · P1",
+ "crumb_en": "Itqan CIMA · Operational · P1",
+ "chips": [
+  [
+   "الفكرة",
+   "Idea"
+  ],
+  [
+   "التفاصيل",
+   "Detail"
+  ],
+  [
+   "التطبيق",
+   "Practice"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Key points"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "المعادلات",
+   "Formulas"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "١) الفكرة ببساطة",
+   "h_en": "1) The idea in plain words",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P1 هي مادة التكلفة والقرار في مستوى Operational: إعداد معلومات التكلفة، والموازنات، وتحليل الأداء، وتطبيق المعايير والحوكمة والضرائب، ودعم القرارات قصيرة الأجل، وإدارة رأس المال العامل. والأوزان نطاقات رسمية، وأثقلها الموازنات وتحليل الأداء والقرارات (١٧–٢٥٪ لكل منها)."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: كل رقم تكلفة يُستخدم في الغرض الذي بُني له. التكلفة الكاملة للتقارير والمخزون، والمتغيرة والحدية للقرار، والملائمة (المستقبلية المختلفة) للمفاضلة بين البدائل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P1 is the cost and decision subject at Operational level: preparing costing information, budgets, performance analysis, applying standards, governance and tax, supporting short-term decisions, and managing working capital. The weights are official ranges, heaviest on budgets, performance analysis and decisions (17-25% each)."
+    },
+    {
+     "type": "p",
+     "t": "The unifying idea: every cost number serves the purpose it was built for. Full cost for reporting and inventory, variable and marginal cost for decisions, and relevant (future, differing) cost for choosing between alternatives."
+    }
+   ]
+  },
+  {
+   "h_ar": "٢) التفاصيل بند بند",
+   "h_en": "2) Detail, item by item",
+   "ar": [
+    {
+     "type": "h",
+     "t": "أ) معلومات التكلفة (١٢–١٨٪)"
+    },
+    {
+     "type": "p",
+     "t": "التكلفة تُصنف بالسلوك (متغيرة وثابتة ومختلطة ومتدرجة)، وبالتتبع (مباشرة وغير مباشرة)، وبالوظيفة. والأنظمة: أوامر التشغيل للمشروعات، والمراحل للإنتاج المتسلسل، والتكلفة على أساس الأنشطة عندما تختلف الدفعات والتجهيزات. والتكلفة المعيارية تُحدد لكل عنصر بكميته وسعره وتُستخدم للرقابة."
+    },
+    {
+     "type": "h",
+     "t": "ب) الموازنات (١٧–٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الموازنة الشاملة تبدأ بالمبيعات ثم الإنتاج ثم المواد والعمالة والتكاليف غير المباشرة، وتنتهي بالموازنة النقدية والقوائم المخططة. والموازنة المرنة تُعاد صياغتها عند الحجم الفعلي، والموازنة المستمرة تُحدَّث دوريًا، والصفرية تبدأ من الصفر."
+    },
+    {
+     "type": "h",
+     "t": "ج) تحليل الأداء (١٧–٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "الانحرافات: سعر وكمية للمواد، ومعدل وكفاءة للعمالة، وإنفاق وكفاءة للتكاليف غير المباشرة. والنسب: السيولة والرفع والنشاط والربحية. والقاعدة أن الانحراف يُفسر بسببه ويُنسب لمسؤوله، والنسبة تُقرأ مع سياقها الزمني."
+    },
+    {
+     "type": "h",
+     "t": "د) المعايير والحوكمة والضرائب (١٢–١٨٪)"
+    },
+    {
+     "type": "p",
+     "t": "تطبيق معايير التقارير على موقف: الاعتراف بالإيراد، تقييم المخزون بالأقل من التكلفة والقيمة القابلة للتحقق، الإهلاك، والالتزامات المحتملة. والحوكمة والسلوك الأخلاقي في إعداد المعلومات. وأثر الضريبة على القرار: الضريبة على الربح تُحسب بعد الفوائد في قرارات التمويل، وضريبة المبيعات لا تدخل في الإيراد."
+    },
+    {
+     "type": "h",
+     "t": "هـ) القرارات قصيرة الأجل (١٧–٢٥٪)"
+    },
+    {
+     "type": "p",
+     "t": "التكاليف الملائمة مستقبلية وتختلف بين البدائل؛ الغارقة تُستبعد وتكلفة الفرصة تُدخل. وتُستخدم في الطلبات الخاصة، والصنع أو الشراء، والبيع أو التصنيع الإضافي، والإضافة أو السحب. والتحليل الحدّي يقارن الإيراد الإضافي بالتكلفة الإضافية، والطاقة قيد أساسي."
+    },
+    {
+     "type": "h",
+     "t": "و) رأس المال العامل (٧–١٣٪)"
+    },
+    {
+     "type": "p",
+     "t": "دورة التحويل النقدي = أيام المخزون + أيام المدينين − أيام الدائنين، وهي المقياس الذي يفسر لماذا تتعثر شركة رابحة. ومصادر التمويل قصير الأجل: ائتمان الموردين، السحب على المكشوف، القروض قصيرة الأجل، خصم الأوراق. وتكلفة فقدان الخصم النقدي تُحسب سنويًا للمقارنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "A) Costing information (12-18%)"
+    },
+    {
+     "type": "p",
+     "t": "Cost is classified by behaviour (variable, fixed, mixed, step), by traceability (direct, indirect) and by function. Systems are job order for projects, process costing for continuous production, and activity-based costing where batches and setups differ. Standard cost sets quantity and price for each element and serves control."
+    },
+    {
+     "type": "h",
+     "t": "B) Budgets (17-25%)"
+    },
+    {
+     "type": "p",
+     "t": "The master budget runs from sales to production, materials, labour and overhead, ending in the cash budget and pro forma statements. The flexible budget is restated at actual volume, the rolling budget is updated periodically, and zero-based budgeting starts from zero."
+    },
+    {
+     "type": "h",
+     "t": "C) Performance analysis (17-25%)"
+    },
+    {
+     "type": "p",
+     "t": "Variances cover material price and usage, labour rate and efficiency, and overhead spending and efficiency. Ratios cover liquidity, leverage, activity and profitability. A variance is explained by its cause and attributed to its owner, and a ratio is read in its time context."
+    },
+    {
+     "type": "h",
+     "t": "D) Standards, governance and tax (12-18%)"
+    },
+    {
+     "type": "p",
+     "t": "Applying reporting standards to a situation: revenue recognition, inventory at the lower of cost and net realisable value, depreciation and contingent liabilities. Governance and ethical conduct in preparing information. Tax affects decisions: tax on profit is computed after interest in financing decisions, and sales tax is excluded from revenue."
+    },
+    {
+     "type": "h",
+     "t": "E) Short-term decisions (17-25%)"
+    },
+    {
+     "type": "p",
+     "t": "Relevant costs are future and differ between alternatives; sunk cost is excluded and opportunity cost included. They drive special orders, make-or-buy, sell-or-process-further and add-or-drop. Marginal analysis compares incremental revenue with incremental cost, and capacity is the binding constraint."
+    },
+    {
+     "type": "h",
+     "t": "F) Working capital (7-13%)"
+    },
+    {
+     "type": "p",
+     "t": "The cash conversion cycle is inventory days plus receivable days minus payable days, and it explains why a profitable company stalls. Short-term finance comes from trade credit, overdraft, short-term loans and bill discounting, and the annual cost of losing a cash discount is computed for comparison."
+    }
+   ]
+  },
+  {
+   "h_ar": "٣) التطبيق العملي",
+   "h_en": "3) In practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في العمل، P1 هي أدوات الشهر: بطاقة تكلفة معيارية، تحميل، تحليل انحرافات، تحديث توقعات، ومراجعة دورة رأس المال العامل. وأكثر خطأ مكلف هو استخدام التكلفة الكاملة في قرار قصير الأجل."
+    },
+    {
+     "type": "p",
+     "t": "والجانب الثاني: رأس المال العامل يُدار بالأرقام لا بالشعور. شركة تبيع بآجل ٦٠ يومًا وتشتري بآجل ٣٠ يومًا تموّل ٣٠ يومًا من جيبها، ولو المبيعات ٦ ملايين سنويًا فهذا احتياج نقدي دائم نحو ٥٠٠٬٠٠٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice P1 is the monthly toolkit: a standard cost card, absorption, variance analysis, forecast updates and a working capital cycle review. The costliest error is using full cost in a short-term decision."
+    },
+    {
+     "type": "p",
+     "t": "The second point: working capital is managed with numbers, not instinct. A company selling on 60 days and buying on 30 funds 30 days itself, and with sales of 6 million a year that is a permanent cash need of about 500,000."
+    }
+   ]
+  },
+  {
+   "h_ar": "٤) مثال رقمي موسّع",
+   "h_en": "4) Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة: مبيعات ٦٬٠٠٠٬٠٠٠ سنويًا، مدينون ١٬٠٠٠٬٠٠٠، مخزون ٦٠٠٬٠٠٠، دائنون ٥٠٠٬٠٠٠. والمواد: معيار ٢ كجم بسعر ٦، والفعلي ٥٬٠٠٠ وحدة استخدمت ١٠٬٤٠٠ كجم بتكلفة ٦٤٬٤٨٠."
+    },
+    {
+     "type": "calc",
+     "title": "دورة التحويل النقدي",
+     "lines": [
+      [
+       "أيام المدينين = (١٬٠٠٠٬٠٠٠ ÷ ٦٬٠٠٠٬٠٠٠) × ٣٦٥",
+       "٦١ يومًا"
+      ],
+      [
+       "أيام المخزون: تكلفة المبيعات ٤٬٢٠٠٬٠٠٠",
+       "(٦٠٠٬٠٠٠ ÷ ٤٬٢٠٠٬٠٠٠) × ٣٦٥ = ٥٢ يومًا"
+      ],
+      [
+       "أيام الدائنين = (٥٠٠٬٠٠٠ ÷ ٤٬٢٠٠٬٠٠٠) × ٣٦٥",
+       "٤٣ يومًا"
+      ],
+      [
+       "الدورة = ٦١ + ٥٢ − ٤٣",
+       "٧٠ يومًا"
+      ],
+      [
+       "النقد المحتجز = ٦٬٠٠٠٬٠٠٠ × (٧٠ ÷ ٣٦٥)",
+       "١٬١٥٠٬٦٨٥ تقريبًا"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "انحرافات المواد",
+     "lines": [
+      [
+       "السعر الفعلي = ٦٤٬٤٨٠ ÷ ١٠٬٤٠٠",
+       "٦٫٢٠"
+      ],
+      [
+       "انحراف السعر = (٦٫٢٠ − ٦) × ١٠٬٤٠٠",
+       "٢٬٠٨٠ غير مؤاتٍ"
+      ],
+      [
+       "الكمية المعيارية = ٥٬٠٠٠ × ٢",
+       "١٠٬٠٠٠ كجم"
+      ],
+      [
+       "انحراف الكمية = (١٠٬٤٠٠ − ١٠٬٠٠٠) × ٦",
+       "٢٬٤٠٠ غير مؤاتٍ"
+      ],
+      [
+       "الإجمالي",
+       "٤٬٤٨٠ غير مؤاتٍ"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قرار قصير الأجل",
+     "lines": [
+      [
+       "تكلفة متغيرة للوحدة ٢٤، طلب خاص ٢٬٠٠٠ وحدة بسعر ٢٨",
+       "مساهمة = (٢٨ − ٢٤) × ٢٬٠٠٠ = ٨٬٠٠٠"
+      ],
+      [
+       "لو استهلك طاقة مطلوبة لبيع بسعر ٤٠",
+       "تكلفة الفرصة = ١٦ × ٢٬٠٠٠ = ٣٢٬٠٠٠ فالقرار رفض"
+      ],
+      [
+       "ولو كانت الطاقة فائضة",
+       "القبول يزيد الربح ٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القراءة: الدورة ٧٠ يومًا تحجز نحو ١٫١٥ مليون من النقد؛ تقصيرها عشرة أيام يحرر نحو ١٦٤٬٠٠٠ (٦٬٠٠٠٬٠٠٠ × ١٠ ÷ ٣٦٥). والانحرافان غير المؤاتيان معًا يشيران إلى مواد بجودة مختلفة استهلكت أكثر وسعرًا أعلى، فالسؤال للمشتريات لا للإنتاج وحده. والقرار الخاص لا يُقبل أو يُرفض بسعر أقل من التكلفة الكاملة بل بالمساهمة وتكلفة الفرصة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company: sales 6,000,000 a year, receivables 1,000,000, inventory 600,000, payables 500,000. Materials: standard 2 kg at 6, actual output of 5,000 units used 10,400 kg costing 64,480."
+    },
+    {
+     "type": "calc",
+     "title": "The cash conversion cycle",
+     "lines": [
+      [
+       "Receivable days = (1,000,000 / 6,000,000) x 365",
+       "61 days"
+      ],
+      [
+       "Inventory days with cost of sales 4,200,000",
+       "(600,000 / 4,200,000) x 365 = 52 days"
+      ],
+      [
+       "Payable days = (500,000 / 4,200,000) x 365",
+       "43 days"
+      ],
+      [
+       "Cycle = 61 + 52 - 43",
+       "70 days"
+      ],
+      [
+       "Cash tied up = 6,000,000 x (70 / 365)",
+       "about 1,150,685"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Material variances",
+     "lines": [
+      [
+       "Actual price = 64,480 / 10,400",
+       "6.20"
+      ],
+      [
+       "Price variance = (6.20 - 6) x 10,400",
+       "2,080 unfavourable"
+      ],
+      [
+       "Standard quantity = 5,000 x 2",
+       "10,000 kg"
+      ],
+      [
+       "Usage variance = (10,400 - 10,000) x 6",
+       "2,400 unfavourable"
+      ],
+      [
+       "Total",
+       "4,480 unfavourable"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "A short-term decision",
+     "lines": [
+      [
+       "Variable cost 24 a unit, special order 2,000 units at 28",
+       "Contribution = (28 - 24) x 2,000 = 8,000"
+      ],
+      [
+       "If it consumes capacity wanted at 40",
+       "Opportunity cost = 16 x 2,000 = 32,000, so reject"
+      ],
+      [
+       "If capacity is idle",
+       "Accepting adds 8,000 to profit"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading it: a 70-day cycle ties up about 1.15 million of cash, and shortening it by ten days releases about 164,000 (6,000,000 x 10 / 365). The two unfavourable variances together point to material of different quality at a higher price, so the question goes to purchasing, not to production alone. And the special order is decided on contribution and opportunity cost, not by comparison with full cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "٥) نقاط للحفظ وأخطاء شائعة",
+   "h_en": "5) Key points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التكلفة الكاملة للتقارير، والمتغيرة للقرار، والملائمة للمفاضلة.",
+      "دورة التحويل النقدي = أيام المخزون + أيام المدينين − أيام الدائنين.",
+      "انحراف السعر على الكمية الفعلية، وانحراف الكمية بالسعر المعياري.",
+      "التكلفة الغارقة تُستبعد وتكلفة الفرصة تُدخل في كل قرار.",
+      "تكلفة فقدان الخصم = (الخصم ÷ (١ − الخصم)) × (٣٦٥ ÷ (فترة السداد − فترة الخصم)).",
+      "خطأ شائع: حساب أيام المخزون على المبيعات بدل تكلفة المبيعات.",
+      "خطأ شائع: إدخال ضريبة المبيعات في الإيراد أو في التكلفة.",
+      "خطأ شائع: قبول طلب خاص بلا التحقق من الطاقة وتأثير السعر العادي."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Full cost for reporting, variable for decisions, relevant cost for choosing.",
+      "Cash conversion cycle = inventory days + receivable days - payable days.",
+      "The price variance uses actual quantity and the usage variance the standard price.",
+      "Sunk cost is excluded and opportunity cost included in every decision.",
+      "Cost of losing a discount = (discount / (1 - discount)) x (365 / (payment period - discount period)).",
+      "Common error: computing inventory days on sales instead of cost of sales.",
+      "Common error: including sales tax in revenue or in cost.",
+      "Common error: accepting a special order without checking capacity and the normal price effect."
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "٦) ملخص الفصل",
+   "h_en": "6) Chapter summary",
+   "ar": [
+    {
+     "type": "p",
+     "t": "P1 تجمع التكلفة والموازنة والتحليل والقرار ورأس المال العامل في مادة واحدة. والقاعدة الجامعة: القرار يُبنى على تكلفة مستقبلية مختلفة، والرقابة تُبنى على معيار وموازنة مرنة، والسيولة تُبنى على دورة تحويل محسوبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "P1 brings costing, budgeting, analysis, decisions and working capital into one subject. The governing rule: a decision rests on future differing cost, control rests on a standard and a flexible budget, and liquidity rests on a computed conversion cycle."
+    }
+   ]
+  },
+  {
+   "h_ar": "٧) المعادلات والقوانين",
+   "h_en": "7) Equations and rules",
+   "ar": [
+    {
+     "type": "table",
+     "head": [
+      "المعادلة",
+      "الصيغة",
+      "الاستخدام"
+     ],
+     "rows": [
+      [
+       "تكلفة المبيعات",
+       "مخزون أول + مشتريات − مخزون آخر",
+       "قائمة الدخل"
+      ],
+      [
+       "هامش المساهمة",
+       "السعر − التكلفة المتغيرة للوحدة",
+       "القرار"
+      ],
+      [
+       "التعادل",
+       "الثابتة ÷ هامش المساهمة للوحد ة",
+       "حجم التعادل"
+      ],
+      [
+       "دورة التحويل النقدي",
+       "أيام المخزون + أيام المدينين − أيام الدائنين",
+       "السيولة"
+      ],
+      [
+       "تكلفة فقدان الخصم",
+       "(الخصم ÷ (١ − الخصم)) × (٣٦٥ ÷ (فترة السداد − فترة الخصم))",
+       "قرار الائتمان"
+      ],
+      [
+       "انحراف السعر",
+       "(الفعلي − المعياري) × الكمية الفعلية",
+       "المشتريات"
+      ],
+      [
+       "انحراف الكمية",
+       "(الفعلي − المعياري) × السعر المعياري",
+       "الإنتاج"
+      ],
+      [
+       "العائد على الاستثمار",
+       "الربح التشغيلي ÷ الأصول",
+       "الأداء"
+      ]
+     ],
+     "title": "معادلات P1"
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "head": [
+      "Equation",
+      "Formula",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Cost of sales",
+       "Opening inventory + purchases - closing inventory",
+       "Income statement"
+      ],
+      [
+       "Contribution per unit",
+       "Price - variable cost per unit",
+       "Decisions"
+      ],
+      [
+       "Breakeven",
+       "Fixed cost / contribution per unit",
+       "Breakeven volume"
+      ],
+      [
+       "Cash conversion cycle",
+       "Inventory days + receivable days - payable days",
+       "Liquidity"
+      ],
+      [
+       "Cost of losing a discount",
+       "(Discount / (1 - discount)) x (365 / (payment period - discount period))",
+       "Credit decisions"
+      ],
+      [
+       "Price variance",
+       "(Actual - standard) x actual quantity",
+       "Purchasing"
+      ],
+      [
+       "Usage variance",
+       "(Actual - standard) x standard price",
+       "Production"
+      ],
+      [
+       "Return on investment",
+       "Operating profit / assets",
+       "Performance"
+      ]
+     ],
+     "title": "P1 equations"
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "P1 — المحاسبة الإدارية",
+  "sub": "مادة Operational الثانية: إعداد معلومات التكلفة، الموازنات، تحليل الأداء، المعايير والحوكمة والضرائب، القرارات قصيرة الأجل، ورأس المال العامل — بالأوزان الرسمية ومثال محلول كامل.",
+  "tree": [
+   {
+    "t": "التكلفة",
+    "kids": [
+     "التصنيف",
+     "الأنظمة",
+     "المعيارية"
+    ]
+   },
+   {
+    "t": "الموازنات",
+    "kids": [
+     "الشاملة",
+     "المرنة",
+     "المستمرة",
+     "الصفرية"
+    ]
+   },
+   {
+    "t": "تحليل الأداء",
+    "kids": [
+     "الانحرافات",
+     "النسب"
+    ]
+   },
+   {
+    "t": "المعايير والضرائب",
+    "kids": [
+     "الاعتراف",
+     "التقييم",
+     "أثر الضريبة"
+    ]
+   },
+   {
+    "t": "القرارات",
+    "kids": [
+     "الملائمة",
+     "الطلبات الخاصة",
+     "الصنع أو الشراء"
+    ]
+   },
+   {
+    "t": "رأس المال العامل",
+    "kids": [
+     "الدورة",
+     "مصادر التمويل",
+     "تكلفة الخصم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مبيعات ٦٬٠٠٠٬٠٠٠ ومدينون ١٬٠٠٠٬٠٠٠. أيام المدينين:",
+    "opts": [
+     "٦١",
+     "٤٣",
+     "٥٢",
+     "٧٠"
+    ],
+    "a": 0,
+    "why": "(١٬٠٠٠٬٠٠٠ ÷ ٦٬٠٠٠٬٠٠٠) × ٣٦٥ = ٦١ يومًا.",
+    "whyopt": [
+     "صحيح.",
+     "هذه الدائنين.",
+     "هذه المخزون.",
+     "هذه الدورة."
+    ]
+   },
+   {
+    "q": "أيام المخزون تُحسب على:",
+    "opts": [
+     "المبيعات",
+     "تكلفة المبيعات",
+     "الأصول",
+     "المشتريات"
+    ],
+    "a": 1,
+    "why": "المخزون يُقارن بتكلفة المبيعات لا بالمبيعات.",
+    "whyopt": [
+     "يضخم الرقم.",
+     "صحيح.",
+     "غير صحيح.",
+     "لا يعكس الاستهلاك."
+    ]
+   },
+   {
+    "q": "دورة التحويل النقدي =",
+    "opts": [
+     "مخزون + مدينون − دائنون",
+     "مخزون + دائنون − مدينون",
+     "مدينون − مخزون",
+     "مبيعات − مشتريات"
+    ],
+    "a": 0,
+    "why": "الصيغة المعيارية.",
+    "whyopt": [
+     "صحيح.",
+     "ترتيب خاطئ.",
+     "ناقصة.",
+     "ليست الصيغة."
+    ]
+   },
+   {
+    "q": "انحراف سعر المواد غير المؤاتي يعني:",
+    "opts": [
+     "شراء بأعلى من المعيار",
+     "استخدام أكثر من المعيار",
+     "بيع بسعر أقل",
+     "طاقة فائضة"
+    ],
+    "a": 0,
+    "why": "فرق السعر يُقاس على الكمية الفعلية.",
+    "whyopt": [
+     "صحيح.",
+     "هذا انحراف الكمية.",
+     "لا علاقة.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "تكلفة غارقة في قرار:",
+    "opts": [
+     "تُدخل",
+     "تُستبعد",
+     "تُوزع",
+     "تُؤجل"
+    ],
+    "a": 1,
+    "why": "حدثت ولا تُسترد.",
+    "whyopt": [
+     "تخالف المفهوم.",
+     "صحيح.",
+     "لا توزيع.",
+     "لا تأجيل."
+    ]
+   },
+   {
+    "q": "طاقة فائضة وطلب بسعر أعلى من المتغيرة:",
+    "opts": [
+     "يُرفض",
+     "يُقبل إن لم يؤثر على السعر العادي",
+     "يُقبل دائمًا",
+     "يُرفض دائمًا"
+    ],
+    "a": 1,
+    "why": "المساهمة موجبة بشرط عدم تأثر السعر العادي.",
+    "whyopt": [
+     "يرفض مساهمة.",
+     "صحيح.",
+     "الشرط ضروري.",
+     "غير صحيح."
+    ]
+   },
+   {
+    "q": "ضريبة المبيعات في الإيراد:",
+    "opts": [
+     "تُضاف",
+     "تُستبعد",
+     "تُخصم من التكلفة",
+     "تُهمل دائمًا"
+    ],
+    "a": 1,
+    "why": "ضريبة المبيعات تُحصل لصالح الجهة ولا تُعد إيرادًا.",
+    "whyopt": [
+     "تضخم الإيراد.",
+     "صحيح.",
+     "ليست تكلفة.",
+     "تُسجل التزامًا."
+    ]
+   },
+   {
+    "q": "المخزون يُقاس بـ:",
+    "opts": [
+     "التكلفة دائمًا",
+     "الأقل من التكلفة والقيمة القابلة للتحقق",
+     "القيمة السوقية دائمًا",
+     "التكلفة المعيارية"
+    ],
+    "a": 1,
+    "why": "قاعدة القياس المعتمدة.",
+    "whyopt": [
+     "يتجاهل الانخفاض.",
+     "صحيح.",
+     "لا دائمًا.",
+     "المعيارية أداة رقابة."
+    ]
+   },
+   {
+    "q": "موازنة مرنة عند ١٢٬٠٠٠ وحدة: متغيرة ١٥ وثابتة ٨٠٬٠٠٠. الإجمالي:",
+    "opts": [
+     "٢٦٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "٢٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٬٠٠٠ × ١٥ + ٨٠٬٠٠٠ = ٢٦٠٬٠٠٠.",
+    "whyopt": [
+     "صحيح.",
+     "نسي الثابتة.",
+     "نسي المتغيرة.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "تكلفة فقدان خصم ٢/١٠ صافي ٣٠ سنويًا:",
+    "opts": [
+     "٣٦٫٧٪ تقريبًا",
+     "٢٠٪",
+     "٢٪",
+     "١٠٪"
+    ],
+    "a": 0,
+    "why": "(٢ ÷ ٩٨) × (٣٦٥ ÷ ٢٠) ≈ ٣٦٫٧٪.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "هذه نسبة الخصم.",
+     "هذه فترة الخصم."
+    ]
+   },
+   {
+    "q": "أي بند يُعد تكلفة ملائمة؟",
+    "opts": [
+     "الإهلاك",
+     "تكلفة الفرصة",
+     "تكلفة البحث الغارقة",
+     "التكلفة العامة الموزعة"
+    ],
+    "a": 1,
+    "why": "تكلفة الفرصة مستقبلية وتختلف بين البدائل.",
+    "whyopt": [
+     "غير نقدية وغير ملائمة.",
+     "صحيح.",
+     "غارقة.",
+     "توزيع تحكمي."
+    ]
+   },
+   {
+    "q": "انحراف كفاءة العمالة يقيس:",
+    "opts": [
+     "فرق الأجر",
+     "فرق الساعات",
+     "فرق السعر",
+     "فرق الطاقة"
+    ],
+    "a": 1,
+    "why": "الكفاءة = الساعات مقابل المعيار.",
+    "whyopt": [
+     "هذا المعدل.",
+     "صحيح.",
+     "لا علاقة.",
+     "لا علاقة."
+    ]
+   },
+   {
+    "q": "دورة ٧٠ يومًا ومبيعات ٦ ملايين. النقد المحتجز تقريبًا:",
+    "opts": [
+     "١٬١٥٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٤٢٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦٬٠٠٠٬٠٠٠ × ٧٠ ÷ ٣٦٥ ≈ ١٬١٥٠٬٦٨٥.",
+    "whyopt": [
+     "صحيح.",
+     "حساب خاطئ.",
+     "حساب خاطئ.",
+     "حساب خاطئ."
+    ]
+   },
+   {
+    "q": "أي مما يلي ليس مصدر تمويل قصير الأجل؟",
+    "opts": [
+     "السحب على المكشوف",
+     "إصدار سندات لعشر سنوات",
+     "ائتمان الموردين",
+     "خصم الأوراق"
+    ],
+    "a": 1,
+    "why": "السندات طويلة الأجل.",
+    "whyopt": [
+     "قصير.",
+     "صحيح: طويل.",
+     "قصير.",
+     "قصير."
+    ]
+   },
+   {
+    "q": "الموازنة المرنة تفصل:",
+    "opts": [
+     "التكلفة عن الإيراد",
+     "انحراف الحجم عن انحراف الأداء",
+     "المتغيرة عن الثابتة",
+     "النقد عن الربح"
+    ],
+    "a": 1,
+    "why": "إعادة الصياغة عند الحجم الفعلي تعزل أثر الحجم.",
+    "whyopt": [
+     "ليست وظيفتها.",
+     "صحيح.",
+     "تصنيف لا فصل.",
+     "ليست وظيفتها."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "اشرح دورة التحويل النقدي وكيف تُقصَّر.",
+    "a": [
+     "الدورة = أيام المخزون + أيام المدينين − أيام الدائنين، وتقيس المدة بين الدفع للمورد والتحصيل من العميل.",
+     "وتُقصَّر بتحسين التحصيل (سياسة ائتمان وخصم نقدي ومتابعة)، وتخفيض المخزون (تخطيط وطلبات أصغر)، وتفاوض على فترات سداد أطول بلا إضرار بالسمعة.",
+     "والأثر يُقاس: كل يوم تقصير يحرر مبيعات ÷ ٣٦٥ من النقد، وهو رقم قابل للعرض على الإدارة."
+    ]
+   },
+   {
+    "q": "متى تُستخدم التكلفة الكاملة ومتى التكلفة الحدية؟",
+    "a": [
+     "الكاملة تُستخدم للتقارير المالية وتقييم المخزون وتسعير طويل الأجل يغطي كل التكاليف.",
+     "الحدية تُستخدم للقرارات قصيرة الأجل: طلب خاص، صنع أو شراء، إضافة أو سحب، حيث الثابتة لا تتغير.",
+     "والفصل ضروري لأن استخدام الكاملة في قرار قصير الأجل يرفض مساهمة موجبة، واستخدام الحدية في تسعير دائم يخفي خسارة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "P1 — Management Accounting",
+  "sub": "The second Operational subject: costing information, budgets, performance analysis, standards, governance and tax, short-term decisions and working capital, with official weights and a full worked case.",
+  "tree": [
+   {
+    "t": "Costing",
+    "kids": [
+     "Classification",
+     "Systems",
+     "Standard cost"
+    ]
+   },
+   {
+    "t": "Budgets",
+    "kids": [
+     "Master",
+     "Flexible",
+     "Rolling",
+     "Zero-based"
+    ]
+   },
+   {
+    "t": "Performance",
+    "kids": [
+     "Variances",
+     "Ratios"
+    ]
+   },
+   {
+    "t": "Standards and tax",
+    "kids": [
+     "Recognition",
+     "Measurement",
+     "Tax effect"
+    ]
+   },
+   {
+    "t": "Decisions",
+    "kids": [
+     "Relevance",
+     "Special orders",
+     "Make or buy"
+    ]
+   },
+   {
+    "t": "Working capital",
+    "kids": [
+     "Cycle",
+     "Finance sources",
+     "Discount cost"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Sales 6,000,000 and receivables 1,000,000. Receivable days:",
+    "opts": [
+     "61",
+     "43",
+     "52",
+     "70"
+    ],
+    "a": 0,
+    "why": "(1,000,000 / 6,000,000) x 365 = 61 days.",
+    "whyopt": [
+     "Correct.",
+     "That is payables.",
+     "That is inventory.",
+     "That is the cycle."
+    ]
+   },
+   {
+    "q": "Inventory days are computed on:",
+    "opts": [
+     "Sales",
+     "Cost of sales",
+     "Assets",
+     "Purchases"
+    ],
+    "a": 1,
+    "why": "Inventory is matched with cost of sales, not sales.",
+    "whyopt": [
+     "Inflates the figure.",
+     "Correct.",
+     "Not correct.",
+     "Does not reflect usage."
+    ]
+   },
+   {
+    "q": "The cash conversion cycle equals:",
+    "opts": [
+     "Inventory + receivables - payables",
+     "Inventory + payables - receivables",
+     "Receivables - inventory",
+     "Sales - purchases"
+    ],
+    "a": 0,
+    "why": "The standard formula.",
+    "whyopt": [
+     "Correct.",
+     "Wrong order.",
+     "Incomplete.",
+     "Not the formula."
+    ]
+   },
+   {
+    "q": "An unfavourable material price variance means:",
+    "opts": [
+     "Bought above standard",
+     "Used more than standard",
+     "Sold at a lower price",
+     "Idle capacity"
+    ],
+    "a": 0,
+    "why": "The price difference is measured on actual quantity.",
+    "whyopt": [
+     "Correct.",
+     "That is the usage variance.",
+     "Unrelated.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "A sunk cost in a decision is:",
+    "opts": [
+     "Included",
+     "Excluded",
+     "Allocated",
+     "Deferred"
+    ],
+    "a": 1,
+    "why": "It has occurred and is unrecoverable.",
+    "whyopt": [
+     "Contradicts the concept.",
+     "Correct.",
+     "No allocation.",
+     "No deferral."
+    ]
+   },
+   {
+    "q": "Idle capacity and an order above variable cost:",
+    "opts": [
+     "Reject",
+     "Accept if the normal price is unaffected",
+     "Always accept",
+     "Always reject"
+    ],
+    "a": 1,
+    "why": "Contribution is positive provided the normal price holds.",
+    "whyopt": [
+     "Rejects contribution.",
+     "Correct.",
+     "The condition matters.",
+     "Untrue."
+    ]
+   },
+   {
+    "q": "Sales tax in revenue is:",
+    "opts": [
+     "Added",
+     "Excluded",
+     "Deducted from cost",
+     "Always ignored"
+    ],
+    "a": 1,
+    "why": "Sales tax is collected for the authority and is not revenue.",
+    "whyopt": [
+     "Inflates revenue.",
+     "Correct.",
+     "Not a cost.",
+     "Recorded as a liability."
+    ]
+   },
+   {
+    "q": "Inventory is measured at:",
+    "opts": [
+     "Cost always",
+     "The lower of cost and net realisable value",
+     "Market value always",
+     "Standard cost"
+    ],
+    "a": 1,
+    "why": "The accepted measurement rule.",
+    "whyopt": [
+     "Ignores decline.",
+     "Correct.",
+     "Not always.",
+     "Standard is a control tool."
+    ]
+   },
+   {
+    "q": "Flexible budget at 12,000 units: variable 15 and fixed 80,000. Total:",
+    "opts": [
+     "260,000",
+     "180,000",
+     "80,000",
+     "240,000"
+    ],
+    "a": 0,
+    "why": "12,000 x 15 + 80,000 = 260,000.",
+    "whyopt": [
+     "Correct.",
+     "Fixed omitted.",
+     "Variable omitted.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "The annual cost of losing a 2/10 net 30 discount is:",
+    "opts": [
+     "About 36.7%",
+     "20%",
+     "2%",
+     "10%"
+    ],
+    "a": 0,
+    "why": "(2 / 98) x (365 / 20) is about 36.7%.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "That is the discount rate.",
+     "That is the discount period."
+    ]
+   },
+   {
+    "q": "Which is a relevant cost?",
+    "opts": [
+     "Depreciation",
+     "Opportunity cost",
+     "Sunk research cost",
+     "Allocated overhead"
+    ],
+    "a": 1,
+    "why": "Opportunity cost is future and differs between alternatives.",
+    "whyopt": [
+     "Non-cash and irrelevant.",
+     "Correct.",
+     "Sunk.",
+     "Arbitrary allocation."
+    ]
+   },
+   {
+    "q": "The labour efficiency variance measures:",
+    "opts": [
+     "The rate difference",
+     "The hours difference",
+     "The price difference",
+     "The capacity difference"
+    ],
+    "a": 1,
+    "why": "Efficiency is hours against standard.",
+    "whyopt": [
+     "That is the rate variance.",
+     "Correct.",
+     "Unrelated.",
+     "Unrelated."
+    ]
+   },
+   {
+    "q": "A 70-day cycle with sales of 6 million. Cash tied up is about:",
+    "opts": [
+     "1,150,000",
+     "600,000",
+     "420,000",
+     "2,000,000"
+    ],
+    "a": 0,
+    "why": "6,000,000 x 70 / 365 is about 1,150,685.",
+    "whyopt": [
+     "Correct.",
+     "Wrong.",
+     "Wrong.",
+     "Wrong."
+    ]
+   },
+   {
+    "q": "Which is not a short-term finance source?",
+    "opts": [
+     "Overdraft",
+     "A ten-year bond issue",
+     "Trade credit",
+     "Bill discounting"
+    ],
+    "a": 1,
+    "why": "Bonds are long-term.",
+    "whyopt": [
+     "Short-term.",
+     "Correct: long-term.",
+     "Short-term.",
+     "Short-term."
+    ]
+   },
+   {
+    "q": "The flexible budget separates:",
+    "opts": [
+     "Cost from revenue",
+     "Volume variance from performance variance",
+     "Variable from fixed",
+     "Cash from profit"
+    ],
+    "a": 1,
+    "why": "Restating at actual volume isolates the volume effect.",
+    "whyopt": [
+     "Not its job.",
+     "Correct.",
+     "A classification, not a separation.",
+     "Not its job."
+    ]
+   }
+  ],
+  "essay": [
+   {
+    "q": "Explain the cash conversion cycle and how to shorten it.",
+    "a": [
+     "The cycle is inventory days plus receivable days minus payable days, measuring the gap between paying the supplier and collecting from the customer.",
+     "It is shortened by improving collection (credit policy, cash discount, follow-up), cutting inventory (planning and smaller orders) and negotiating longer payment terms without damaging reputation.",
+     "The effect is measurable: each day removed releases sales / 365 of cash, a number that can be put to management."
+    ]
+   },
+   {
+    "q": "When is full cost used and when marginal cost?",
+    "a": [
+     "Full cost is used for financial reporting, inventory valuation and long-term pricing that covers all costs.",
+     "Marginal cost is used for short-term decisions: special orders, make-or-buy, add-or-drop, where fixed cost does not change.",
+     "The separation matters because full cost in a short-term decision rejects positive contribution, and marginal cost in permanent pricing hides a loss."
+    ]
+   }
+  ]
+ }
+}
