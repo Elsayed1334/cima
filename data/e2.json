@@ -1233,6 +1233,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "هدف واضح للأداء يجب أن يكون:",
+    "opts": [
+     "قابلًا للقياس ومحدد المدة",
+     "عامًا",
+     "طويلًا",
+     "سريًا"
+    ],
+    "a": 0,
+    "why": "قياس ومدة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع بلا مالك واضح:",
+    "opts": [
+     "تتعدد القرارات وتتأخر",
+     "ينجح",
+     "لا يتأثر",
+     "يقل خطره"
+    ],
+    "a": 0,
+    "why": "تأخير القرارات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "نموذج عمل يعتمد على سعر منخفض فقط:",
+    "opts": [
+     "هش أمام منافس أرخص",
+     "قوي",
+     "مستدام",
+     "مرن"
+    ],
+    "a": 0,
+    "why": "هش.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مؤشر جودة الخدمة يجب أن يقيس:",
+    "opts": [
+     "تجربة العميل ونتيجتها",
+     "عدد الموظفين",
+     "حجم المكتب",
+     "عدد الأجهزة"
+    ],
+    "a": 0,
+    "why": "تجربة ونتيجة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مكافأة على الإنتاجية بلا مؤشر جودة:",
+    "opts": [
+     "تشجع الكم على حساب الجودة",
+     "تحسن الجودة",
+     "لا أثر",
+     "تخفض التكلفة"
+    ],
+    "a": 0,
+    "why": "كم على حساب الجودة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2129,6 +2214,91 @@
     ],
     "a": 0,
     "why": "Incomplete measure.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A clear performance objective must be:",
+    "opts": [
+     "Measurable with a deadline",
+     "General",
+     "Long",
+     "Secret"
+    ],
+    "a": 0,
+    "why": "Measurable and dated.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project with no clear owner:",
+    "opts": [
+     "Has scattered, delayed decisions",
+     "Succeeds",
+     "Is unaffected",
+     "Carries less risk"
+    ],
+    "a": 0,
+    "why": "Delayed decisions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A model based only on low price is:",
+    "opts": [
+     "Fragile to a cheaper rival",
+     "Strong",
+     "Sustainable",
+     "Flexible"
+    ],
+    "a": 0,
+    "why": "Fragile.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A service quality measure should capture:",
+    "opts": [
+     "The customer experience and outcome",
+     "Headcount",
+     "Office size",
+     "Device count"
+    ],
+    "a": 0,
+    "why": "Experience and outcome.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A bonus on productivity with no quality measure:",
+    "opts": [
+     "Rewards quantity over quality",
+     "Improves quality",
+     "No effect",
+     "Lowers cost"
+    ],
+    "a": 0,
+    "why": "Quantity over quality.",
     "whyopt": [
      "Correct",
      "No",

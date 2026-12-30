@@ -1312,6 +1312,91 @@
      "هذا العائد",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "تحليل القدرات يحدد:",
+    "opts": [
+     "ما نتفوق فيه فعلًا",
+     "سعر السهم",
+     "عدد الفروع",
+     "الضرائب"
+    ],
+    "a": 0,
+    "why": "التفوق الفعلي.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الدخول في تحالف يحتاج:",
+    "opts": [
+     "توافق الأهداف ووضوح الخروج",
+     "حجم الشريك",
+     "اسمه",
+     "عمره"
+    ],
+    "a": 0,
+    "why": "توافق وخروج.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو ارتفعت التكلفة ١٠٪ والسعر ثابت مع مرونة عالية:",
+    "opts": [
+     "الحجم ينخفض والهامش يتأثر",
+     "لا أثر",
+     "الربح يزيد",
+     "التكلفة تنخفض"
+    ],
+    "a": 0,
+    "why": "حجم وهامش.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة الاستراتيجية تختلف عن المالية في:",
+    "opts": [
+     "تركيزها على الفرضيات",
+     "الأرقام",
+     "التقارير",
+     "الدقة"
+    ],
+    "a": 0,
+    "why": "الفرضيات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مشروع رقمي بلا تدريب:",
+    "opts": [
+     "تبني ضعيف",
+     "نجاح",
+     "كفاءة",
+     "توفير"
+    ],
+    "a": 0,
+    "why": "تبني ضعيف.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2234,6 +2319,91 @@
      "Wrong",
      "That is the return",
      "Wrong"
+    ]
+   },
+   {
+    "q": "Capability analysis identifies:",
+    "opts": [
+     "What we genuinely do better",
+     "Share price",
+     "Branch count",
+     "Tax"
+    ],
+    "a": 0,
+    "why": "Real strengths.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "An alliance needs:",
+    "opts": [
+     "Aligned objectives and a clear exit",
+     "Partner size",
+     "Its name",
+     "Its age"
+    ],
+    "a": 0,
+    "why": "Alignment and exit.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If cost rises 10% with a fixed price and high elasticity:",
+    "opts": [
+     "Volume falls and margin suffers",
+     "No effect",
+     "Profit rises",
+     "Cost falls"
+    ],
+    "a": 0,
+    "why": "Volume and margin suffer.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Strategic control differs from financial control in:",
+    "opts": [
+     "Its focus on assumptions",
+     "Numbers",
+     "Reports",
+     "Accuracy"
+    ],
+    "a": 0,
+    "why": "Assumptions.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A digital project with no training:",
+    "opts": [
+     "Weak adoption",
+     "Success",
+     "Efficiency",
+     "Saving"
+    ],
+    "a": 0,
+    "why": "Weak adoption.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
     ]
    }
   ],

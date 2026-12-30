@@ -1413,6 +1413,91 @@
      "هذه الثابتة",
      "حساب خاطئ"
     ]
+   },
+   {
+    "q": "قرار الطلب الخاص يجب أن يراعي:",
+    "opts": [
+     "أثر السعر على العملاء الحاليين",
+     "التكلفة الكاملة فقط",
+     "رأي المبيعات",
+     "حجم الشركة"
+    ],
+    "a": 0,
+    "why": "أثر على العملاء.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "انحراف المعدل في العمالة يقيس:",
+    "opts": [
+     "فرق الأجر بساعات فعلية",
+     "فرق الساعات",
+     "فرق الإيراد",
+     "فرق المخزون"
+    ],
+    "a": 0,
+    "why": "فرق أجر.",
+    "whyopt": [
+     "صحيح",
+     "هذا انحراف الكفاءة",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الموازنة الصفرية تفيد في:",
+    "opts": [
+     "مراجعة كل بند",
+     "زيادة الميزانية",
+     "تقليل الوقت",
+     "إلغاء الرقابة"
+    ],
+    "a": 0,
+    "why": "مراجعة كل بند.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "تكلفة ١٥٠٬٠٠٠ وتوفير ٥٠٬٠٠٠، الاسترداد:",
+    "opts": [
+     "٣ سنوات",
+     "٢ سنوات",
+     "٤ سنوات",
+     "٥ سنوات"
+    ],
+    "a": 0,
+    "why": "١٥٠ ÷ ٥٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "قرار رفع السعر يحتاج:",
+    "opts": [
+     "معرفة المرونة وأثر الحجم",
+     "مقارنة بالمنافس فقط",
+     "رأي المبيعات",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "مرونة وأثر.",
+    "whyopt": [
+     "صحيح",
+     "جزئي",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2336,6 +2421,91 @@
      "That is contribution",
      "That is fixed cost",
      "Wrong"
+    ]
+   },
+   {
+    "q": "A special order must consider:",
+    "opts": [
+     "The price effect on existing customers",
+     "Full cost only",
+     "The sales view",
+     "Company size"
+    ],
+    "a": 0,
+    "why": "Effect on existing customers.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The labour rate variance measures:",
+    "opts": [
+     "A wage difference at actual hours",
+     "A hours difference",
+     "A revenue difference",
+     "An inventory difference"
+    ],
+    "a": 0,
+    "why": "A wage difference.",
+    "whyopt": [
+     "Correct",
+     "That is the efficiency variance",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Zero-based budgeting helps to:",
+    "opts": [
+     "Review every item",
+     "Increase the budget",
+     "Save time",
+     "Remove control"
+    ],
+    "a": 0,
+    "why": "Review each item.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 150,000 cost with a 50,000 annual saving has a payback of:",
+    "opts": [
+     "3 years",
+     "2 years",
+     "4 years",
+     "5 years"
+    ],
+    "a": 0,
+    "why": "150 / 50.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "A price rise needs:",
+    "opts": [
+     "Elasticity and the volume effect",
+     "Competitor comparison only",
+     "The sales view",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "Elasticity and volume.",
+    "whyopt": [
+     "Correct",
+     "Partial",
+     "No",
+     "No"
     ]
    }
   ],

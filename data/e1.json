@@ -1340,6 +1340,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "أهم مخرج من تحليل بيانات العملاء:",
+    "opts": [
+     "تقسيم يوجه العرض",
+     "سعر الجهاز",
+     "اسم البرنامج",
+     "عدد التراخيص"
+    ],
+    "a": 0,
+    "why": "تقسيم يوجه العرض.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "الرقابة على الوصول إلى التقارير المالية تمنع:",
+    "opts": [
+     "تسريب المعلومات",
+     "التدريب",
+     "الاجتماعات",
+     "الترقية"
+    ],
+    "a": 0,
+    "why": "تسريب معلومات.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "لو زاد وقت الإعداد الشهري بعد الرقمنة:",
+    "opts": [
+     "إعادة تصميم العملية",
+     "زيادة الأجهزة",
+     "توظيف",
+     "إلغاء التقارير"
+    ],
+    "a": 0,
+    "why": "إعادة تصميم.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "أهم معيار لاختيار نظام مالي:",
+    "opts": [
+     "ملاءمته للعملية والتكلفة الكلية",
+     "العلامة",
+     "السعر فقط",
+     "الشكل"
+    ],
+    "a": 0,
+    "why": "ملاءمة وتكلفة كلية.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "استثمار ٦٠٠٬٠٠٠ يوفر ١٥٠٬٠٠٠ سنويًا، الاسترداد:",
+    "opts": [
+     "٤ سنوات",
+     "٣ سنوات",
+     "٥ سنوات",
+     "٦ سنوات"
+    ],
+    "a": 0,
+    "why": "٦٠٠ ÷ ١٥٠.",
+    "whyopt": [
+     "صحيح",
+     "حساب خاطئ",
+     "حساب خاطئ",
+     "حساب خاطئ"
+    ]
    }
   ],
   "essay": [
@@ -2256,6 +2341,91 @@
      "No",
      "No",
      "No"
+    ]
+   },
+   {
+    "q": "The key output of customer data analysis is:",
+    "opts": [
+     "Segmentation that guides the offer",
+     "Device price",
+     "Software name",
+     "Licence count"
+    ],
+    "a": 0,
+    "why": "Segmentation.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Access control over financial reports prevents:",
+    "opts": [
+     "Information leakage",
+     "Training",
+     "Meetings",
+     "Promotion"
+    ],
+    "a": 0,
+    "why": "Leakage.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "If monthly preparation slows after digitisation:",
+    "opts": [
+     "Redesign the process",
+     "Buy devices",
+     "Hire",
+     "Drop reports"
+    ],
+    "a": 0,
+    "why": "Redesign.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "The key criterion for a finance system is:",
+    "opts": [
+     "Fit with the process and total cost",
+     "The brand",
+     "Price only",
+     "Look"
+    ],
+    "a": 0,
+    "why": "Fit and total cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A 600,000 investment saving 150,000 a year has a payback of:",
+    "opts": [
+     "4 years",
+     "3 years",
+     "5 years",
+     "6 years"
+    ],
+    "a": 0,
+    "why": "600 / 150.",
+    "whyopt": [
+     "Correct",
+     "Wrong",
+     "Wrong",
+     "Wrong"
     ]
    }
   ],

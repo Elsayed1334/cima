@@ -1255,6 +1255,91 @@
      "لا",
      "لا"
     ]
+   },
+   {
+    "q": "مشروع بقيمة حالية ١٫١ مليون واستثمار ١ مليون، الصافي:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "١٫١ مليون",
+     "٩٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٫١ − ١.",
+    "whyopt": [
+     "صحيح",
+     "هذه القيمة",
+     "هذا الاستثمار",
+     "حساب خاطئ"
+    ]
+   },
+   {
+    "q": "مقياس الدخل المتبقي يمنع:",
+    "opts": [
+     "رفض مشروع جيد",
+     "الربح",
+     "الاستثمار",
+     "النمو"
+    ],
+    "a": 0,
+    "why": "يمنع الرفض الخاطئ.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "زيادة العائد على رأس المال المستخدم مع ثبات الربح تعني:",
+    "opts": [
+     "رأس مال أقل",
+     "ربحًا أعلى",
+     "مخاطرة أقل",
+     "سيولة أعلى"
+    ],
+    "a": 0,
+    "why": "رأس مال أقل.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "قرار الاستثمار في مشروع بعائد ١١٪ وتكلفة ١٠٪ ومخاطرة عالية:",
+    "opts": [
+     "يحتاج علاوة مخاطرة",
+     "يُقبل فورًا",
+     "يُرفض فورًا",
+     "لا تحليل"
+    ],
+    "a": 0,
+    "why": "علاوة مخاطرة.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
+   },
+   {
+    "q": "مخاطر التمويل قصير الأجل تُدار بـ:",
+    "opts": [
+     "مطابقة آجال الأصول",
+     "زيادة المخزون",
+     "تخفيض السعر",
+     "زيادة الدين"
+    ],
+    "a": 0,
+    "why": "مطابقة الآجال.",
+    "whyopt": [
+     "صحيح",
+     "لا",
+     "لا",
+     "لا"
+    ]
    }
   ],
   "essay": [
@@ -2157,6 +2242,91 @@
     ],
     "a": 0,
     "why": "Above the cost.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A present value of 1.1 million on a 1 million investment gives an NPV of:",
+    "opts": [
+     "100,000",
+     "1.1 million",
+     "900,000",
+     "200,000"
+    ],
+    "a": 0,
+    "why": "1.1 - 1.",
+    "whyopt": [
+     "Correct",
+     "That is the present value",
+     "That is the investment",
+     "Wrong"
+    ]
+   },
+   {
+    "q": "Residual income prevents:",
+    "opts": [
+     "Rejecting a good project",
+     "Profit",
+     "Investment",
+     "Growth"
+    ],
+    "a": 0,
+    "why": "Wrong rejection.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Higher return on capital with unchanged profit means:",
+    "opts": [
+     "Less capital employed",
+     "Higher profit",
+     "Lower risk",
+     "More liquidity"
+    ],
+    "a": 0,
+    "why": "Less capital.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "A project at 11% against a 10% cost but high risk:",
+    "opts": [
+     "Needs a risk premium",
+     "Accepted at once",
+     "Rejected at once",
+     "No analysis"
+    ],
+    "a": 0,
+    "why": "A risk premium.",
+    "whyopt": [
+     "Correct",
+     "No",
+     "No",
+     "No"
+    ]
+   },
+   {
+    "q": "Short-term funding risk is managed by:",
+    "opts": [
+     "Matching asset maturities",
+     "More inventory",
+     "A price cut",
+     "More debt"
+    ],
+    "a": 0,
+    "why": "Matching maturities.",
     "whyopt": [
      "Correct",
      "No",
